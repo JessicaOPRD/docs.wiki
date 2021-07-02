@@ -15,7 +15,7 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 * If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
 * Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
 
-## Notes
+## Summary
 
 | Mixin | Factory? | Dependencies | Description 
 | - | - | - | -
