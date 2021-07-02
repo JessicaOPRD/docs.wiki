@@ -1,0 +1,22 @@
+## Mixins
+
+Vuetify offers many compositional mixins that may be helpful to developers who already use the Vuetify library.
+
+### Why to use
+* Well-designed and get a lot of use
+* Standardized approach for many needed behaviors
+* Custom components built on them will be consistent with Vuetify library
+* Can import and use with ES5+ or Typescript
+* Good training wheels for learning re-usable Vue patterns
+
+### Why not to use
+* Officially a private API that could change, so you will need to keep up with changes (or create own repo or copy into your project)
+* If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
+* Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
+
+## Notes
+
+| Mixin name | Factory? | Uses | Description 
+| - | - | - | -
+| Groupable | ✔️ | Registrable | ⚪ Use on components that can be grouped such a `VChip` and `VBtn` ⚪ Manages `isActive` property and active classes for component (the child) ⚪ Registers component (the child) to a parent namespace
+| Registrable | ⛔ | | ⚪ Uses `provide`/`inject` [Vue feature](https://vuejs.org/v2/api/#provide-inject) to register/unregister children to parent namespace ⚪ Simplifies parent-child communication
