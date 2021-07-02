@@ -8,6 +8,7 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 * Custom components built on them will be consistent with Vuetify library
 * Can import and use with ES5+ or Typescript
 * Good training wheels for learning re-usable Vue patterns
+* Handle many accessibility/Section 508 needs
 
 ### Why not to use
 * Officially a private API that could change, so you will need to keep up with changes (or create own repo or copy into your project)
