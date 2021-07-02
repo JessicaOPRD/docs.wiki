@@ -19,4 +19,4 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 | Mixin | Factory? | Dependencies | Description 
 | - | - | - | -
 | [Groupable](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/groupable/index.ts) | ✔️ | Extends Registrable | ⚪ Use on components that can be grouped such a `VChip` and `VBtn` ⚪ Manages `isActive` property and active classes for component (the child) ⚪ Registers component (the child) to a parent namespace
-| [Registrable](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/registrable/index.ts) | ⛔ | | ⚪ Uses `provide`/`inject` [Vue feature](https://vuejs.org/v2/api/#provide-inject) to register/unregister children to parent namespace ⚪ Simplifies parent-child communication
+| [Registrable](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/registrable/index.ts) | ⛔ | | ⚪ Uses `provide`/`inject` [Vue feature](https://vuejs.org/v2/api/#provide-inject) to register/unregister children to parent namespace ⚪ Simplifies parent-child communication that otherwise needs to happen through `$parent`, scoped slots, or possibly store
