@@ -15,6 +15,13 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 * If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
 * Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
 
+### Remember helpful base components
+
+Remember also that Vuetify encapsulates helpful re-usable functionality in base components that can be wrapped and re-used to create more advanced components. These components are typically not used on their own, but are good building blocks. Using them circumvents accessing the internal private API directly. Some examples are:
+
+* [VInput](https://vuetifyjs.com/en/components/inputs/)
+* [VItem and VItemGroup](https://vuetifyjs.com/en/components/item-groups/)
+
 ### Summary of helpful mixins
 
 | Mixin | Factory? | Dependencies | Description 
@@ -33,11 +40,3 @@ You can `extend` these (see `VCheckbox`), however there is a learning curve to t
 |[VInput](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VInput/VInput.ts) | Validatable | ⚪ Creates and manages its own `internalVaue` based on an internal model event ('input' by default) ⚪ Creates and manages its own `computedId` (which I think is Vue's `_uid` per component instance) ⚪ Renders template
 | [VItem](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItem.ts) | Groupable mixin | ⚪ Maintains internal `isActive` property managed by own `toggle` method ⚪ Maintains active class for item ⚪ Renders template
 | [VItemGroup](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItemGroup.ts) | Groupable mixin (for `register`/`unregister` of child items) | ⚪ Tracks and manages child items via registrable registration ⚪ Assesses value of child `value` and `internalValue` ⚪ Manages own group `internalValue` ⚪ Renders template
-
-### Remember helpful base components
-
-Remember also that Vuetify encapsulates helpful functionality in base components that can be wrapped and re-used to create more advanced components. These components are typically not used on their own, but are building blocks. Some examples are:
-
-* VInput
-* VItemGroup
-* VItem
