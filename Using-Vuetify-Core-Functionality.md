@@ -50,3 +50,13 @@ export default VCheckbox.extend({
   name: 'op-jumbo-checkbox'
 })
 ```
+
+### Some naming conventions to use in your own components
+
+Vuetify uses these internally, and it can be helpful to use similar conventions in custom components. I just love seeing how other developers name things.
+
+| Name of property or method | Description |
+| - | - |
+| `internalValue` | What I had come to call `localValue`. This value is maintained inside the component as local state and emitted externally when appropriate. In `VInput` is an alias for `lazyValue`, which is set from `value` during setup.
+| `isActive` | Whether or not the component is active. Used in `Toggleable` components.
+| `computedId` | Refers to unique internal ID for the component. May wrap the Vue `_uid`.
