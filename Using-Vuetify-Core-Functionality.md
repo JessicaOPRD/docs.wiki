@@ -15,7 +15,7 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 * If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
 * Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
 
-### Remember helpful base components
+### Remember helpful base components if it makes more sense to use them
 
 Remember also that Vuetify encapsulates helpful re-usable functionality in base components that can be wrapped and re-used to create more advanced components. These components are typically not used on their own, but are good building blocks. Using them circumvents accessing the internal private API directly. Some examples are:
 
