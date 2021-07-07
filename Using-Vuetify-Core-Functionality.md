@@ -58,6 +58,7 @@ Vuetify uses these internally, and it can be helpful to use similar conventions 
 | Name of property or method | Description |
 | - | - |
 | `internalValue` | What I had come to call `localValue`. This value is maintained inside the component as local state and emitted externally when appropriate. In `VInput` is an alias for `lazyValue`, which is set from `value` during setup.
+| `inputValue` | An alternative model value for selectable components where `value` has another meaning (such as `dog`, `Silver Falls`, etc). Compare to raw HTML `value` for checkboxes. This model indicates whether the component has been selected.
 | `isActive` | Whether or not the component is active. Used in `Toggleable` components.
 | `computedId` | Refers to unique internal ID for the component. May wrap the Vue `_uid`. This may also be the convention used to describe any computed value. I've often used `translatedId` or similar, but this makes good sense.
 | `isFocused` | The same I had come to use to determine if an input is in focus.
