@@ -40,3 +40,13 @@ You can `extend` these (see `VCheckbox`), however there is a learning curve to t
 |[VInput](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VInput/VInput.ts) | Validatable | ⚪ Creates and manages its own `internalVaue` based on an internal model event ('input' by default) ⚪ Creates and manages its own `computedId` (which I think is Vue's `_uid` per component instance) ⚪ Renders template
 | [VItem](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItem.ts) | Groupable mixin | ⚪ Maintains internal `isActive` property managed by own `toggle` method ⚪ Maintains active class for item ⚪ Renders template
 | [VItemGroup](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItemGroup.ts) | Groupable mixin (for `register`/`unregister` of child items) | ⚪ Tracks and manages child items via registrable registration ⚪ Assesses value of child `value` and `internalValue` ⚪ Manages own group `internalValue` ⚪ Renders template
+
+#### Extending
+
+```js
+import VCheckbox from 'vuetify/es5/components/VCheckbox/VCheckbox'
+
+export default VCheckbox.extend({
+  name: 'op-jumbo-checkbox'
+})
+```
