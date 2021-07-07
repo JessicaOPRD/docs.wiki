@@ -26,7 +26,7 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 
 ### Examples
 
-You can `extend` these (see `VCheckbox), however there is a learning curve to the rendering methods if you are accustomed to Vue or Angular templates. Mostly these also make good examples for developing similar components from base mixins.
+You can `extend` these (see `VCheckbox`), however there is a learning curve to the rendering methods if you are accustomed to Vue or Angular templates. Mostly these also make good examples for developing similar components from base mixins.
 
 | Component | Dependencies | Description
 | - | - | -
