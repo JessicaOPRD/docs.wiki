@@ -15,7 +15,7 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 * If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
 * Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
 
-## Summary
+### Summary of helpful mixins
 
 | Mixin | Factory? | Dependencies | Description 
 | - | - | - | -
@@ -24,8 +24,20 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 | [Selectable](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/selectable/index.ts) | ⛔ | Extends VInput | ⚪ Uses `model` [Vue feature](https://vuejs.org/v2/api/#model) to describe model property and event (`inputValue` and `change`) ⚪ Use for elements that have a raw HTML `value` property that means something other than selected/unselected in group contexts (`VCheckbox`, `VSwitch`, `VRadio`) ⚪ Manages `true`/`false` value, color, creation of internal HTML checkbox, etc ⚪ Does not seem to work with `Groupable`, use `Toggleable` instead or see `VRadio`.
 | [Toggleable](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/toggleable/index.ts) | ✔️ | | ⚪ Uses `model` [Vue feature](https://vuejs.org/v2/api/#model) to describe model property and event (`value` and `input` by default) ⚪ Manages value Boolean update and emit ⚪ Also uses `isActive` to determine state from prop value ⚪ Used by `VChip`, `VBtn`, `VListItem`
 
+### Examples
+
+You can `extend` these (see `VCheckbox), however there is a learning curve to the rendering methods if you are accustomed to Vue or Angular templates. Mostly these also make good examples for developing similar components from base mixins.
+
 | Component | Dependencies | Description
 | - | - | -
 |[VInput](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VInput/VInput.ts) | Validatable | ⚪ Creates and manages its own `internalVaue` based on an internal model event ('input' by default) ⚪ Creates and manages its own `computedId` (which I think is Vue's `_uid` per component instance) ⚪ Renders template
 | [VItem](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItem.ts) | Groupable mixin | ⚪ Maintains internal `isActive` property managed by own `toggle` method ⚪ Maintains active class for item ⚪ Renders template
-| [VItemGroup](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItemGroup.ts) | Groupable mixin (for `register`/`unregister` of child items | ⚪ Tracks and manages child items via registrable registration ⚪ Assesses value of child `value` and `internalValue` ⚪ Manages own group `internalValue` ⚪ Renders template
+| [VItemGroup](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItemGroup.ts) | Groupable mixin (for `register`/`unregister` of child items) | ⚪ Tracks and manages child items via registrable registration ⚪ Assesses value of child `value` and `internalValue` ⚪ Manages own group `internalValue` ⚪ Renders template
+
+### Remember helpful base components
+
+Remember also that Vuetify encapsulates helpful functionality in base components that can be wrapped and re-used to create more advanced components. These components are typically not used on their own, but are building blocks. Some examples are:
+
+* VInput
+* VItemGroup
+* VItem
