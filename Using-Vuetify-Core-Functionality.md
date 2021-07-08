@@ -13,14 +13,14 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 ### Why not to use
 * Officially a private API that could change, so you will need to keep up with changes (or create own repo or copy into your project)
 * If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
-* Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern
+* Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern in many cases
 
 ### Remember helpful base components if it makes more sense to use them
 
 Remember also that Vuetify encapsulates helpful re-usable functionality in base components that can be wrapped and re-used to create more advanced components. These components are typically not used on their own, but are good building blocks. Using them circumvents accessing the internal private API directly. Some examples are:
 
 * [VInput](https://vuetifyjs.com/en/components/inputs/)
-* [VItem and VItemGroup](https://vuetifyjs.com/en/components/item-groups/)
+* [VItem and VItemGroup](https://vuetifyjs.com/en/components/item-groups/) (must be used together)
 
 ### Summary of helpful mixins
 
@@ -33,7 +33,7 @@ Remember also that Vuetify encapsulates helpful re-usable functionality in base 
 
 ### Examples
 
-You can `extend` these (see `VCheckbox`), however there is a learning curve to the rendering methods if you are accustomed to Vue or Angular templates. Mostly these also make good examples for developing similar components from base mixins.
+You can `extend` existing components (see `VCheckbox`), however there is a learning curve to the rendering methods if you are accustomed to Vue or Angular templates. Mostly these make good examples for developing similar components from base mixins.
 
 | Component | Dependencies | Description
 | - | - | -
@@ -41,7 +41,7 @@ You can `extend` these (see `VCheckbox`), however there is a learning curve to t
 | [VItem](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItem.ts) | Groupable mixin | ⚪ Maintains internal `isActive` property managed by own `toggle` method ⚪ Maintains active class for item ⚪ Renders template
 | [VItemGroup](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/components/VItemGroup/VItemGroup.ts) | Groupable mixin (for `register`/`unregister` of child items) | ⚪ Tracks and manages child items via registrable registration ⚪ Assesses value of child `value` and `internalValue` ⚪ Manages own group `internalValue` ⚪ Renders template
 
-#### Extending
+#### Basic extending
 
 ```js
 import VCheckbox from 'vuetify/es5/components/VCheckbox/VCheckbox'
@@ -49,6 +49,84 @@ import VCheckbox from 'vuetify/es5/components/VCheckbox/VCheckbox'
 export default VCheckbox.extend({
   name: 'op-jumbo-checkbox'
 })
+```
+
+#### Registering child with a grouping parent
+
+There are a few problematic or verbose ways to do this in Vue. The worst is probably to access the parent directly from the child:
+
+```js
+mounted() {
+  // Attempt to register this with a grouping parent automagically
+  if (
+    this.$parent &&
+    this.$parent.$vnode.componentOptions.tag === 'op-photo-chip-group' &&
+    isFunction(this.$parent.register)
+  ) {
+    this.$parent.register(this)
+  }
+},
+```
+
+This works but is fragile, and requires a direct parent-child relationship (the child cannot be further nested in other elements).
+
+Another way is do manual registration by passing a registration function via scoped slots. There may be cases where this makes sense, but it does require awkward passing.
+
+```js
+mounted() {
+  // Allow manual registration signal
+  this.$emit('register', this)
+},
+```
+
+In the parent template:
+
+```html
+<v-input :error-messages="errors">
+  <slot :register="register"></slot>
+</v-input>
+```
+
+```js
+register(item) {
+  // Append to internal items array
+}
+```
+
+In use:
+
+```html
+<op-large-chip-group #default="{ register }">
+  <op-large-chip @register="register($event)"></op-large-chip-group>
+</op-large-chip-group>
+```
+
+Another way similar to the method above is to access the parent's API via `$refs` to invoke the register method.
+
+The least messy way is to make use of Vue's `provide`/`inject` [feature](https://vuejs.org/v2/api/#provide-inject). Vuetify's `Registrable` mixin wraps this behavior. A namespace is provided by the parent:
+
+```js
+provide() {
+  return {
+    photoChipGroup: this
+  }
+},
+```
+
+Which the child uses:
+
+```js
+<script>
+import { factory as GroupableFactory } from 'vuetify/es5/mixins/groupable'
+
+export default {
+  name: 'op-photo-chip',
+
+  mixins: [GroupableFactory('photoChipGroup')],
+
+  // Rest of component
+}
+</script>
 ```
 
 ### Some naming conventions to use in your own components
