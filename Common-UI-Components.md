@@ -1,6 +1,6 @@
 ## Material Design
 
-I feel this is a good foundational breakdown, based on what is probably a lot of resources and research. You can spend time with [Google's Material Design UI library](https://material.io/components?platform=web) and [implementation](https://github.com/material-components/material-components-web ([browseable demos here](https://material-components.github.io/material-components-web-catalog/)).  There are many popular Material Design libraries implemented atop Angular, React, and Vue, of varying quality. For many years Google did not provide an actual implementation, just design guidelines.
+I feel this is a good foundational breakdown, based on what is probably a lot of resources and research. You can spend time with [Google's Material Design UI library](https://material.io/components?platform=web) and [implementation](https://github.com/material-components/material-components-web) ([browseable demos here](https://material-components.github.io/material-components-web-catalog/)).  There are many popular Material Design libraries implemented atop Angular, React, and Vue, of varying quality. For many years Google did not provide an actual implementation, just design guidelines.
 
 One risk in adopting Material Design is that many apps and websites begin to look alike. The [Material Design studies](https://material.io/design/material-studies/about-our-material-studies.html) show ways personality and marketing can still be applied to base components.
 
