@@ -45,6 +45,8 @@ Other popular UI trends and conventions:
 
 Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. There are very tricky to implement. A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/).
 
+Material Design tabs are technically a slide group.
+
 #### Natural language search
 
 An [example here](https://tympanus.net/Tutorials/NaturalLanguageForm/) (found by our dev friends over at Business Oregon)
