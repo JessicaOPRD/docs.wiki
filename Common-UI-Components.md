@@ -1,0 +1,34 @@
+
+
+## Material Design
+
+I feel this is a good foundational breakdown, based on what is probably a lot of resources and research. You can spend time with [Google's Material Design UI library](https://material.io/components?platform=web) and [implementation](https://github.com/material-components/material-components-web). There are many popular Material Design libraries implemented atop Angular, React, and Vue, of varying quality. For many years Google did not provide an actual implementation, just design guidelines.
+
+One risk in adopting Material Design is that many apps and websites begin to look alike. The Material Design studies show ways personality and marketing can still be applied to base components.
+
+The components alone also do not create a beautiful app. A designer is still needed to determine layout, composition, flow, colors, etc. But the components do serve as popular, familiar conventions to build on.
+
+| Component | Type | Notes
+| - | - | -
+| [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | Navigation |
+| [Top Nav Bar](https://material.io/components/app-bars-top) | Navigation |
+| [Backdrop](https://material.io/components/backdrop) | Navigation | ⚪ Newer component
+| [Button](https://material.io/components/buttons) | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case
+| [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | Button |
+| [Card](https://material.io/components/cards) | Grouping / Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me 
+| [Checkbox](https://material.io/components/checkboxes) | Input |
+| [Chip](https://material.io/components/chips) | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components)
+| [Data Table](https://material.io/components/data-tables) | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar
+| [Date Picker](https://material.io/components/date-pickers) | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range
+| [Dialog](https://material.io/components/dialogs) | Modal | ⚪ For anything complicated consider full-screen variant
+| [Divider](https://material.io/components/divider) | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings
+| [Image lists](https://material.io/components/image-lists) | Media / Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive
+| [List](https://material.io/components/lists) | Listing | ⚪ Inevitable card vs. list debate -- cards tend to take up more space and work well for "discovery", listings are good when many list items are expected for "findability" ⚪ Horizontally compresses on mobile -- does not stack well and I often have to hide certain data in the list item
+
+## Additional
+
+As UI trends and conventions have moved forward, I have sensed the emergence (or re-discovery) of other popular components or approaches.
+
+#### Natural language search
+
+An [example here](https://tympanus.net/Tutorials/NaturalLanguageForm/) (found by our dev friends over at Business Oregon)
