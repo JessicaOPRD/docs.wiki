@@ -51,7 +51,7 @@ Material Design tabs are technically a slide group.
 
 An [example here](https://tympanus.net/Tutorials/NaturalLanguageForm/) (found by our dev friends over at Business Oregon)
 
-### Using native features
+## Using native features
 
 Because form elements (dropdowns, date pickers, etc) are tied to the operating system and browser, there is a lot of variability in quality. However, sometimes the native feature is more intuitive or preferred for a certain device. I have long thought that I prefer native selection tools on an iPhone, for instance.
 
