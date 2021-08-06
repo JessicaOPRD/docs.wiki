@@ -1,5 +1,3 @@
-# Interactive Map Visualizations
-
 Ideally these are not tile-driven solutions, but vector-based visualizations. Most **mapping containers** rely on vector or raster **tiles** sourced by an external **map provider** (such as Leaflet loading OpenStreetMap or Mapbox tiles). Many big players in this space are both the container and the provider (Google Maps, Esri, Mapbox). Here I'm thinking more basic visualizations that should not require tiles.
 
 ## Dynamic
