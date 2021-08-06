@@ -1,0 +1,19 @@
+# Interactive Map Visualizations
+
+Ideally these are not tile-driven solutions, but vector-based visualizations. Most **mapping containers** rely on vector or raster **tiles** sourced by an external **map provider** (such as Leaflet loading OpenStreetMap or Mapbox tiles). Many big players in this space are both the container and the provider (Google Maps, Esri, Mapbox). Here I'm thinking more basic visualizations that should not require tiles.
+
+## Dynamic
+
+| Tool | Type | Notes
+| - | - | -
+| [D3](https://d3js.org/) | JavaScript library | ⚪ Follows jQuery conventions (chaining) ⚪ Reads GeoJSON ⚪ Can fine-tune projection, but may require fiddling ⚪ Need to source own base features, which can be ideal for very simple visualizations
+
+## Static
+
+| Tool | Type | Notes
+| - | - | -
+| [ai2html](http://ai2html.org/) | Adobe Illustrator plugin | ⚪ Made and used by New York Times for map visualizations ⚪ May be outdated and/or not work with newer versions of Illustrator, but seems to be getting used by NYT in 2021
+
+## Helpful links
+
+🔗 [Top 19 geovisualization tools](https://geoawesomeness.com/top-19-online-geovisualization-tools-apis-libraries-beautiful-maps/)
