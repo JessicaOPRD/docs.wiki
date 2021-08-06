@@ -12,7 +12,7 @@ Ideally these are not tile-driven solutions, but vector-based visualizations. Mo
 
 | Tool | Type | Notes
 | - | - | -
-| [ai2html](http://ai2html.org/) | Adobe Illustrator plugin | ⚪ Made and used by New York Times for map visualizations ⚪ May be outdated and/or not work with newer versions of Illustrator, but seems to be getting used by NYT in 2021
+| [ai2html](http://ai2html.org/) | Adobe Illustrator to SVG plugin | ⚪ Made and used by New York Times for map visualizations ⚪ May be outdated and/or not work with newer versions of Illustrator, but seems to be getting used by NYT in 2021
 
 ## Helpful links
 
