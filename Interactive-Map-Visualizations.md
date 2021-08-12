@@ -4,7 +4,8 @@ Ideally these are not tile-driven solutions, but vector-based visualizations. Mo
 
 | Tool | Type | Notes
 | - | - | -
-| [D3](https://d3js.org/) | JavaScript library | ⚪ Follows jQuery conventions (chaining) ⚪ Reads GeoJSON ⚪ Can fine-tune projection, but may require fiddling ⚪ Need to source own base features, which can be ideal for very simple visualizations
+| [D3](https://d3js.org/) | JavaScript library | ⚪ Follows jQuery conventions (chaining) ⚪ Reads GeoJSON ⚪ Can fine-tune projection, but may require fiddling ⚪ Need to source own base features, which can be ideal for very simple visualizations ⚪ [Example here](https://observablehq.com/@mbostock/walmarts-growth)
+| [Mapbox GL JS](https://learnui.design/) | JavaScript container | ⚪ Optimized for vector layers ⚪ Maybe tiles? You need a source, so it is a container ⚪ [Washington Post](https://www.washingtonpost.com/graphics/2020/national/coronavirus-us-cases-deaths/) uses for at least recent map visualizations
 
 ## Static
 
