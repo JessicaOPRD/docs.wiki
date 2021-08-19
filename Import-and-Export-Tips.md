@@ -32,4 +32,4 @@ Next compile by declaring a load path:
 sass --load-path=node_modules path/to/src.sass path/to/dist.css"
 ```
 
-The seems to work with both `sass` (^1.25.0) and `sass-loader` (^8.0.2). I'm not sure when the `~` became optional. Or was it always? 😦
+This works with both `sass` (^1.25.0) and `sass-loader` (^8.0.2). I'm not sure when the `~` became optional.
