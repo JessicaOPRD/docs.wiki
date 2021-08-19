@@ -18,4 +18,18 @@ If your Sass files will be loaded through Webpack's `sass-loader`, you can impor
 
 Which points to 'node_modules/vuetify/src/styles/styles.sass'.
 
-However, if you need to build a stand-alone CSS file that is not present in your JavaScript, it makes more sense to built directly with your Sass compiler. Unfortunately this is where the magic of Webpack might come back and haunt you, as it will not recognize this alias and your conversion will fail.
+However, if you need to build a stand-alone CSS file that is not present in your JavaScript, but still uses the same source files, it makes more sense to build directly with your Sass compiler. Unfortunately this is where the magic of Webpack might haunt you, as the `~` is not recognized by `dart-sass`/`sass`.
+
+The solution I have found is to remove the tilde from the Sass files:
+
+```scss
+@import 'vuetify/src/styles/styles.sass';
+```
+
+Next compile by declaring a load path:
+
+```
+sass --load-path=node_modules path/to/src.sass dist/path/to/dist.css"
+```
+
+The seems to work with both `sass` (1.25.0) and `sass-loader` (^8.0.2). I'm not sure when the `~` became optional. Or was it always? 😦
