@@ -22,7 +22,20 @@ This will apply light and dark classes to your components, which is why the Vuet
 | [styles/elements/_typography](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/elements/_typography.sass) | `v-application` typography styles (not H1-H6 tags, only old display class names)
 | [styles/generic/_colors]() | `v-application` text and background color-based classes
 
-In the past I have attempted to import files like `_typography` and extend them. I was successful but there were side-effects from the import (replicated styles in the final output), because these files do not house mixins. It's probably better to either create mixins that reference the same variables or copy/paste the properties (YEAH I KNOW).
+I need to dig more, but I believe other styles and CSS `:root` variables may get applied at runtime via JavaScript?
+
+## Avoid accidentally duplicating styles
+
+In the past I have attempted to import files like `_typography` and `@extend` them like so:
+
+```sass
+@import 'vuetify/src/styles/elements/_typography'
+
+h1
+  @extend .display-2
+```
+
+I was successful but there were side-effects from the import because these files do not house mixins, but actual styles to be printed. This can lead to unwanted duplication when you are really trying to re-use existing styles. It's probably better to either create mixins that reference the same variables or copy/paste the properties (YEAH I KNOW). If it's a mixin or a collection of variables you can import it as often as you need to reference it. This is definitely an honorary "imports can be evil" issue.
 
 Here is an example of a custom mixin to re-create heading styles:
 
