@@ -53,6 +53,8 @@ An [example here](https://tympanus.net/Tutorials/NaturalLanguageForm/) (found by
 
 ## Using native features
 
+### Form input
+
 Because form elements (dropdowns, date pickers, etc) are tied to the operating system and browser, there is a lot of variability in quality. However, sometimes the native feature is more intuitive or preferred for a certain device. I have long thought that I prefer native selection tools on an iPhone, for instance.
 
 One approach is to develop different input components for different screens.
@@ -60,3 +62,7 @@ One approach is to develop different input components for different screens.
 | Input | Notes | Examples
 | - | - | -
 | Select/Dropdown | | [Nordstrom sort order, mobile only](https://www.nordstrom.com/browse/women/new)
+
+### Leaving the page
+
+I have written my own dialogs to warn users about unsaved content. Increasingly I do see this implemented with a native dialog. Stubbing this to look into reasons this is preferred (guessing better use of built-in browser feature, convenience).
