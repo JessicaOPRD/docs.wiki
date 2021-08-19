@@ -16,5 +16,5 @@ This will apply light and dark classes to your components, which is why the Vuet
 
 | File | Notes
 | - | -
-| components/VApp/VApp | `v-application` background color and text colors
+| components/VApp/VApp | body background color and text colors
 | styles/utilities/_text | `v-application` `font-weight` class
