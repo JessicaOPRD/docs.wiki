@@ -52,5 +52,6 @@ In use:
 
 ```sass
 h1
-  @include op-extend-heading('display-1')
+  @media #{map-get($display-breakpoints, 'xs-only')}
+    @include op-extend-heading('display-1')
 ```
