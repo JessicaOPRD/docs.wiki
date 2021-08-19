@@ -55,3 +55,5 @@ h1
   @media #{map-get($display-breakpoints, 'xs-only')}
     @include op-extend-heading('display-1')
 ```
+
+This is also why I am not a fan of using the tag names as class names.
