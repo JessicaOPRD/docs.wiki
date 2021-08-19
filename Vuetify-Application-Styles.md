@@ -21,3 +21,36 @@ This will apply light and dark classes to your components, which is why the Vuet
 | styles/elements/_global | `v-application` font-family and line-height
 | [styles/elements/_typography](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/styles/elements/_typography.sass) | `v-application` typography styles (not H1-H6 tags, only old display class names)
 | [styles/generic/_colors]() | `v-application` text and background color-based classes
+
+In the past I have attempted to import files like `_typography` and extend them. I was successful but there were side-effects from the import (replicated styles in the final output), because these files do not house mixins. It's probably better to either create mixins that reference the same variables or copy/paste the properties (YEAH I KNOW).
+
+Here is an example of a custom mixin to re-create heading styles:
+
+```sass
+=op-extend-heading($name)
+  @if $name == 'display-4'
+    $name: 'h1'
+  @else if $name  == 'display-3'
+    $name: 'h2'
+  @else if $name == 'display-2'
+    $name: 'h3'
+  @else if $name == 'display-1'
+    $name: 'h4'
+  @else if $name == 'headline'
+    $name: 'h5'
+  @else if $name == 'title'
+    $name: 'h6'
+
+  font-size: map-deep-get($headings, $name, 'size') !important
+  font-weight: map-deep-get($headings, $name, 'weight')
+  line-height: map-deep-get($headings, $name, 'line-height')
+  letter-spacing: map-deep-get($headings, $name, 'letter-spacing') !important
+  font-family: map-deep-get($headings, $name, 'font-family') !important
+```
+
+In use:
+
+```sass
+h1
+  @include op-extend-heading('display-1')
+```
