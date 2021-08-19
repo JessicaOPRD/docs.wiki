@@ -3,17 +3,26 @@
 Vuetify offers many compositional mixins that may be helpful to developers who already use the Vuetify library.
 
 ### Why to use
-* Well-designed and get a lot of use
-* Standardized approach for many needed behaviors
-* Custom components built on them will be consistent with Vuetify library
-* Can import and use with ES5+ or Typescript
-* Good training wheels for learning re-usable Vue patterns
-* Handle many accessibility/Section 508 needs
+🟢 Well-designed and get a lot of use
+
+🟢 Standardized approach for many needed behaviors
+
+🟢 Custom components built on them will be consistent with Vuetify library
+
+🟢 Can import and use with ES5+ or Typescript
+
+🟢 Good training wheels for learning re-usable Vue patterns
+
+🟢 Handle many accessibility/Section 508 needs
 
 ### Why not to use
-* Officially a private API that could change, so you will need to keep up with changes (or create own repo or copy into your project)
-* If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
-* Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern in many cases
+🔴 Officially a private API that could change, so you will need to keep up with changes (or create own repo or copy into your project)
+
+🔴 If unfamiliar with TypeScript, need to learn to read it or refer to compiled ES5 (which is not on GitHub?)
+
+🟡 Vuetify source uses pattern that may be different to many Vue developers (`render` instead of `<template>`), but mixins can be used regardless of pattern in many cases
+
+🔴 If using ES5 import, may add to your build size – I need to explore this more
 
 Read more about Vue's render function and related features [in the Vue docs](https://vuejs.org/v2/guide/render-function.html).
 
