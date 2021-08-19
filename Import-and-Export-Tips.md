@@ -29,7 +29,7 @@ The solution I have found is to remove the tilde from the Sass files:
 Next compile by declaring a load path:
 
 ```
-sass --load-path=node_modules path/to/src.sass dist/path/to/dist.css"
+sass --load-path=node_modules path/to/src.sass path/to/dist.css"
 ```
 
 The seems to work with both `sass` (^1.25.0) and `sass-loader` (^8.0.2). I'm not sure when the `~` became optional. Or was it always? 😦
