@@ -16,9 +16,11 @@ I collect these examples to get a sense of conventions used for APIs that handle
 
 ## [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
 
+### `https://res.cloudinary.com/demo/image/upload/c_scale,w_0.5/sample.jpg`
+
 * 1-2 letter qualifier params included as URL segment
 * Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
-
+`
 | Qualifier key | Meaning | Example | Notes |
 | - | - | - | - |
 | `ar` | Aspect ratio | `ar_1.5` | |
@@ -29,6 +31,8 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | `w` | Width | `c_scale,w_100` | | 
 
 ## [imgix Image URL API](https://docs.imgix.com/apis/rendering)
+
+### `https://assets.imgix.net/examples/leaves.jpg?w=400&dl=medium.jpg`
 
 * Query parameters attached to end of normal image GET request
 * Many param names are 1-3 characters only, but not all
