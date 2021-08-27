@@ -1,0 +1,29 @@
+This seemingly simple topic confuses every time. A good primer is [A Guide to Responsive Images Syntax in HTML](https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/). Another older breakdown is [Responsive Images 101](https://cloudfour.com/thinks/responsive-images-101-definitions/).
+
+This is tricky enough that many popular CDNs bake responsive imagery into their service.
+
+# Examples
+
+Note many examples are created to demonstrate shortcomings.
+
+| Title | Method | Notes |
+| - | - | - |
+| [2x Responsive Example](https://codepen.io/chriscoyier/pen/wvKMGbK) | Requests image from Cloudinary API using dynamic params `c_scale,f_auto,q_auto,w_600` in GET request | Offers savings for 1x devices, but the image is still way too large relative to use
+
+# Sample Dynamic Media APIs
+
+I collect these examples to get a sense of conventions used for APIs that handle responsive imagery. My first time using and becoming familiar with letter-based short-hand was with server-side image processing libraries and frameworks. I'm assuming the convention starts there.
+
+## [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
+
+* Qualifier params included as URL segment
+* Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
+
+| Qualifier key | Meaning | Example | Notes |
+| - | - | - | - |
+| `ar` | Aspect ratio | `ar_1.5` | |
+| `c` | Crop | `c_crop,h_150,w_200` | ⚪ Various crop "modes" (`fill`, `fill_pad`, `fit`, `scale`, etc) ⚪ Must be used in combination with 2 of 3: height, width, aspect ratio |
+| `g` | Gravity (origin) | `c_crop,g_north_west,h_150,w_150` | |
+| `h` | Height | `c_scale,h_150` | |
+| `q` | Quality | `q_100` | |
+| `w` | Width | `c_scale,w_100` | | 
