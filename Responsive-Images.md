@@ -2,7 +2,14 @@ This seemingly simple topic confuses every time. A good and recent primer is [A 
 
 This is tricky enough that many popular CDNs bake responsive imagery into their service. It is also not difficult to create a basic image transformation API yourself (width, height, crop, quality). However the issue of determining which images to request at all remains. Despite good intentions browsers have not determined a great way to handle this problem, as the necessary (and oft omitted) `sizes` attribute is tricky for humans to figure out.
 
-# Examples
+## Problems ▶️ Solutions
+
+| Problem | Type | Solution |
+| - | - | - |
+| Want to serve appropriate full-width image – same width (=`100vw`) as known layout breakpoints (**viewport dependent**) | Image size 📏 | Use `<img>` `srcset`, no need to use `sizes` |
+| Want to serve appropriate in-column image – less than width (<`100vw`) of known layout breakpoints (**layout dependent**) | Image size 📏 | Use `<img>` `srcset`, will need to use `sizes` to guesstimate or use automated tooling; if sizes is omitted image will be served full-width to device (more of an issue for larger formats) |
+
+## Examples
 
 Note many examples are created to demonstrate shortcomings.
 
@@ -10,13 +17,13 @@ Note many examples are created to demonstrate shortcomings.
 | - | - | - |
 | [2x Responsive Example](https://codepen.io/chriscoyier/pen/wvKMGbK) | Requests image from Cloudinary API using dynamic params `c_scale,f_auto,q_auto,w_600` in GET request | Offers savings for 1x devices, but the image is still way too large relative to use
 
-# Sample Dynamic/Transform Media APIs
+## Sample Dynamic/Transform Media APIs
 
 I collect these examples to get a sense of conventions used for APIs that handle responsive imagery. My first time using and becoming familiar with letter-based short-hand was with server-side image processing libraries and frameworks. I'm assuming the convention starts there.
 
-## [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
+### [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
 
-### `https://res.cloudinary.com/demo/image/upload/c_scale,w_0.5/sample.jpg`
+#### `https://res.cloudinary.com/demo/image/upload/c_scale,w_0.5/sample.jpg`
 
 * 1-2 letter qualifier params included as URL segment
 * Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
@@ -30,9 +37,9 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | `q` | Quality | `q_100` | |
 | `w` | Width | `c_scale,w_100` | | 
 
-## [imgix Image URL API](https://docs.imgix.com/apis/rendering)
+### [imgix Image URL API](https://docs.imgix.com/apis/rendering)
 
-### `https://assets.imgix.net/examples/leaves.jpg?w=400&dl=medium.jpg`
+#### `https://assets.imgix.net/examples/leaves.jpg?w=400&dl=medium.jpg`
 
 * Query parameters attached to end of normal image GET request
 * Many param names are 1-3 characters only, but not all
