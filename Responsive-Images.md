@@ -13,7 +13,7 @@ This is tricky enough that many popular CDNs bake responsive imagery into their 
 
 ### Allow 100vw images up to max breakpoint
 
-As seen on Behance. Notice some URI segment params in their own API. Interesting that the optimization is set to presumably 100% on larger display images (assuming better Internet?). Behance users are also likely be technologically privileged. This is a decent simplified approach.
+As seen on Behance. Notice some URI segment params in their own API. Interesting that the optimization is set to presumably 100% on larger display images (assuming better Internet?). Behance users are also more likely to be technologically privileged. This is a decent simplified approach.
 
 ```html
 <img
