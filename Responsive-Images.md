@@ -7,9 +7,28 @@ This is tricky enough that many popular CDNs bake responsive imagery into their 
 | Problem | Type | Solution |
 | - | - | - |
 | Want to serve appropriate full-width image – same width (=`100vw`) as known layout breakpoints (**viewport dependent**) | Image size 📏 | Use `<img>` `srcset`, no need to use `sizes` |
-| Want to serve appropriate in-column image – less than width (<`100vw`) of known layout breakpoints (**layout dependent**) | Image size 📏 | Use `<img>` `srcset`, will need to use `sizes` to guesstimate or use automated tooling; if sizes is omitted image will be served full-width to device (more of an issue for larger formats) |
+| Want to serve appropriate in-column image – less than width (<`100vw`) of known layout breakpoints (**layout dependent**) | Image size 📏 | Use `<img>` `srcset`, will need to use `sizes` to guesstimate or use automated tooling; if sizes is omitted image will be served full-width to device (more of an issue for larger formats); Behance simplifies by using `sizes` to enforce `100vw` up to the highest breakpoint (see below) |
 
-## Examples
+## Example `sizes` strategies
+
+### Allow 100vw images up to max breakpoint
+
+As seen on Behance. Notice some URI segment params in their own API. Interesting that the optimization is set to presumably 100% on larger display images (assuming better Internet?). Behance users are also likely be technologically privileged. This is a decent simplified approach.
+
+```html
+<img
+  src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/image.png"
+  srcset="
+    https://mir-s3-cdn-cf.behance.net/project_modules/disp/image.png 600w,
+    https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/image.png 1200w,
+    https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/image.png 1400w,
+    https://mir-s3-cdn-cf.behance.net/project_modules/fs/image.png 1920w,
+  "
+  sizes="(max-width: 1920px) 100vw, 1920px"
+>
+```
+
+## Example transform APIs
 
 Note many examples are created to demonstrate shortcomings.
 
