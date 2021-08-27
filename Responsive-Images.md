@@ -42,7 +42,7 @@ I collect these examples to get a sense of conventions used for APIs that handle
 
 ### [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
 
-#### `https://res.cloudinary.com/demo/image/upload/c_scale,w_0.5/sample.jpg`
+**`https://res.cloudinary.com/demo/image/upload/c_scale,w_0.5/sample.jpg`**
 
 * 1-2 letter qualifier params included as URL segment
 * Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
@@ -58,7 +58,7 @@ I collect these examples to get a sense of conventions used for APIs that handle
 
 ### [imgix Image URL API](https://docs.imgix.com/apis/rendering)
 
-#### `https://assets.imgix.net/examples/leaves.jpg?w=400&dl=medium.jpg`
+**`https://assets.imgix.net/examples/leaves.jpg?w=400&dl=medium.jpg`**
 
 * Query parameters attached to end of normal image GET request
 * Many param names are 1-3 characters only, but not all
@@ -73,4 +73,18 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | `fit` and `crop` | Resize/crop mode | `fit=clip&w=100&h=100`, `fit=crop&crop=left,bottom` | ⚪ Many modes (`crop`, `fill`, `facearea`, `fillmax`, etc) ⚪ Must be used in combination with: width, height ⚪ `crop` seems to really control origin |
 | `h` | Height | `h=150` | |
 | `q` | Quality | `q=75` | |
+| `w` | Width | `w=150` | | 
+
+### [Netlify Transform API](https://docs.netlify.com/large-media/transform-images/#request-transformations)
+
+**`/images/apples.jpg?nf_resize=fit&w=300&h=400`**
+
+* Query parameters attached to end of normal image GET request
+* Width and height names represented by letter, other params longer names
+* More basic options
+
+| Param | Meaning | Example | Notes |
+| - | - | - | - |
+| `resize` | Resize/crop mode | `nf_resize=fit&w=300`, `?nf_resize=smartcrop&w=300&h=300` | ⚪ Limited modes (`fit` and `smartcrop`), but uses [smartcrop.js](https://github.com/jwagner/smartcrop.js) ⚪ Depending on mode need either one dimension or both (crop) |
+| `h` | Height | `h=150` | |
 | `w` | Width | `w=150` | | 
