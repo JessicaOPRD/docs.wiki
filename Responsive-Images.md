@@ -38,6 +38,7 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | Param | Meaning | Example | Notes |
 | - | - | - | - |
 | `ar` | Aspect ratio | `ar=9:1&fit=crop` | |
+| `dl` | Download | `dl`, `dl=medium` | ⚪ Supports `medium`, `small`, and empty value for original |
 | `dpr` | Device pixel ratio | `dpr=2` | |
 | `fit` and `crop` | Resize/crop mode | `fit=clip&w=100&h=100`, `fit=crop&crop=left,bottom` | ⚪ Many modes (`crop`, `fill`, `facearea`, `fillmax`, etc) ⚪ Must be used in combination with: width, height ⚪ `crop` seems to really control origin |
 | `h` | Height | `h=150` | |
