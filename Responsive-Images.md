@@ -1,6 +1,6 @@
-This seemingly simple topic confuses every time. A good primer is [A Guide to Responsive Images Syntax in HTML](https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/). Another older breakdown is [Responsive Images 101](https://cloudfour.com/thinks/responsive-images-101-definitions/).
+This seemingly simple topic confuses every time. A good and recent primer is [A Guide to Responsive Images Syntax in HTML](https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/). Another older breakdown is [Responsive Images 101](https://cloudfour.com/thinks/responsive-images-101-definitions/).
 
-This is tricky enough that many popular CDNs bake responsive imagery into their service.
+This is tricky enough that many popular CDNs bake responsive imagery into their service. It is also not difficult to create a basic image transformation API yourself (width, height, crop, quality). However the issue of determining which images to request at all remains. Despite good intentions browsers have not determined a great way to handle this problem, as the necessary (and oft omitted) `sizes` attribute is tricky for humans to figure out.
 
 # Examples
 
