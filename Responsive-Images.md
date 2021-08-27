@@ -88,3 +88,21 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | `resize` | Resize/crop mode | `nf_resize=fit&w=300`, `?nf_resize=smartcrop&w=300&h=300` | ⚪ Limited modes (`fit` and `smartcrop`), but uses [smartcrop.js](https://github.com/jwagner/smartcrop.js) ⚪ Depending on mode need either one dimension or both (crop) |
 | `h` | Height | `h=150` | |
 | `w` | Width | `w=150` | | 
+
+### [Cloudflare Responsive Images API](https://developers.cloudflare.com/image-resizing/responsive-images)
+
+**`image/fit=contain,width=320/assets/hero.jpg`**
+
+* Full name qualifier params AND in many cases 1-letter alternative param
+* `=` to define value
+* Comma-separated in case of multiple params
+* Intuitive fit/crop modes
+* Resizes/crops are cached for limited time?
+
+| Qualifier key | Meaning | Example | Notes |
+| - | - | - | - |
+| `fit` | Crop mode | `fit=scale-down,width=1920` | ⚪ Various "modes" (`scale-down`, `contain`, `cover`, `crop`, `pad`) |
+| `gravity`, `g` | Gravity | `gravity=left` | ⚪ Weighted side, more abstract than origin, but can specify XxY point |
+| `height`, `h` | Height | `height=150` | |
+| `quality`, `q` | Quality | `width=80,quality=75` | |
+| `width`, `w` | Width | `width=80` | | 
