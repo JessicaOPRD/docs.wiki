@@ -28,7 +28,7 @@ As seen on Behance. Notice some URI segment params in their own API. Interesting
 >
 ```
 
-## Example transform APIs
+## Isolated examples
 
 Note many examples are created to demonstrate shortcomings.
 
