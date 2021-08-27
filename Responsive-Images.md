@@ -16,14 +16,30 @@ I collect these examples to get a sense of conventions used for APIs that handle
 
 ## [Cloudinary Transformation API](https://cloudinary.com/documentation/transformation_reference)
 
-* Qualifier params included as URL segment
+* 1-2 letter qualifier params included as URL segment
 * Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
 
 | Qualifier key | Meaning | Example | Notes |
 | - | - | - | - |
 | `ar` | Aspect ratio | `ar_1.5` | |
-| `c` | Crop | `c_crop,h_150,w_200` | ⚪ Various crop "modes" (`fill`, `fill_pad`, `fit`, `scale`, etc) ⚪ Must be used in combination with 2 of 3: height, width, aspect ratio |
+| `c` | Crop mode | `c_crop,h_150,w_200` | ⚪ Various crop "modes" (`fill`, `fill_pad`, `fit`, `scale`, etc) ⚪ Must be used in combination with 2 of 3: height, width, aspect ratio |
 | `g` | Gravity (origin) | `c_crop,g_north_west,h_150,w_150` | |
 | `h` | Height | `c_scale,h_150` | |
 | `q` | Quality | `q_100` | |
 | `w` | Width | `c_scale,w_100` | | 
+
+## [imgix Image URL API](https://docs.imgix.com/apis/rendering)
+
+* Query parameters attached to end of normal image GET request
+* Many param names are 1-3 characters only, but not all
+* Unsure how this is achieved, but guessing server config and/or redirecting
+* Very intuitive
+
+| Param | Meaning | Example | Notes |
+| - | - | - | - |
+| `ar` | Aspect ratio | `ar=9:1&fit=crop` | |
+| `dpr` | Device pixel ratio | `dpr=2` | |
+| `fit` and `crop` | Resize/crop mode | `fit=clip&w=100&h=100`, `fit=crop&crop=left,bottom` | ⚪ Many modes (`crop`, `fill`, `facearea`, `fillmax`, etc) ⚪ Must be used in combination with: width, height ⚪ `crop` seems to really control origin |
+| `h` | Height | `h=150` | |
+| `q` | Quality | `q=75` | |
+| `w` | Width | `w=150` | | 
