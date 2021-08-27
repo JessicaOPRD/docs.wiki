@@ -20,7 +20,7 @@ I collect these examples to get a sense of conventions used for APIs that handle
 
 * 1-2 letter qualifier params included as URL segment
 * Comma-separated in case of multiple qualifiers: `c_scale,f_auto,q_auto,w_600`
-`
+
 | Qualifier key | Meaning | Example | Notes |
 | - | - | - | - |
 | `ar` | Aspect ratio | `ar_1.5` | |
