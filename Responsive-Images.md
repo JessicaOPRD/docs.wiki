@@ -98,6 +98,7 @@ I collect these examples to get a sense of conventions used for APIs that handle
 * Comma-separated in case of multiple params
 * Intuitive fit/crop modes
 * Resizes/crops are cached for limited time?
+* Lots of [good information/overview](https://developers.cloudflare.com/image-resizing/controlling-origin-access) about a transform API in the documentation
 
 | Qualifier key | Meaning | Example | Notes |
 | - | - | - | - |
