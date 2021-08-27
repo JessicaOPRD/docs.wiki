@@ -10,7 +10,7 @@ Note many examples are created to demonstrate shortcomings.
 | - | - | - |
 | [2x Responsive Example](https://codepen.io/chriscoyier/pen/wvKMGbK) | Requests image from Cloudinary API using dynamic params `c_scale,f_auto,q_auto,w_600` in GET request | Offers savings for 1x devices, but the image is still way too large relative to use
 
-# Sample Dynamic Media APIs
+# Sample Dynamic/Transform Media APIs
 
 I collect these examples to get a sense of conventions used for APIs that handle responsive imagery. My first time using and becoming familiar with letter-based short-hand was with server-side image processing libraries and frameworks. I'm assuming the convention starts there.
 
