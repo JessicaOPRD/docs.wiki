@@ -1,3 +1,5 @@
+The creator of the QR code (Denso Wave) provides [a website with a lot of good information](https://www.qrcode.com/en/).
+
 Remember that due to error correction QR codes can be up to ~30% wrong and still be readable! This leaves room for creative manipulations.
 
 | Tool | Type | Notes
