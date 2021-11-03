@@ -81,3 +81,14 @@ function RadioChipInput($scope, $element, $attrs, ctrls) {
 </div>
 ```
 
+### Wrap the root element's children in a new tag via the `compile` function
+
+As [shown on Stack Overflow](https://stackoverflow.com/a/14107024).
+
+```js
+function(tElement, attrs) {
+  var content = angular.element('<div class="row"></div>')
+  content.append(tElement.children());
+  tElement.replaceWith(content);
+}
+```
