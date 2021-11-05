@@ -1,6 +1,8 @@
 # Invoking event handler (function) passing child data to parent scope
 
-## AngularJS (scope-based)
+## AngularJS
+
+You do not have to rely on `$scope` beyond the component definition for this to work.
 
 If the event is custom (not `ng-change` from `ng-model`, etc), the following will work:
 
