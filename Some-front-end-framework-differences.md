@@ -19,7 +19,7 @@ if (angular.isDefined($attrs.opSpecialChange)) {
   vm.onSpecialChange(emittedValue);
 }
 ```
-I recall it's not enough to attempt `angular.isFunction(vm.onSpecialChange)` with this setup. I think it may always exist as a function when defined with `&`, even the handler isn't actually in use.
+I recall it's not enough to attempt `angular.isFunction(vm.onSpecialChange)` with this setup. I think it may always exist as a function when defined with `&`, even if a handler hasn't actually been assigned.
 
 In the parent the assignment will look like:
 
