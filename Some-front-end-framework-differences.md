@@ -40,3 +40,40 @@ function onSeatCapacityChange(emittedValue) {
   console.log('The value has changed', emittedValue);
 }
 ```
+
+# Creating template-level reference to component API
+
+My first convention was to explicitly name this property `api`. However, in newer frameworks I often we the `ref` attribute used for this purpose.
+
+## AngularJS
+
+This can be done by assigning an object as a property within the component.
+
+```js
+scope: {
+  api: '=?opApi'
+},
+```
+
+```js
+angular.extend(vm, {
+  api: {}
+});
+```
+
+The intended "public" functions can be assigned like so:
+
+```js
+angular.extend(vm.api, {
+  getNumPages: getNumPages
+});
+```
+
+The reference will be captured like so from the parent:
+
+```js
+<op-pagination
+  op-api="$ctrl.paginationApi"
+>
+</op-pagination>
+```
