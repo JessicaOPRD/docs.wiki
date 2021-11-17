@@ -14,7 +14,7 @@ scope: {
 }
 ```
 
-When triggering `onSpecialChange`, confirm it exists:
+When triggering the local/internal `onSpecialChange` handler in the child, confirm a parent handler was provided on the parent instance:
 
 ```js
 if (angular.isDefined($attrs.specialChangeFn) && angular.isFunction(vm.specialChangeFn)) {
@@ -23,7 +23,7 @@ if (angular.isDefined($attrs.specialChangeFn) && angular.isFunction(vm.specialCh
   });
 }
 ```
-It is not enough to attempt `angular.isFunction(vm.onSpecialChange)` with this setup. It may always exist as a function when defined with `&`, even if a handler hasn't actually been assigned. You may need to wrap the custom event callback above in a `$timeout` depending on where the emitted value comes from. You cannot trust that another `ng-model` or property has been updated yet.
+It is not enough to attempt `angular.isFunction(vm.specialChangeFn)`. It will always exist as a function when defined with `&`, even if a handler hasn't actually been assigned. (This may depend on version, but check for it.) You may need to wrap the custom event callback above in a `$timeout` depending on where the emitted value comes from. You cannot trust that another `ng-model` or property has been updated yet.
 
 In the parent the assignment will look like:
 
@@ -33,7 +33,7 @@ In the parent the assignment will look like:
 >
 ```
 
-Notice the event value is passed as an object with named properties to match the emitted property names. This allows you to pair the emitted values with template-level values as well. For instance:
+Notice the event value is passed as an object with named properties to match emitted property names. This allows you to pair the emitted values with template-level values as well. For instance:
 
 ```js
 <op-radio-chip-input
