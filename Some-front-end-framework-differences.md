@@ -6,38 +6,46 @@ You do not have to rely on `$scope` beyond the component definition for this to 
 
 If the event is custom (not `ng-change` from `ng-model`, etc), the following will work:
 
-Assign event listener to child component as passed parameter of type `=`:
+Assign event listener to child component as passed parameter of type `&`, signaling a function:
 
 ```js
 scope: {
-  onSpecialChange: '=?opSpecialChange'
+  specialChangeFn: '&?opSpecialChange'
 }
 ```
 
 When triggering `onSpecialChange`, confirm it exists:
 
 ```js
-if (angular.isDefined($attrs.opSpecialChange)) {
-  vm.onSpecialChange(emittedValue);
+if (angular.isDefined($attrs.specialChangeFn) && angular.isFunction(vm.specialChangeFn)) {
+  vm.specialChangeFn({
+    $modelValue: emittedValue
+  });
 }
 ```
-I recall it's not enough to attempt `angular.isFunction(vm.onSpecialChange)` with this setup. I think it may always exist as a function when defined with `&`, even if a handler hasn't actually been assigned.
+It is not enough to attempt `angular.isFunction(vm.onSpecialChange)` with this setup. It may always exist as a function when defined with `&`, even if a handler hasn't actually been assigned. You may need to wrap the custom event callback above in a `$timeout` depending on where the emitted value comes from. You cannot trust that another `ng-model` or property has been updated yet.
 
 In the parent the assignment will look like:
 
 ```js
 <op-radio-chip-input
-  op-special-change="$ctrl.onSeatCapacityChange"
+  op-special-change="$ctrl.onSeatCapacityChange($modelValue)"
 >
 ```
 
-Notice the method was passed as a value and is not invoked in the event handling assignment, as we might expect. If you are not trying to pass a value, it makes more sense to use `&` assignment and invoke as `op-special-change="$ctrl.onSeatCapacityChange()"`. However, by default neither `ng-change` or custom functions/event handlers seem to support passing arguments representing the change in this manner, even using `$event` like so: `$ctrl.onSeatCapacityChange($event)`. This might be unique to the version of AngularJS at hand. You can sometimes get around this if another model represents the changed value, but I have never liked needing to rely on an outside value to track the change: `$ctrl.onSeatCapacityChange($ctrl.anotherModel)`
+Notice the event value is passed as an object with named properties to match the emitted property names. This allows you to pair the emitted values with template-level values as well. For instance:
+
+```js
+<op-radio-chip-input
+  op-special-change="$ctrl.onSeatCapacityChange('equipment', $modelValue)"
+>
+```
 
 The parent's handler would look like:
 
 ```js
-function onSeatCapacityChange(emittedValue) {
-  console.log('The value has changed', emittedValue);
+function onSeatCapacityChange(type, emittedValue) {
+  console.log('The value has changed', type, emittedValue);
 }
 ```
 
