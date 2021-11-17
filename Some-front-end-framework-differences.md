@@ -51,7 +51,7 @@ function onSeatCapacityChange(type, emittedValue) {
 
 # Creating template-level reference to component API
 
-My first convention was to explicitly name this property `api`. However, in newer frameworks I often we the `ref` attribute used for this purpose.
+My first convention was to explicitly name this property `api`. However, in newer frameworks I often see the `ref` attribute used for this purpose.
 
 ## AngularJS
 
