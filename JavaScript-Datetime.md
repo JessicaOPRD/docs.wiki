@@ -1,4 +1,4 @@
-The only feature to ever make me cry.
+The only feature to ever actually test my waterproof Urban Decay mascara.
 
 ## Timezone woes
 
