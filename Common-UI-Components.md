@@ -66,3 +66,9 @@ One approach is to develop different input components for different screens.
 ### Leaving the page
 
 I have written my own dialogs to warn users about unsaved content. Increasingly I do see this implemented with a native dialog. Stubbing this to look into reasons this is preferred (guessing better use of built-in browser feature, convenience).
+
+## Tricky mobile views
+
+### Data tables
+
+[5 Practical Solutions to Make Responsive Data Tables](https://medium.com/appnroll-publication/5-practical-solutions-to-make-responsive-data-tables-ff031c48b122) 🔗 
