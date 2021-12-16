@@ -37,3 +37,35 @@ sass --load-path=node_modules path/to/src.sass path/to/dist.css"
 ```
 
 This works with both `sass` (^1.25.0) and `sass-loader` (^8.0.2). I'm not sure when the `~` became optional.
+
+#### Custom Webpack aliases
+
+`@` became a popular convention for simplifying import paths and reducing relative path complexity (`./../../../MyComponent` for instance). Such aliases can be declared like so:
+
+```js
+const webpackConfig = {
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, 'path/to/src'),
+    }
+  }
+}
+```
+
+However, as with above the Sass compiler alone will be unable to recognize this import alias outside of a Webpack context. If there is a way to map aliases, I have not found it yet.
+
+To fix this, use the relative paths when importing in Sass files.
+
+##### Wrong
+
+```sass
+@import '@/plugins/vuetify/mixins/typography'
+```
+
+##### Correct
+
+It happens to be a simple relative path here, but with other use it could be longer.
+
+```sass
+@import 'typography'
+```
