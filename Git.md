@@ -16,3 +16,9 @@ For some reason I struggled to figure this out. Is this one reason people someti
 6. Click the "# changed files" link near the top of the diff to see just a list of impacted files
 
 More information: https://docs.github.com/en/free-pro-team@latest/github/committing-changes-to-your-project/comparing-commits
+
+## List uncommitted files
+
+`git diff --name-only`
+
+This seems to skip "untracked" files (new files).
