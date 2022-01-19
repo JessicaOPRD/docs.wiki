@@ -70,3 +70,9 @@ The following works for Visual Studio 2022:
 4. Click "Add"
 
 In my opinion, this is a poor editor for 2022. You can paste from Photoshop, but Visual Studio attempts to set transparency seemingly where white exists, and applying jagged edges.
+
+## More resources
+
+[Favicon on Wikipedia](https://en.wikipedia.org/wiki/Favicon)
+
+[ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
