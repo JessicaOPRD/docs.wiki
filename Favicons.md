@@ -2,15 +2,35 @@ I have long felt this topic, especially as an `.ico` file, is underdocumented.
 
 ## Caching
 
-I have been unable to find official documentation about how long favicons are cached by browsers. It does however appear that they are cached separately from cookies, browsing data, etc. They do not seem to get cleared easily by the user. You can view them in a Windows/Chrome profile here:
+I have been unable to find official documentation about how long favicons are cached by browsers. It does however appear that they are cached separately from cookies, browsing data, etc. You can view them in a Windows/Chrome profile here:
 
 ```
 C:\Users\[User]\AppData\Local\Google\Chrome\User Data\Default\Favicons
 ```
 
-This is a SQLite database and you will need a SQLite browser/client to view the contents. See [example usage on Stack Overflow](https://stackoverflow.com/questions/64243532/get-favicon-from-chrome-cache).
+This is a SQLite database and you will need a SQLite browser/client to view the contents. See [example usage on Stack Overflow](https://stackoverflow.com/questions/64243532/get-favicon-from-chrome-cache). I was able to view the contents using a VS Code extension, but I did need to save the file with an appropriate SQLite extension.
 
-In the past, I have had issues with "sticky" favicons that get cached even when the user visits your site again. This leaves content producers at the mercy of browsers' internal behavior.
+Viewing the database can provide a lot of insight about how the browser stores favicons, and how other sites strategize favicons as well. Of my hundreds of favicons, most had a `last_updated` date of 0. Are these domains I have not visited more than once, or since an upgrade? You can query for dates using the following:
+
+```sql
+SELECT
+  f.url,
+  b.width,
+  b.height,
+  DATETIME((b.last_updated - 11644473600000000) / 1000000, 'unixepoch') AS 'last_updated'
+FROM
+  favicons f
+    INNER JOIN favicon_bitmaps b
+      ON f.id = b.icon_id
+WHERE
+  b.last_updated != 0
+ORDER BY
+  b.last_updated
+```
+
+The oldest date is less than a month back. I needed to [look up handling the datetime integer](https://www.easymetadata.com/2015/01/chrome-sqlite-database-analysis/).
+
+In the past, I have had issues with "sticky" favicons that get cached even when the user visits your site again. This leaves content producers at the mercy of browsers' internal behavior. However I can also see from the SQLite database that many websites do attempt to fingerprint or version (`?v=`) the favicons, especially when they are served as `.png`. Does fingerprinting/versioning work?
 
 ## Inspection
 
