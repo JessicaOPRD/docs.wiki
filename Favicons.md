@@ -1,6 +1,12 @@
-I have long felt this topic, especially as an `.ico` file, is underdocumented. I have tried more than once to research and create an `.ico` file using native Microsoft tooling, but it is always underwhelming to the point of falling back on a free generator. While this generally works, I feel a more professional solution should exist for such a base file.
+I have long felt this topic, especially as an `.ico` file, is underdocumented. I have tried more than once to research and create an `.ico` file using native Microsoft tooling, but it's always underwhelming to the point of falling back on a free generator. While this generally works, I feel a more professional solution should exist for such a base file type.
 
-I have never found any documentation suggesting this was ever a native Photoshop capability, but peers have spoken of third-party extensions as if they were native.
+I have never found any documentation suggesting this was ever a native Photoshop capability, but peers have spoken of third-party extensions as if they were native. A former popular plug-in appears to have been a paid plug-in from Telegraphics.
+
+| Tool | Type | Notes
+| - | - | -
+| Visual Studio | Native software feature | 🔴 Feels outdated 🔴 No image import, only paste capability from external image editor (interprets white as "transparent"?) 🔴 Seems to only support BMP (GIF-style) transparency for new image types 🔴 For existing `.ico` does not appear to support PNG at small sizes 🔴 Need to create or open project to create icon, but can save `.ico` as separate file 🟢 Can inspect sizes of existing `.ico` files by opening them with Visual Studio
+| [ICO Convert](https://icoconvert.com/) | Free cloud service | 🟢 Easy to use with selected intent (desktop, favicon) 🟢 Popular and often cited solution 🟡 Many similar services have come and gone 🔴 What exactly is going into your `.ico` file? Could anything dubious be added by a "free" online generator?
+| 
 
 ## Inspection
 
