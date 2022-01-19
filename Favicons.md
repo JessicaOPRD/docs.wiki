@@ -6,7 +6,13 @@ I have never found any documentation suggesting this was ever a native Photoshop
 | - | - | -
 | Visual Studio | Native software feature | 🔴 Feels outdated 🔴 No image import, only paste capability from external image editor (interprets white as "transparent"?) 🔴 Seems to only support BMP (GIF-style) transparency for new image types 🔴 For existing `.ico` does not appear to support PNG at small sizes 🔴 Need to create or open project to create icon, but can save `.ico` as separate file 🟢 Can inspect sizes of existing `.ico` files by opening them with Visual Studio
 | [ICO Convert](https://icoconvert.com/) | Free cloud service | 🟢 Easy to use with selected intent (desktop, favicon) 🟢 Popular and often cited solution 🟡 Many similar services have come and gone 🔴 What exactly is going into your `.ico` file? Could anything dubious be added by a "free" online generator?
-| 
+| [to-ico](https://github.com/kevva/to-ico) | Node.js and command-line library | 🟢 Easy to use 🟢 Small and easy to browse source ⚪ Many like it, this is an example, not sure if any super popular ones exist
+
+## Favicon `.ico` output
+
+| Tool | Output sizes | Notes
+| - | - | -
+| Visual Studio | `16x16`, `32x32`, `48x48`, `64x64`, `96x96`, `128x128`, `256x256` | Manually choose preset sizes to include in the file
 
 ## Inspection
 
