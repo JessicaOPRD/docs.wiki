@@ -1,4 +1,16 @@
-I have long felt this topic, especially as an `.ico` file, is underdocumented. I have tried more than once to research and create an `.ico` file using native Microsoft tooling, but it's always underwhelming to the point of falling back on a free generator. While this generally works, I feel a more professional solution should exist for such a base file type.
+I have long felt this topic, especially as an `.ico` file, is underdocumented.
+
+## Inspection
+
+### Visual Studio
+
+To at least explore the contents of an existing `.ico` file, you can use Visual Studio (not Visual Studio Code). I suspect the `.ico` tooling in Visual Studio is legacy and was developed to help C++ programmers ship their software with an icon. As such, it produces transparent icons that are more like GIF than PNG (at sizes <= 48 pixels). I could not determine a way to overcome this, which is why I don't use the tool for icon generation. However, for inspection it is still convenient, as it is otherwise difficult to tell what sizes make up a particular `.ico` file.
+
+To use, simply open the `.ico` file with Visual Studio. In 2022 you do not need a project.
+
+## Creation
+
+I have tried more than once to research and create an `.ico` file using native Microsoft tooling, but it's always underwhelming to the point of falling back on a free generator. While this generally works, I feel a more professional solution should exist for such a base file type.
 
 I have never found any documentation suggesting this was ever a native Photoshop capability, but peers have spoken of third-party extensions as if they were native. A former popular plug-in appears to have been a paid plug-in from Telegraphics.
 
@@ -14,16 +26,6 @@ I have never found any documentation suggesting this was ever a native Photoshop
 | - | - | -
 | Visual Studio | `16x16`, `32x32`, `48x48`, `64x64`, `96x96`, `128x128`, `256x256` | Manually choose preset sizes to include in the file
 | ICO Convert | `16x16`, `32x32`, `48x48` | Various different output files/conventions also included in package (Android, Apple, MS tile)
-
-## Inspection
-
-### Visual Studio
-
-To at least explore the contents of an existing `.ico` file, you can use Visual Studio (not Visual Studio Code). I suspect the `.ico` tooling in Visual Studio is legacy and was developed to help C++ programmers ship their software with an icon. As such, it produces transparent icons that are more like GIF than PNG (at sizes <= 48 pixels). I could not determine a way to overcome this, which is why I don't use the tool for icon generation. However, for inspection it is still convenient, as it is otherwise difficult to tell what sizes make up a particular `.ico` file.
-
-To use, simply open the `.ico` file with Visual Studio. In 2022 you do not need a project.
-
-## Creation
 
 ### Visual Studio
 
