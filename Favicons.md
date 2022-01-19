@@ -1,5 +1,17 @@
 I have long felt this topic, especially as an `.ico` file, is underdocumented.
 
+## Caching
+
+I have been unable to find official documentation about how long favicons are cached by browsers. It does however appear that they are cached separately from cookies, browsing data, etc. They do not seem to get cleared easily by the user. You can view them in a Windows/Chrome profile here:
+
+```
+C:\Users\[User]\AppData\Local\Google\Chrome\User Data\Default\Favicons
+```
+
+This is a SQLite database and you will need a SQLite browser/client to view the contents. See [example usage on Stack Overflow](https://stackoverflow.com/questions/64243532/get-favicon-from-chrome-cache).
+
+In the past, I have had issues with "sticky" favicons that get cached even when the user visits your site again. This leaves content producers at the mercy of browsers' internal behavior.
+
 ## Inspection
 
 ### Visual Studio
