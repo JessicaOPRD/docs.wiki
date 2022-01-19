@@ -10,9 +10,10 @@ I have never found any documentation suggesting this was ever a native Photoshop
 
 ## Favicon `.ico` output
 
-| Tool | Output sizes | Notes
+| Tool | Output | Notes
 | - | - | -
 | Visual Studio | `16x16`, `32x32`, `48x48`, `64x64`, `96x96`, `128x128`, `256x256` | Manually choose preset sizes to include in the file
+| ICO Convert | `16x16`, `32x32`, `48x48` | Various different output files/conventions also included in package (Android, Apple, MS tile)
 
 ## Inspection
 
