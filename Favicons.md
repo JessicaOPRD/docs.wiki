@@ -58,7 +58,7 @@ I have never found any documentation suggesting this was ever a native Photoshop
 | Tool | Output | Notes
 | - | - | -
 | Visual Studio | `16x16`, `32x32`, `48x48`, `64x64`, `96x96`, `128x128`, `256x256` | Manually choose preset sizes to include in the file
-| Favicon Generator | `16x16`, `32x32`, `48x48` | Various different output files/conventions (as `.png` and `.svg`) also included in package (Android, Apple, MS tile)
+| Favicon Generator | `16x16`, `32x32`, `48x48` | Various different output files/conventions (such as `.png` and `.svg`) also included in package (Android, Apple, MS tile)
 | ICO Convert | `16x16` | Only this size when "Favicon icon for your website" is selected
 
 ### Visual Studio
