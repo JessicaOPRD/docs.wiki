@@ -10,7 +10,7 @@ C:\Users\[User]\AppData\Local\Google\Chrome\User Data\Default\Favicons
 
 This is a SQLite database and you will need a SQLite browser/client to view the contents. See [example usage on Stack Overflow](https://stackoverflow.com/questions/64243532/get-favicon-from-chrome-cache). I was able to view the contents using a VS Code extension, but I did need to save the file with an appropriate SQLite extension.
 
-Viewing the database can provide a lot of insight about how the browser stores favicons, and how other sites strategize favicons as well. Note that the image itself is stored in the database. Of my hundreds of favicons, most had a `last_updated` date of 0. Are these domains I have not visited more than once, or since an upgrade? You can query for dates using the following:
+Viewing the database can provide a lot of insight about how the browser stores favicons, and how other sites strategize favicons as well. Note that the image itself is stored in the database. Of my hundreds of favicons, most had a `last_updated` date of 0. Are these domains I have not visited more than once, or since an upgrade? Do "expired" favicons get a value of 0? You can query for dates using the following:
 
 ```sql
 SELECT
