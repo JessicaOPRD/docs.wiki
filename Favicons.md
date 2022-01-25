@@ -32,6 +32,8 @@ The oldest date is less than a month back. I needed to [look up handling the dat
 
 In the past, I have had issues with "sticky" favicons that get cached even when the user visits your site again. This leaves content producers at the mercy of browsers' internal behavior. However I can also see from the SQLite database that many websites do attempt to fingerprint or version (`?v=`) the favicons, especially when they are served as `.png`. Does fingerprinting/versioning work?
 
+After uploading a new favicon, it was cached in Chrome even after going to the site again. Visiting the URL directly (`favicon.ico`) and reloading updated the icon for my profile.
+
 ## Inspection
 
 ### Visual Studio
