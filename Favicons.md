@@ -4,6 +4,12 @@ I have long felt this topic, especially as an `.ico` file, is underdocumented.
 
 The most basic way is to drop the favicon in the site web root as `favicon.ico`. However, if you need more control, it can be signaled in a header tag. [Wikipedia](https://en.wikipedia.org/wiki/Favicon#How_to_use) uncharacteristically includes a table of tags and browser support.
 
+The oldest(?) and most supported way, although many variations are supported across modern browsers:
+
+```html
+<link rel="shortcut icon" href="https://example.com/myicon.ico">
+```
+
 ## Caching
 
 I have been unable to find official documentation about how long favicons are cached by browsers. It does however appear that they are cached separately from cookies, browsing data, etc. You can view them in a Windows/Chrome profile here:
