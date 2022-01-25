@@ -41,7 +41,7 @@ After uploading a new favicon, it was cached in Chrome even after going to the s
 | Method | Description | Browser tab | Browser start-up icon | Browser bookmark | Desktop shortcut
 | - | - | - | - | - | -
 | Refresh `favicon.ico` | It must be visited directly in the browser. This method does not require adding explicit code to the site index, but will only impact a particular browser profile. Not a global effect. | ✔️ Chrome | ✔️ Chrome | | |
-| Add version `favicon.ico?v=2` | Page must be revisited. This method requires adding explicit code to the site index if it is not already there. | ✔️ Firefox ✔️ Edge (might have been beyond cache time) | ❌ Firefox ❌ iOS Safari ✔️ Edge (might have been beyond cache time) | |
+| Add version `favicon.ico?v=2` | Page must be revisited. This method requires adding explicit code to the site index if it is not already there. | ✔️  Chrome ✔️ Firefox ✔️ Edge (might have been beyond cache time) | ❌ Firefox ❌ iOS Safari ✔️ Edge (might have been beyond cache time) | |
 
 ## Inspection
 
