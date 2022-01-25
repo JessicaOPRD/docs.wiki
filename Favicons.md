@@ -1,5 +1,9 @@
 I have long felt this topic, especially as an `.ico` file, is underdocumented.
 
+## Implementation
+
+The most basic way is to drop the favicon in the site web root as `favicon.ico`. However, if you need more control, it can be signaled in a header tag. [Wikipedia](https://en.wikipedia.org/wiki/Favicon#How_to_use) uncharacteristically includes a table of tags and browser support.
+
 ## Caching
 
 I have been unable to find official documentation about how long favicons are cached by browsers. It does however appear that they are cached separately from cookies, browsing data, etc. You can view them in a Windows/Chrome profile here:
@@ -33,6 +37,11 @@ The oldest date is less than a month back. I needed to [look up handling the dat
 In the past, I have had issues with "sticky" favicons that get cached even when the user visits your site again. This leaves content producers at the mercy of browsers' internal behavior. However I can also see from the SQLite database that many websites do attempt to fingerprint or version (`?v=`) the favicons, especially when they are served as `.png`. Does fingerprinting/versioning work?
 
 After uploading a new favicon, it was cached in Chrome even after going to the site again. Visiting the URL directly (`favicon.ico`) and reloading updated the icon for my profile.
+
+| Method | Description | Browser tab | Browser start-up icon | Browser bookmark | Desktop shortcut
+| - | - | - | - | - | -
+| Refresh `favicon.ico` | It must be visited directly in the browser. This method does not require adding explicit code to the site index, but will only impact a particular browser profile. Not a global effect. | ✔️ Chrome | ✔️ Chrome | | |
+| Add version `favicon.ico?v=2` | Page must be revisited. This method requires adding explicit code to the site index if it is not already there. | ✔️ Firefox | ❌ Firefox ❌ iOS Safari | |
 
 ## Inspection
 
