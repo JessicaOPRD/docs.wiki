@@ -95,3 +95,5 @@ In my opinion, this is a poor editor for 2022. You can paste from Photoshop, but
 [Favicon on Wikipedia](https://en.wikipedia.org/wiki/Favicon)
 
 [ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
+
+[Google Search Central: Define a favicon to show in search results](https://developers.google.com/search/docs/advanced/appearance/favicon-in-search)
