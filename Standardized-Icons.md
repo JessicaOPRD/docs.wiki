@@ -11,7 +11,7 @@ From the 1980s onward SEGD has maintained the recreational icons (originally dev
 There has been much debate in the design and accessibility communities about the "International Symbol of Accessibility."
 
 ## National Park Service
-According to NPS, their modern symbols are derived from a "symbol foundry" called Ultimate Symbol.
+According to NPS, their modern symbols are derived from a "symbol foundry" called [Ultimate Symbol](https://ultimatesymbol.com/). Were the originals lost? Did designers associated with Ultimate Symbol expand the existing sets?
 
 * [Map Symbols & Patterns for NPS Maps](https://www.nps.gov/carto/app/#!/maps/symbols)
 * [National Park Service Symbol Library](https://www.nps.gov/maps/tools/symbol-library/index.html)
