@@ -8,7 +8,7 @@ From the 1980s onward SEGD has maintained the recreational icons (originally dev
 * [Recreation](https://segd.org/recreation-symbols)
 * [Accessibility](https://segd.org/accessibility-symbols)
 
-There has been much debate in the design and accessibility communities about the "International Symbol of Accessibility."
+There has been much debate in the design and accessibility communities about the "International Symbol of Accessibility." See [International Symbol of Access: the Challenge of Updating an Icon](https://segd.org/blog/international-symbol-access-challenge-updating-icon).
 
 ## National Park Service
 According to NPS, their modern symbols are derived from a "symbol foundry" called [Ultimate Symbol](https://ultimatesymbol.com/). Were the originals lost? Did designers associated with Ultimate Symbol expand the existing sets?
