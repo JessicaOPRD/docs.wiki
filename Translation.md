@@ -2,6 +2,8 @@
 
 There is much debate about machine translation due to its imperfect nature, and lack of localization relative to culture, nuance, etc. It is often obvious to fluent speakers when a machine translated content. Many non-profit and government resources do rely on translation tools to translate web content however. This is due to lack of resources (and I would argue lack of investment in infrastructure to support localization). [Contrast with Wikipedia](https://www.wikipedia.org/), which offers language-based portals maintained by human editors. A trade-off in human translation is that the English version of Wikipedia has more articles, by millions. It may also be unclear to visitors that content is localized and therefore _likely different_ between the language versions. I have sometimes found better information about Polish cities and towns, for instance, by visiting the Polish version of Wikipedia and allowing my browser to attempt an English translation. Even as a frequent web user, I did not originally realize the difference could be that significant.
 
+When an institution relies on machine translation, a disclaimer may be necessary citing the original language as the "source of truth." See [State of California's disclaimer](https://www.ca.gov/translate/).
+
 ## Google Translate Website Plug-in
 
 For years this feature was a go-to low-cost solution offered by Google. Around ~2019 the documentation was pulled offline to discourage new use of the plug-in. It partially re-opened to [qualifying non-profit and government institutions in May 2020](https://developers.google.com/search/blog/2020/05/google-translates-website-translator). Given that documentation can't be accessed, it is likely the service will eventually be discontinued.
