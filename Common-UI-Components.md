@@ -43,7 +43,7 @@ Other popular UI trends and conventions:
 
 #### Slide groups / carousels
 
-Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. There are very tricky to implement. A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/).
+Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. There are very tricky to implement. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/).
 
 Material Design tabs are technically a slide group.
 
