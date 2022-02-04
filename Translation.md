@@ -1,0 +1,18 @@
+# Machine Translation
+
+There is much debate about machine translation due to its imperfect nature, and lack of localization relative to culture, nuance, etc. It is often obvious to fluent speakers when a machine translated content. Many non-profit and government resources do rely on translation tools to translate web content however. This is due to lack of resources (and I would argue lack of investment in infrastructure to support localization). [Contrast with Wikipedia](https://www.wikipedia.org/), which offers language-based portals maintained by human editors. A trade-off in human translation is that the English version of Wikipedia has more articles, by millions. It may also be unclear to visitors that content is localized and therefore _likely different_ between the language versions. I have sometimes found better information about Polish cities and towns, for instance, by visiting the Polish version of Wikipedia and allowing my browser to attempt an English translation. Even as a frequent web user, I did not originally realize the difference could be that significant.
+
+## Google Translate Website Plug-in
+
+For years this feature was a go-to low-cost solution offered by Google. Around ~2019 the documentation was pulled offline to discourage new use of the plug-in. It partially re-opened to [qualifying non-profit and government institutions in May 2020](https://developers.google.com/search/blog/2020/05/google-translates-website-translator). Given that documentation can't be accessed, it is likely the service will eventually be discontinued.
+
+## Native Browser Translation
+
+With time browsers have started building translation into the browser itself. However not all browsers have invested (or have the resources) to achieve this.
+
+| Browser | Description
+| - | -
+| Chrome | ✔️ Built-in feature (Google)
+| Edge | ✔️ Built-in feature (Microsoft)
+| Firefox | [Advocates for unofficial Google Translate extension](https://www.mozilla.org/en-US/firefox/features/translate/), but plug-in uses Google Translate web service and creates partial (often partially broken) mirror of site
+| Safari | Supposedly partially built in but I could not invoke it?
