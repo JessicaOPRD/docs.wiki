@@ -12,4 +12,4 @@ Some additional setup is required to save HTML with TextEdit. Notepad and TextEd
 
 | Task | Windows | Linux
 | - | - | -
-| Retrieve content via an HTTP request | [Invoke-WebRequest](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest?view=powershell-7.2) *Note PowerShell `curl` is alias to this | `curl`
+| Retrieve content via an HTTP request | [Invoke-WebRequest](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest?view=powershell-7.2) *Note PowerShell `curl` is alias to this, but must use `Invoke-WebRequest` flags: `curl -method 'POST' -uri http://localhost:8000/test -contenttype 'application/json' -body '{"msg": "testing"}'` | `curl`
