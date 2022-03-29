@@ -26,6 +26,16 @@ I need to dig more, but I believe other styles and CSS `:root` variables may get
 
 ## Avoid accidentally duplicating styles
 
+It's irritatingly easy to accidentally duplicate your styles many times when loading CSS into a framework like Vuetify/Nuxt. Part of the reason for this is that the abstraction can make it difficult to determine how your styles are loaded. Some general rules of thumb:
+
+1. Distinguish functions/mixins/variables files from CSS style rule files.
+
+2. Load global functions/mixins/variables files as often as you want — they can be prepended to all of your components via Webpack's `sass-loader` `prependData`/`additionalData` (depending on version) option. The [Vuetify Nuxt module automatically maps](https://github.com/nuxt-community/vuetify-module/blob/master/src/sass.ts#L31) `customVariables` to `additionalData` in the loading process. There are no side effects in appending these files multiple times unless you have `/* Comments defined this way */`.
+
+3. Global CSS styles rules must be loaded one time — this can be tricky depending on the entry point of the styles.
+
+### Example
+
 In the past I have attempted to import files like `_typography` and `@extend` them like so:
 
 ```sass
