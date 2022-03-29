@@ -8,7 +8,7 @@ It's irritatingly easy to accidentally duplicate your styles many times when loa
 
 2. Load global functions/mixins/variables files as often as you want — they can be prepended to all of your components via Webpack's `sass-loader` `prependData`/`additionalData` (depending on version) option. The [Vuetify Nuxt module automatically maps](https://github.com/nuxt-community/vuetify-module/blob/master/src/sass.ts#L31) `customVariables` to `additionalData` in the loading process. There are no side effects in appending these files multiple times unless you have `/* Comments defined this way */`.
 
-3. Global CSS styles rules must be loaded one time — this can be tricky depending on the entry point of the styles.
+3. Global CSS styles rules must be loaded one time — this can be tricky depending on the entry point. Many examples `require` them as part of the Vuetify plugin setup, but global styles may need to be required in a different location (such as the `css` property in the Nuxt config).
 
 ### [Vuetify's architecture](https://github.com/vuetifyjs/vuetify/tree/v2.6.4/packages/vuetify/src/styles)
 
