@@ -16,7 +16,7 @@ I don't find the official Node documentation very helpful in explaining the vari
 
 ### Understand that `sass` and `scss` files can be imported together
 
-Coming from a background with LESS, I was confused about why two popular Sass flavors and file extensions existed. [Here is a good Stack Overflow breakdown](https://stackoverflow.com/a/43321755). Essentially `.sass` is older and space-sensitive, and `.scss` is newer and more like traditional CSS. However `.sass` is not deprecated and it is a matter of choice.  I personally think Sass has made itself very confusing by supporting two flavors. The convention I have seen in some frameworks is to use `scss` files for variables and `sass` files for rules.
+Coming from a background with LESS, I was confused about why two popular Sass flavors and file extensions coexist in the same project. [Here is a good Stack Overflow breakdown](https://stackoverflow.com/a/43321755). Essentially `.sass` is older and space-sensitive, and `.scss` is newer and more like traditional CSS. However `.sass` is not deprecated and it is a matter of choice. I personally think Sass has made itself very confusing by supporting two flavors, but some might argue the varying syntaxes are helpful depending on use. The convention I have seen in some frameworks is to use `scss` files for variables and `sass` files for rules.
 
 ### Know which package/library is building your Sass
 
