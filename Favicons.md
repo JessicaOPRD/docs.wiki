@@ -90,12 +90,12 @@ The following works for Visual Studio 2022:
 
 In my opinion, this is a poor editor for 2022. You can paste from Photoshop, but Visual Studio attempts to set transparency seemingly where white exists, and applying jagged edges.
 
-## More resources
+## More Resources
 
-[Favicon on Wikipedia](https://en.wikipedia.org/wiki/Favicon)
+🔗 [Favicon on Wikipedia](https://en.wikipedia.org/wiki/Favicon)
 
-[MDN ICO/Favicon](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#ico_microsoft_windows_icon)
+🔗 [MDN ICO/Favicon](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#ico_microsoft_windows_icon)
 
-[ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
+🔗 [ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
 
-[Google Search Central: Define a favicon to show in search results](https://developers.google.com/search/docs/advanced/appearance/favicon-in-search)
+🔗 [Google Search Central: Define a favicon to show in search results](https://developers.google.com/search/docs/advanced/appearance/favicon-in-search)
