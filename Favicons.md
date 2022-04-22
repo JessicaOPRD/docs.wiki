@@ -1,4 +1,4 @@
-I have long felt this topic, especially as an `.ico` file, is underdocumented.
+I have long felt this topic, especially as an `.ico` file, is underdocumented. [MDN discourages continued use of `.ico` files](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#ico_microsoft_windows_icon). However, as far as I know, it is still the only true "container" solution that does not require additional setup in the document header.
 
 ## Implementation
 
@@ -93,6 +93,8 @@ In my opinion, this is a poor editor for 2022. You can paste from Photoshop, but
 ## More resources
 
 [Favicon on Wikipedia](https://en.wikipedia.org/wiki/Favicon)
+
+[MDN ICO/Favicon](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#ico_microsoft_windows_icon)
 
 [ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
 
