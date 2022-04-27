@@ -98,4 +98,6 @@ In my opinion, this is a poor editor for 2022. You can paste from Photoshop, but
 
 🔗 [ICO (file format) on Wikipedia](https://en.wikipedia.org/wiki/ICO_(file_format))
 
+🔗 [History of the Web: How We Got the Favicon](https://thehistoryoftheweb.com/how-we-got-the-favicon/)
+
 🔗 [Google Search Central: Define a favicon to show in search results](https://developers.google.com/search/docs/advanced/appearance/favicon-in-search)
