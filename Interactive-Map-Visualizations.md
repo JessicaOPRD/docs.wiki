@@ -1,11 +1,11 @@
-Ideally these are not tile-driven solutions, but vector-based visualizations. Most **mapping containers** rely on vector or raster **tiles** sourced by an external **map provider** (such as Leaflet loading OpenStreetMap or Mapbox tiles). Many big players in this space are both the container and the provider (Google Maps, Esri, Mapbox). Here I'm thinking more basic visualizations that should not require tiles.
+Ideally these are not tile-driven solutions, but simple vector-based visualizations. Most **mapping containers** rely on vector or raster **tiles** sourced by an external **map provider** (such as Leaflet loading OpenStreetMap or Mapbox tiles). Many big players in this space are both the container and the provider (Google Maps, Esri, Mapbox). Here I'm thinking more basic visualizations that should not require tiles. However some vector-tiled solutions are convincing as illustrations and allow room for expanded use/behavior.
 
 ## Dynamic
 
 | Tool | Type | Notes
 | - | - | -
 | [D3](https://d3js.org/) | JavaScript library | ⚪ Follows jQuery conventions (chaining) ⚪ Reads GeoJSON ⚪ Can fine-tune projection, but may require fiddling ⚪ Need to source own base features, which can be ideal for very simple visualizations ⚪ [Example here](https://observablehq.com/@mbostock/walmarts-growth)
-| [Mapbox GL JS](https://learnui.design/) | JavaScript container | ⚪ Optimized for vector layers ⚪ Maybe tiles? You need a source, so it is a container ⚪ [Washington Post](https://www.washingtonpost.com/graphics/2020/national/coronavirus-us-cases-deaths/) uses for at least recent map visualizations
+| [Mapbox GL JS](https://learnui.design/) | JavaScript container | ⚪ Optimized for vector layers ⚪ Tile-driven — you need a source, so it is a container ⚪ [Washington Post](https://www.washingtonpost.com/graphics/2020/national/coronavirus-us-cases-deaths/) uses for at least recent map visualizations
 
 ## Static
 
