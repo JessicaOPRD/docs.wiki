@@ -2,7 +2,7 @@ This seemingly simple topic confuses every time. A good and recent primer is [A 
 
 This is tricky enough that many popular CDNs bake responsive imagery into their service. It is also not difficult to create a basic image transformation API yourself (width, height, crop, quality). However the issue of determining which images to request at all remains. Despite good intentions browsers have not determined a great way to handle this problem, as the necessary (and oft omitted) `sizes` attribute is tricky for humans to figure out.
 
-## Problems ▶️ Solutions
+## Problems and Solutions
 
 | Problem | Type | Solution |
 | - | - | - |
