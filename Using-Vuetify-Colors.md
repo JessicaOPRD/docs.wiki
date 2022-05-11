@@ -16,6 +16,8 @@ See [source code for this directive](https://github.com/vuetifyjs/vuetify/blob/m
 
 🔴 Does not support SVG properties such as `fill`
 
+🔴 Can only? apply to component root — cannot be used on pieces within unless it has been registered as a global directive?
+
 ## Generate runtime theme variable as plugin
 
 You can use the same code Vuetify uses (at build-time?) to do this. This will create a map that includes all tonal ranges.
@@ -29,3 +31,25 @@ You can use the same code Vuetify uses (at build-time?) to do this. This will cr
 🔴 May be confusing to other developers — where this came from, that it is custom, and that it differs from the one provided by default in a small but important way
 
 🔴 Having the dictionary is not enough — need to develop method to map properties such as `color="primary lighten-1"` to the dictionary values
+
+```js
+import { Theme } from 'vuetify/lib/services/theme'
+import { parse } from 'vuetify/lib/services/theme/utils'
+
+const preset = { ... }
+
+export default {
+  install(Vue, options) {
+    const theme = new Theme(preset)
+    const o = theme.parsedTheme
+
+    o.generate = generate
+
+    Vue.prototype.$opVuetifyTheme = o
+  }
+}
+
+function generate(theme) {
+  return parse(theme)
+}
+```
