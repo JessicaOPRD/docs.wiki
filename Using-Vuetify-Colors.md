@@ -26,7 +26,7 @@ See [source code for this directive](https://github.com/vuetifyjs/vuetify/blob/m
 
 🟢 Minimal setup on part of developer
 
-🟢 Invokes Vuetify's core color utility functions such as `classToHex` to assign color appropriately (given hex code or color definitions, you receive hex code)
+🟢 Invokes Vuetify's core color utility functions such as `classToHex` to assign color appropriately (given hex code or color definitions, you receive hex code if simple OR object if tonal ranges)
 
 🟢 Does it update itself if the color changes? I think it may.
 
