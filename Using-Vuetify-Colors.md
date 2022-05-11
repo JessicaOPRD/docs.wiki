@@ -2,6 +2,8 @@ I have lost many hours to this topic, in part because I am a color nerd. There a
 
 ## Use Vuetify's core `v-color` directive
 
+See [source code for this directive](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/directives/color/index.ts).
+
 🟢 Minimal setup on part of developer
 
 🟢 Invokes Vuetify's core color utility functions such as `classToHex` to assign color
