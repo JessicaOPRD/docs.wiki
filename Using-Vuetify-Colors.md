@@ -11,3 +11,5 @@ I have lost many hours to this topic, in part because I am a color nerd. There a
 🔴 A bit difficult to figure out how to use without an example — [see mine here](https://codesandbox.io/s/vuetify-color-directive-to-set-color-5r0cgk?file=/src/components/MyComponent.vue)
 
 🔴 No support for generated tonal ranges — relies on default `colors` (from core) and `$vuetify.theme.currentTheme` — a way around this may be to provide a robust theme definition by hand instead of letting Vuetify generate the ranges automagically — without this any attempt to invoke a variation such as "lighten-3" will fall back on the base color
+
+🔴 Does not support SVG properties such as `fill`
