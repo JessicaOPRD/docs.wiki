@@ -24,6 +24,8 @@ Vuetify offers many compositional mixins that may be helpful to developers who a
 
 🔴 If using ES5 import, may add to your build size – I need to explore this more
 
+🔴 Special use case: I have had a tough time using Vuetify in a custom package to be imported into multiple projects — with common Vue setups/projects I have so far not found a way to avoid having two copies of Vue and Vuetify. In some ways this is by design, but it is a lot of bulk.
+
 Read more about Vue's render function and related features [in the Vue docs](https://vuejs.org/v2/guide/render-function.html).
 
 ### Remember helpful base components if it makes more sense to use them
