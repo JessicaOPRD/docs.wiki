@@ -1,5 +1,10 @@
 I have lost many hours to this topic, in part because I am a color nerd. There are numerous ways to invoke your chosen theme colors through code, which of course, is the ideal way. However there are limitations to be aware of.
 
+The two general approaches:
+
+1. Use a Vuetify theme object to map colors by definition name to hex color
+2. Use a Vuetify mixin/directive to assign appropriate classes
+
 ## Use Vuetify's core `colorable` mixin
 
 See [source code for this mixin](https://github.com/vuetifyjs/vuetify/blob/master/packages/vuetify/src/mixins/colorable/index.ts)
