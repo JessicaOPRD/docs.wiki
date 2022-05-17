@@ -43,9 +43,13 @@ Other popular UI trends and conventions:
 
 #### Slide groups / carousels
 
-Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. There are very tricky to implement. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/).
+Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. These are tricky to get right. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/). Another option is [Slick](https://kenwheeler.github.io/slick/).
 
 Material Design tabs are technically a slide group.
+
+#### Date range input
+
+This non-native input has become popular when a start and end date must be selected as part of a search. Airbnb especially popularized beautiful date range pickers, and even released its [original React component on GitHub](https://github.com/react-dates/react-dates). It is used in many projects including Recreation.gov. In January 2022, [Airbnb released this component to its own repo for community development](https://medium.com/airbnb-engineering/the-past-present-and-future-of-react-dates-b351ab739d3f), as the Airbnb date range picker has changed considerably since its development.
 
 #### Natural language search
 
