@@ -43,7 +43,7 @@ Other popular UI trends and conventions:
 
 #### Slide groups / carousels
 
-Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. These are tricky to get right. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/). Another option is [Slick](https://kenwheeler.github.io/slick/).
+Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. These are tricky to get right. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/). Another option is [Slick](https://kenwheeler.github.io/slick/). [Glide](https://glidejs.com/) is a slider/carousel that focuses on a center card/slide.
 
 Material Design tabs are technically a slide group.
 
