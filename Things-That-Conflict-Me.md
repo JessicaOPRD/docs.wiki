@@ -25,3 +25,7 @@ I think most people have come to recognize the convention of frameworks the use 
 🔴 In practice, it begins to feel like a proxy for inline styling — try changing all uses of `text-small` to `text-normal` for a particular card type that has not yet been componentized — component use definitely mitigates this problem — otherwise this is not very different from using inline styles in place of external style sheets (though still a step up, as multiple styles can be defined for a class)
 
 🔴 Even with components, it's easy to lose track of "base choices" when atomic CSS is the primary means of styling — there is a lot of copy/paste in my workflow with these classes — compared to working with preprocessor mixins and variables which I find a little easier to manage/track for consistency
+
+### Examples
+
+🔗 [Buzzfeed's atomic CSS framework](https://solid.buzzfeed.com/)
