@@ -12,7 +12,7 @@ I use this object a lot to fine-tune display needs. However, it does feel like a
 
 ## Using "atomic CSS" classes
 
-I think most people have come to recognize the convention of frameworks the use classes like `text-small`, `text-normal`, `text-lg`, `py-0`, `pa-0`, etc. These are utility classes to be used throughout mark-up to achieve necessary spacing, sizing, etc. I do use them a lot. Some general feelings from use:
+I think most people have come to recognize the convention of frameworks the use classes like `text-small`, `text-normal`, `text-large`, `py-0`, `pa-0`, etc. These are utility classes to be used throughout mark-up to achieve necessary spacing, sizing, etc. I do use them a lot. Some general feelings from use:
 
 🟢 Very handy to use these classes on the fly to achieve quick prototypes, without thinking too hard about the details
 
