@@ -42,11 +42,11 @@ Two generic approaches are:
 
 Will at minimum contain a "creator" object.
 
-Common patterns:
+### Common patterns
 
 | Name | Core concepts | Good for | Examples
 | - | - | - | -
-| Builder | ⚪ Creator object is a "builder" ⚪ Builder creates and assembles | 🟢 Object creation is verbose, but often similar 🟢 Object is complex and can be represented many different ways 🟢 Cases where a fluent interface feels intuitive | ⚪ [jQuery]() ⚪ [FluentQueryBuilder — .NET query building class](https://en.wikipedia.org/wiki/FluentQueryBuilder)
+| Builder | ⚪ Creator object is a "builder" ⚪ Builder creates and assembles | 🟢 Object creation is verbose, but often similar 🟢 Object is complex and can be represented many different ways 🟢 Cases where a fluent interface feels intuitive | ⚪ [jQuery](https://jquery.com/) ⚪ [FluentQueryBuilder — .NET query building class](https://en.wikipedia.org/wiki/FluentQueryBuilder)
 
 ## Related concepts
 
