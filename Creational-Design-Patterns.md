@@ -54,4 +54,5 @@ Instantiation by method arguments vs. configuration object vs. minimal construct
 
 ## Resources
 
+* [Software design patterns — Wikipedia](https://en.wikipedia.org/wiki/Software_design_pattern)
 * [Is jQuery method chaining an example of fluent programming?](https://stackoverflow.com/questions/3398930/is-jquery-method-chaining-an-example-of-fluent-programming)
