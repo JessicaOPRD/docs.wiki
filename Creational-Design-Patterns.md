@@ -40,6 +40,12 @@ Two generic approaches are:
 
 Will at minimum contain a "creator" object.
 
+Common patterns:
+
+| Name | Core concepts | Good for
+| - | - | -
+| Builder | ⚪ Creator object is a "builder" ⚪ Builder creates and assembles | 🟢 Object creation is verbose, but often similar 🟢 Object is complex and can be represented many different ways
+
 ## Related concepts
 
 Instantiation by method arguments vs. configuration object vs. minimal construction with setters/getters (modified state) or fluent interface/method-chaining. Note that basic language constructs can impact how much a programmer might start fighting with instantiation. But some things, such as needing to override creation behavior, exist regardless of instantiation approach.
