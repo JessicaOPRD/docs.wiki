@@ -1,3 +1,5 @@
+## Problem being solved
+
 Primarily named and practiced around OOP. Fundamentally an encapsulation and DRY effort. Attempts to solve design problems that arise from complicated object and class instantiation, such as:
 
 🔴 Needing to know the actual "concrete" names of one or more classes
@@ -8,13 +10,17 @@ Primarily named and practiced around OOP. Fundamentally an encapsulation and DRY
 
 🔴 Refining program design later, and needing to modify all instances of creation and/or object interaction during creation
 
+## Approaches
+
 Creational patterns thus attempt to alleviate "instantiation hell." They encapsulate the work and knowledge that is often required around the `new` keyword. Two approaches are:
 
 ⚪ **Object-creational** — Define a creation object dedicated to the work surrounding an object's creation
 
 ⚪ **Class-creational** — Subclasses determine creation details (in constructors?)
 
-Some advantages:
+Will at minimum contain a "creator" object.
+
+## Advantages
 
 🟢 Less "hard-coded" way of thinking — can easily override creation methods and classes (may be necessary in unit testing at minimum)
 
