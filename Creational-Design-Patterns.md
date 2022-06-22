@@ -1,6 +1,6 @@
 ## Problem being solved
 
-Primarily named and practiced around OOP. Fundamentally an encapsulation and DRY effort. Attempts to solve design problems that arise from complicated object and class instantiation, such as:
+Primarily named and practiced around OOP. Fundamentally an encapsulation, abstraction, and DRY effort. Attempts to solve design problems that arise from complicated object and class instantiation, such as:
 
 🔴 Needing to know the actual "concrete" names of one or more classes
 
@@ -10,15 +10,7 @@ Primarily named and practiced around OOP. Fundamentally an encapsulation and DRY
 
 🔴 Refining program design later, and needing to modify all instances of creation and/or object interaction during creation
 
-## Approaches
-
-Creational patterns thus attempt to alleviate "instantiation hell." They encapsulate the work and knowledge that is often required around the `new` keyword. Two approaches are:
-
-⚪ **Object-creational** — Define a creation object dedicated to the work surrounding an object's creation
-
-⚪ **Class-creational** — Subclasses determine creation details (in constructors?)
-
-Will at minimum contain a "creator" object.
+Creational patterns thus attempt to alleviate "instantiation hell." They encapsulate the work and knowledge that is often required around the `new` keyword.
 
 ## Advantages
 
@@ -30,5 +22,22 @@ Will at minimum contain a "creator" object.
 
 🟢 Can track/monitor how many objects exist and if needed return an existing one instead of creating something new
 
+## Disadvantages
 
+🔴 Need to re-think program design to accommodate existence of many "creators," which is easier to do in the beginning than halfway through
 
+🔴 For some scenarios this approach may feel "over-engineered"
+
+## Approaches
+
+Two generic approaches are:
+
+⚪ **Object-creational** — Define a creation object dedicated to the work surrounding an object's creation
+
+⚪ **Class-creational** — Subclasses determine creation details (in constructors?)
+
+Will at minimum contain a "creator" object.
+
+## Related concepts
+
+Instantiation by method parameters vs. configuration object vs. minimal construction with setters/getters (modified state) or fluent interface/method-chaining. Note that basic language constructs can impact how much a programmer might start fighting with instantiation.
