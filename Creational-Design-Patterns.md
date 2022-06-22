@@ -30,6 +30,8 @@ Creational patterns thus attempt to alleviate "instantiation hell." They encapsu
 
 🔴 May be confusing to new programmers who aren't as experienced with real-world "instantiation hell"
 
+🟡 Need to think about how it aids or hinders dependency injection if also using it
+
 ## Approaches
 
 Two generic approaches are:
