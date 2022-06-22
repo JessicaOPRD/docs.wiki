@@ -6,7 +6,7 @@ Primarily named and practiced around OOP. Fundamentally an encapsulation, abstra
 
 🔴 Needing to establish the state of an object via many setters, sometimes in a specific order
 
-🔴 Needing to retrieve the state of an object via getters, with results that require further work or need to be handled by additional objects — Is this really a creational topic though?
+🔴 Needing to retrieve the state of an object via getters, with results that require further work or need to be handled by additional objects — though it's really those results — "get me this" — that fall under "creational" consideration
 
 🔴 Refining program design later, and needing to modify all instances of creation and/or object interaction during creation
 
@@ -26,7 +26,9 @@ Creational patterns thus attempt to alleviate "instantiation hell." They encapsu
 
 🔴 Need to re-think program design to accommodate existence of many "creators," which is easier to do in the beginning than halfway through
 
-🔴 For some scenarios this approach may feel "over-engineered"
+🔴 For some scenarios these approaches may feel "over-engineered"
+
+🔴 May be confusing to new programmers who aren't as experienced with real-world "instantiation hell"
 
 ## Approaches
 
@@ -40,4 +42,4 @@ Will at minimum contain a "creator" object.
 
 ## Related concepts
 
-Instantiation by method parameters vs. configuration object vs. minimal construction with setters/getters (modified state) or fluent interface/method-chaining. Note that basic language constructs can impact how much a programmer might start fighting with instantiation.
+Instantiation by method arguments vs. configuration object vs. minimal construction with setters/getters (modified state) or fluent interface/method-chaining. Note that basic language constructs can impact how much a programmer might start fighting with instantiation. But some things, such as needing to override creation behavior, exist regardless of instantiation approach.
