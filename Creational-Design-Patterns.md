@@ -42,10 +42,14 @@ Will at minimum contain a "creator" object.
 
 Common patterns:
 
-| Name | Core concepts | Good for
-| - | - | -
-| Builder | ⚪ Creator object is a "builder" ⚪ Builder creates and assembles | 🟢 Object creation is verbose, but often similar 🟢 Object is complex and can be represented many different ways
+| Name | Core concepts | Good for | Examples
+| - | - | - | -
+| Builder | ⚪ Creator object is a "builder" ⚪ Builder creates and assembles | 🟢 Object creation is verbose, but often similar 🟢 Object is complex and can be represented many different ways | ⚪ [jQuery]() ⚪ [FluentQueryBuilder — .NET query building class](https://en.wikipedia.org/wiki/FluentQueryBuilder)
 
 ## Related concepts
 
-Instantiation by method arguments vs. configuration object vs. minimal construction with setters/getters (modified state) or fluent interface/method-chaining. Note that basic language constructs can impact how much a programmer might start fighting with instantiation. But some things, such as needing to override creation behavior, exist regardless of instantiation approach.
+Instantiation by method arguments vs. configuration object vs. minimal construction with setters/getters (modified state) or method-chaining. If a library or object was designed as a fluid interface, it is likely implementing a creational pattern (builder). Method chaining and fluid interfaces are different but often exist together. Note that basic language constructs can impact how much a programmer might start fighting with instantiation. But some things, such as needing to override creation behavior, exist regardless of instantiation approach.
+
+## Resources
+
+* [Is jQuery method chaining an example of fluent programming?](https://stackoverflow.com/questions/3398930/is-jquery-method-chaining-an-example-of-fluent-programming)
