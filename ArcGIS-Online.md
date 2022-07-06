@@ -12,3 +12,5 @@ I had a really hard time re-discovering how to do this in July 2022. I would not
 8. Click the "Change Style" icon 🟡🟥 to open the style editor — you will be asked to first "Save style as" before initiating edits on either layer
 
 I tried to use the style JSON export/import between ArcGIS accounts, but I could not get this feature to work. I also think it's odd that I could only figure out how to edit styles in the "Classic" tool. [This tutorial](https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/make-your-own-map-style/) from Esri indicates it's necessary right now.
+
+To view all style layers created via the online editor, click "Content" in the top nav.
