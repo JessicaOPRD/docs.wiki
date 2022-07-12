@@ -1,3 +1,40 @@
+# Using one-way data binding
+
+In the name of unidirectional flow, one-way binding has become "the way." It helps reduce a lot of headaches.
+
+## AngularJS
+
+For more information on all scope binding options, see the `$compile` object in AngularJS's documentation (I always, always forgot where it was when I was regularly using this framework).
+
+Unfortunately, AngularJS popularized "two-way" or "bidirectional" binding. In the case of **templates**, it remains a must-have. Nobody wants to write DOM updates manually if we can help it. However, in the case of flow of data between components and services, two-way binding causes a lot of issues as applications grow and become more complicated. In AngularJS, it is established via the scope object with `=`. If you want to calculate a value to send to a component, you may inevitably encounter an infamous error:
+
+```
+Error: $compile:nonassign
+Non-Assignable Expression
+```
+
+This is likely happening because you cannot two-way bind an expression. For instance:
+
+```html
+<component-a
+  hero-status="isHero()"
+></component-a>
+```
+
+... which is bound like so:
+
+```
+scope: {
+  isHero: '=?heroStatus'
+},
+```
+
+What you want instead is one-way binding, with `^`, but this only exists in later versions of the AngularJS framework. If the value you see is a string, many times you can pass as a string value instead (`&`). However, in the case of booleans and numbers that must remain numbers, it gets more tricky. Solutions I have done:
+
+1. Calculate the outcome of the computation/expression one time or when needed and append it to an model/representative object, so instead of attempting to calculation with `isHero()` you refer to a `isHero` variable.
+
+2. Pass a function (`&`) and calculate the value as needed inside the component. This can get tricky/confusing. See below for tips regarding passing a function to a child component.
+
 # Invoking event handler (function) passing child data to parent scope
 
 ## AngularJS
