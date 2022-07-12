@@ -31,9 +31,11 @@ scope: {
 
 What you want instead is one-way binding, with `^`, but this only exists in later versions of the AngularJS framework. If the value you see is a string, many times you can pass as a string value instead (`&`). However, in the case of booleans and numbers that must remain numbers, it gets more tricky. Solutions I have done:
 
-1. Calculate the outcome of the computation/expression one time or when needed and append it to an model/representative object, so instead of attempting to calculation with `isHero()` you refer to a `isHero` variable.
+1. Where you can, delegate boolean flag computations to the data retrieval in the first place. This isolates the computation to "the source of truth" (the persisted data) and passes it through the rest of the application tiers (server and client) without needing to be repeated or needing live computation. I do this as much as I can. Of course, in some scenarios, the answer can only be provided in the interface/browser experience. But a LOT of times, the data itself can provide the answer.
 
-2. Pass a function (`&`) and calculate the value as needed inside the component. This can get tricky/confusing. See below for tips regarding passing a function to a child component.
+2. Calculate the outcome of the computation/expression one time or when needed and append it to an model/representative object, so instead of attempting to calculation with `isHero()` you refer to a `isHero` variable.
+
+3. Pass a function (`&`) and calculate the value as needed inside the component. This can get tricky/confusing. See below for tips regarding passing a function to a child component.
 
 # Invoking event handler (function) passing child data to parent scope
 
