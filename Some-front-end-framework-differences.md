@@ -88,6 +88,46 @@ function onSeatCapacityChange(type, emittedValue) {
 }
 ```
 
+## Vue
+
+Vue and other newer JavaScript frameworks make this easier. You will simply emit events with event payloads from the child, which the parent will capture and handle. Because these are component-level event handlers, you never need to pass them as parameters like was necessary in AngularJS.
+
+Inside the child component:
+
+```js
+watch: {
+  internalValue(v) {
+    this.$emit('special-change', v)
+  }
+}
+```
+
+In the parent:
+
+```vue
+<op-radio-chip-input
+  @special-change="onSeatCapacityChange($event)"
+>
+```
+
+Or:
+
+```vue
+<op-radio-chip-input
+  @special-change="onSeatCapacityChange('equipment', $event)"
+>
+```
+
+Note that unlike AngularJS the emitted parameter names(s) are not determined by the child. They are always `$event`. `$event` can be a context object, boolean, string, etc. Once captured by the parent's event handler, the handler's signature can provide additional details.
+
+Parent's handler:
+
+```js
+function onSeatCapacityChange(type, emittedValue) {
+  console.log('The value has changed', type, emittedValue);
+}
+```
+
 # Creating template-level reference to component API
 
 My first convention was to explicitly name this property `api`. However, in newer frameworks I often see the `ref` attribute used for this purpose.
