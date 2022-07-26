@@ -89,6 +89,8 @@ I collect these examples to get a sense of conventions used for APIs that handle
 | `h` | Height | `h=150` | |
 | `w` | Width | `w=150` | | 
 
+[Explore Netlify's demo](https://netlify-photo-gallery.netlify.app/).
+
 ### [Cloudflare Responsive Images API](https://developers.cloudflare.com/image-resizing/responsive-images)
 
 **`image/fit=contain,width=320/assets/hero.jpg`**
