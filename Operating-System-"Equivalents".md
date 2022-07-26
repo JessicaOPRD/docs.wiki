@@ -8,6 +8,14 @@ Some additional setup is required to save HTML with TextEdit. Notepad and TextEd
 | - | - | -
 | [Notepad](https://en.wikipedia.org/wiki/Windows_Notepad) | ❔ | [TextEdit](https://support.apple.com/guide/textedit/work-with-html-documents-txted0b6cd61/1.17/mac/12.0)
 
+## Package managers and installers
+
+Many people download packages/programs directly via webpages. However there are popular package managers available.
+
+| Windows | Linux | Mac
+| - | - | -
+| Non-native: [Choclatey](https://en.wikipedia.org/wiki/Chocolatey) | Debian: [APT](https://en.wikipedia.org/wiki/APT_(software)) | Non-native: [Homebrew](https://en.wikipedia.org/wiki/Homebrew_(package_manager))
+
 ## Common commands
 
 | Task | Windows | Linux
