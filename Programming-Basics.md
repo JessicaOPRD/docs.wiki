@@ -11,3 +11,4 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | Assignment operator | `=` | Used to set variable values. In some languages you can only get a value if it's been set (not all support `undefined`).
 | Escape character sequence | `\t`, `\n`, `\\`, etc. | Special instruction to insert special character at runtime. I avoid these whenever possible in favor of other formatting approaches, but sometimes they are necessary.
 | Verbatim string literal | `@" ... "` | Preserves whitespace and characters. This varies a lot across languages. I often call these string templates.
+| String concatenation operator | `&`, `+`, etc. | Used to concatenate two strings together. I typically try to avoid these as well, in favor of other techniques.
