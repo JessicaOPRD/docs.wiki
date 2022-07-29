@@ -12,3 +12,4 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | Escape character sequence | `\t`, `\n`, `\\`, etc. | Special instruction to insert special character at runtime. I avoid these whenever possible in favor of other formatting approaches, but sometimes they are necessary.
 | Verbatim string literal | `@" ... "` | Preserves whitespace and characters. This varies a lot across languages. I often call these string templates.
 | String concatenation operator | `&`, `+`, etc. | Used to concatenate two strings together. I typically try to avoid these as well, in favor of other techniques.
+| Intermediate variable | `var message = greeting + " " + firstName;` | Variable that's declared for the purpose of holding a concatenated or operated on value, but might have just as easily been printed or returned. If it's not used, it may not need to exist.
