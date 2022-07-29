@@ -142,7 +142,7 @@ export default {
 
 ### Some naming conventions to use in your own components
 
-Vuetify uses these internally, and it can be helpful to use similar conventions in custom components. I just love seeing how other developers name things.
+Vuetify uses these internally, and it can be helpful to use similar conventions in custom components. I just love seeing how other developers name things. From the [C# learning module](https://docs.microsoft.com/en-us/learn/modules/csharp-literals-variables/3-declaring-variables): "A software developer once famously said 'The hardest part of software development is naming things.'"
 
 | Name of property or method | Description |
 | - | - |
