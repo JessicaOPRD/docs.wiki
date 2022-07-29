@@ -9,3 +9,5 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | Implicit type conversion | `int numberOfPets = '3'` | C# will output `51`.
 | Implicitly typed variable | `var numberOfPets = 3` | The language attempts to interpret the type, often based on how it's set. For instance, `3` vs. `'3'`. In some languages (C#), an implicitly typed variable is typed and enforced base on the first declaration. But most languages allow various type declarations.
 | Assignment operator | `=` | Used to set variable values. In some languages you can only get a value if it's been set (not all support `undefined`).
+| Escape character sequence | `\t`, `\n`, `\\`, etc. | Special instruction to insert special character at runtime. I avoid these whenever possible in favor of other formatting approaches, but sometimes they are necessary.
+| Verbatim string literal | `@" ... "` | Preserves whitespace and characters. This varies a lot across languages. I often call these string templates.
