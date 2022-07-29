@@ -7,5 +7,5 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | End of statement operator | `object.method(arguments)**;**` | Tells compiler the command is finished.
 | Literal value | `"Hello Galaxy"` | Hard-coded value that never changes. About presentation, not calculation.
 | Implicit type conversion | `int numberOfPets = '3'` | C# will output `51`.
-| Implicitly typed variable | `var numberOfPets = 3` | The language attempts to interpret the type, often based on how it's set. For instance, `3` vs. `'3'`. In some languages, an implicitly typed variable is typed and enforced base on the first set (C#).
+| Implicitly typed variable | `var numberOfPets = 3` | The language attempts to interpret the type, often based on how it's set. For instance, `3` vs. `'3'`. In some languages (C#), an implicitly typed variable is typed and enforced base on the first declaration. But most languages allow various type declarations.
 | Assignment operator | `=` | Used to set variable values. In some languages you can only get a value if it's been set (not all support `undefined`).
