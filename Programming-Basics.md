@@ -13,5 +13,5 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | Verbatim string literal | `@" ... "` | Preserves whitespace and characters. This varies a lot across languages. I often call these string templates. They are often less useful than string interpolation. However sometimes you can combined a verbatim string literal and string interpolation. C#: `$@"..."`
 | String concatenation operator | `&`, `+`, etc. | Used to concatenate two strings together. I typically try to avoid these as well, in favor of other techniques.
 | Intermediate variable | `var message = greeting + " " + firstName;` | Variable that's declared for the purpose of holding a concatenated or operated on value, but might have just as easily been printed or returned. Only add them if they improve readability.
-| String interpolation | `$"{greeting} {firstName}!"`, `${greeting} ${firstName}` | A string template with 1+ interpolation expressions.
+| String interpolation | `$"{greeting} {firstName}!"`, `${greeting} ${firstName}` | A string template with 1+ interpolation expressions. I use these all the time.
 | Overloading the operator | `2 + 2 = 4` but `'2' + '2' = '22'` | Reuse of a symbol for more than one purpose. This happens with `+` in C# and JavaScript, but not ColdFusion.
