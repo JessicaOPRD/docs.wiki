@@ -1,4 +1,4 @@
-I'm sure I learned some of these terms, but I didn't remember some of them long-term. Though "string literal"/"literal string" is definitely burned into my brain.
+"String literal"/"literal string" is definitely burned into my brain. Some of these I generally know and use, others I often forget or only re-discover when learning a new language.
 
 | Definition | Example | Description
 | - | - | -
@@ -17,4 +17,7 @@ I'm sure I learned some of these terms, but I didn't remember some of them long-
 | Overloading the operator | `2 + 2 = 4` but `'2' + '2' = '22'` — also parenthesis used to invoke method, for order of operations, and casting `(decimal)` | Reuse of a symbol for more than one purpose. This happens with `+` in C# and JavaScript, but not ColdFusion.
 | Compound assignment operators | `+=`, `-=`, `++`, `--` | For example addition assignment operator. Both compound and assign at the same time.
 | Stateless or static methods | `Math.random()` | Perform work without referencing or changing values already stored in memory. In most languages there is no need to create an object to execute the method. I learned these as "static" methods. Most languages have them, but ColdFusion does not. These methods tend to be "functional" in nature, but not always. They may do work on passed objects and return the same object (versus a new object). Generally there are no side effects except perhaps on input objects.
-| Stateful or instance methods | `new Promise( ... ).then( ... )` | Perform work referencing values already stored in memory from previous lines or code or initialization. They track and maintain the state of an object and/or the application. Instance properties are fields.
+| Stateful or instance methods | `new Promise( ... ).then( ... )` | Perform work referencing values already stored in memory from previous lines of code or initialization. They track and maintain the state of an object and/or the application. Instance properties are fields.
+| Void methods | `public void function() { ... }` | No values are returned in the process of performing work. They are "quiet."
+| Method signature | | Number of input parameters AND data type per parameter.
+| Overloaded method | `Console.WriteLine` | Methods with multiple method signatures. I seem to recall ColdFusion does not allow method overloading. Java and C# do. In C# `Console.WriteLine` has 19 methods. This sounds exhausting to me.
