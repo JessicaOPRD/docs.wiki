@@ -6,6 +6,7 @@ I began encountering this issue with "some" regularity after an application's fu
 
 1. **Stay stateless** — Take a functional or at least stateless approach to these methods.
 
-2. **Use local scope only** — This is the least clear constraint. In ColdFusion, you can declare a "local" variable using either the `var` keyword or the explicit `local` scope. If you omit `var`, as I have sometimes done in a `for` loop declaration, you are actually defining the variable on a completely separate `variables` scope that is shared/not thread-safe. This helps to explain odd accumulation/traversal results.
+2. **Use local scope only** — This is the least clear constraint. In ColdFusion, you can declare a "local" variable using either the `var` keyword or the explicit `local` scope (there are [subtle differences between the two](https://stackoverflow.com/a/22314824) — `local` is safest but less natural between languages). If you omit `var`, as I have sometimes done in a `for` loop declaration, you are actually defining the variable on a completely separate `variables` scope that is shared/not thread-safe. This helps to explain odd accumulation/traversal results.
 
 I suspect there are a couple of other guidelines, involving read/write operations that likely require locks, when to expect bottlenecks out of your locks, etc.
+
