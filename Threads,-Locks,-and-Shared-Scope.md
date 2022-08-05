@@ -21,3 +21,5 @@ These are variables set on the first user's visit, and subsequent users read the
 ## Threading
 
 Scope is limited in threads (do not expect access to shared scope). [More information here](https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/using-coldfusion-threads/using-thread-data.html).
+
+Here is a [very good cheat sheet of all scopes in ColdFusion](https://modern-cfml.ortusbooks.com/cfml-language/variable-scopes).
