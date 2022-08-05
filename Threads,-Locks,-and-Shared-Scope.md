@@ -10,3 +10,9 @@ I began encountering this issue with "some" regularity after an application's fu
 
 I suspect there are a couple of other guidelines, involving read/write operations that likely require locks, when to expect bottlenecks out of your locks, and when to spin up your own thread.
 
+## "Write-once" variables
+
+These are variables where the first user to request them wait for the sets to complete, and subsequent users read the results. Often this is a caching operation. In the context of reading/writing to shared scope (outside of safe functions since as `Application.cfc`'s `onApplicationStart`), a lock is required. In particular, a "[double-checked lock](https://en.wikipedia.org/wiki/Double-checked_locking)" may be necessary.
+
+* [Performing A Double-Check Lock Around "Run Once" Code In ColdFusion](https://www.bennadel.com/blog/4197-performing-a-double-check-lock-around-run-once-code-in-coldfusion.htm)
+* [Race Conditions: Double Locking](https://modern-cfml.ortusbooks.com/cfml-language/locking#race-conditions-double-locking)
