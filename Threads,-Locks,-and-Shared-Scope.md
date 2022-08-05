@@ -16,3 +16,4 @@ These are variables where the first user to request them wait for the sets to co
 
 * [Performing A Double-Check Lock Around "Run Once" Code In ColdFusion](https://www.bennadel.com/blog/4197-performing-a-double-check-lock-around-run-once-code-in-coldfusion.htm)
 * [Race Conditions: Double Locking](https://modern-cfml.ortusbooks.com/cfml-language/locking#race-conditions-double-locking)
+* [Another example of double locking](https://stackoverflow.com/a/26725)
