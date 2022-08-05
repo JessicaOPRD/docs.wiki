@@ -17,3 +17,7 @@ These are variables set on the first user's visit, and subsequent users read the
 * [Performing A Double-Check Lock Around "Run Once" Code In ColdFusion](https://www.bennadel.com/blog/4197-performing-a-double-check-lock-around-run-once-code-in-coldfusion.htm)
 * [Race Conditions: Double Locking](https://modern-cfml.ortusbooks.com/cfml-language/locking#race-conditions-double-locking)
 * [Another example of double locking](https://stackoverflow.com/a/26725)
+
+## Threading
+
+Scope is limited in threads (do not expect access to shared scope). [More information here](https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/using-coldfusion-threads/using-thread-data.html).
