@@ -21,6 +21,6 @@
 | Void methods | `public void function() { ... }` | No values are returned in the process of performing work. They are "quiet."
 | Method signature | | Number of input parameters AND data type per parameter.
 | Overloaded method | `Console.WriteLine` | Methods with multiple method signatures. I seem to recall ColdFusion does not allow method overloading. Java and C# do. In C# `Console.WriteLine` has 19 methods. This sounds exhausting to me.
-| Compound condition | `((A == B) || (B == C))` | Combined boolean expressions.
+| Compound condition | `((A == B) [Two pipes] (B == C))` | Combined boolean expressions.
 | Logical OR operator | `[Two pipes]` | Either the expression on the left or the expression on the right. Aggregates two expressions so either subexpression can be true for the entire statement to be true.
 | Logical AND operator | `&&` | Only if both expressions are true. Aggregates two expression so both subexpressions must be true for the entire statement to be true.
