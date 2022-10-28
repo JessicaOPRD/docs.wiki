@@ -1,6 +1,6 @@
 ## Things to know when choosing a container engine
 
-Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux but not the Microsoft Linux subsystem. Docker Desktop uses it as a convenience feature.
+Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux but not the Microsoft Linux subsystem. Docker Desktop supports the Linux subsystem as a convenience feature.
 
 ## Things to know when choosing an official image
 
