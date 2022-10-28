@@ -1,10 +1,10 @@
 ## Things to know when choosing a container engine
 
-Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux but not the Microsoft Linux subsystem. Docker Desktop supports the Linux subsystem as a convenience feature.
+Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux only. Docker Desktop supports the Microsoft Linux subsystem as a convenience feature. (I'm not sure how it runs on Mac, does it ship with a Linux VM?)
 
 ## Things to know when choosing an official image
 
-The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent. There are basics the container engine (typically Docker) can't account for. They are even more host-dependent than VMs, which only need to know underlying architecture. Containers use the host machine's OS resources in addition to architecture.
+The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent. There are basics the container engine (typically Docker) can't account for. They are even more host-dependent than VM images, which only need to know underlying architecture. Containers use the host machine's OS resources in addition to architecture.
 
 * You need to know the __architecture__ of the host machine (32 vs. 64 variants — [Docker supports a specific list](https://github.com/docker-library/official-images#architectures-other-than-amd64)) — Windows system type: 64-bit operating system, x64-based processor
 * You need to know the __operating system__ — Docker Desktop supports both Windows and Linux containers so typically this is not a limitation, but if you are on Windows you may need to set up or update the Linux subsystem, and think about how your container will work in production with a Linux server
