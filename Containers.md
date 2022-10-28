@@ -1,6 +1,6 @@
 ## Things to know when choosing an official image
 
-The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent. There are basics containers can't account for.
+The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent. There are basics containers can't account for. They are probably even more host-dependent than VMs, which only need to know underlying architecture. Containers use the host machine's OS resources in addition to architecture.
 
 * You need to know the __architecture__ of the host machine (32 vs. 64 variants — [Docker supports a specific list](https://github.com/docker-library/official-images#architectures-other-than-amd64)) — Windows system type: 64-bit operating system, x64-based processor
 * You need to know the __operating system__ — Docker supports both Windows and Linux containers
