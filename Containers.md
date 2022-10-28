@@ -1,0 +1,9 @@
+## Things to know when choosing an official image
+
+The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent. There are basics containers can't account for.
+
+* You need to know the __architecture__ of the host machine (32 vs. 64 variants — [Docker supports a specific list](https://github.com/docker-library/official-images#architectures-other-than-amd64)) — Windows system type: 64-bit operating system, x64-based processor
+* You need to know the __operating system__ — Docker supports both Windows and Linux containers
+* You may need to know the specific operating system __version__ of the host (Windows: 20H2, 21H2, etc)
+* Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
+* Docker Hub is a popular vetted registry for open source operating systems and languages, and the [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) is the official Microsoft registry — this is new
