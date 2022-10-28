@@ -1,6 +1,6 @@
 ## Things to know when choosing a container engine
 
-Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux only. Docker Desktop supports the Microsoft Linux subsystem as a convenience feature. (I'm not sure how it runs on Mac, does it ship with a Linux VM?) I'm unsure how Docker Windows containers run in production.
+Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. They make possible OS-level virtualization. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux only. Docker Desktop supports the Microsoft Linux subsystem as a convenience feature. (I'm not sure how it runs on Mac, does it ship with a Linux VM?) I'm unsure how Docker Windows containers run in production.
 
 ## Things to know when choosing an official image
 
