@@ -18,6 +18,10 @@ Container engines (or runtimes) run atop the host architecture (infrastructure/h
 
 Containers are very host-dependent (the host OS and container share the kernel). They are even more host-dependent than VM images, which only need to know underlying architecture.
 
+🔴 = Decision-making limited to host, you will need to find a matching image (you can use a Linux VM, but this is not ideal on a production box)
+
+🟢 = Can virtualize and switch between images if other host dependencies are met
+
 | Consideration | Such as | Windows container | Linux container
 | - | - | - | -
 | **Architecture** of host machine | 32- vs. 64-bit variants* | 🔴 Host dependent | 🔴 Host dependent
