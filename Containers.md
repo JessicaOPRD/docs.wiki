@@ -51,3 +51,7 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
 🔴 Completely standardize a dev and production environment where key host machine differences exist
 
+## Check OS version from container terminal
+
+1. Open terminal via Docker Desktop
+2. Type `uname -a`
