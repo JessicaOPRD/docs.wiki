@@ -35,6 +35,8 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
  **Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
 
+❓ How to account for Windows Server, Windows Server Core, Windows Nano?
+
 ### What containers can do
 🟢 Use the underlying host kernel to run many apps
 
