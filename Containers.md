@@ -16,13 +16,20 @@ Container engines (or runtimes) run atop the host architecture (infrastructure/h
 
 # Things to know when choosing an official image
 
-The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent (the host OS and container share the kernel). There are basics the container engine (typically Docker) can't account for. They are even more host-dependent than VM images, which only need to know underlying architecture. Containers use the host machine's OS resources in addition to architecture.
+Containers are very host-dependent (the host OS and container share the kernel). They are even more host-dependent than VM images, which only need to know underlying architecture.
 
-* You need to know the __architecture__ of the host machine (32 vs. 64 variants — [Docker supports a specific list](https://github.com/docker-library/official-images#architectures-other-than-amd64)) — Windows system type: 64-bit operating system, x64-based processor
-* You need to know the __operating system__ — Docker Desktop supports both Windows and Linux containers so typically this is not a limitation, but if you are on Windows you may need to set up or update the Linux subsystem, and think about how your container will work in production with a Linux server
-* You may need to know the specific __operating system version__ of the host (Windows: 20H2, 21H2, etc)
-* Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
-* Docker Hub is a popular vetted registry for open source operating systems and languages, and the [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) is the official Microsoft registry — this is new
+| Consideration | Such as | Windows container | Linux container
+| - | - | - | -
+| **Architecture** of host machine | 32- vs. 64-bit variants* | 🔴 Host dependent | 🔴 Host dependent
+| **Operating System** of host machine | | 🔴 Host dependent | 🔴 Host dependent
+| **Operating System Version** of host machine | | 🔴 Host dependent — 20H2, 21H2, etc. | ❓ I never see this when reviewing image tag names
+| **Distro Version** | | ✖️ | 🟢 Alpine, Debian versions (Stretch, Buster, Bullseye, etc)
+| **Software Version** | Node.js, Python, etc** | 🟢 Many versions | 🟢 Many versions
+| **Registry** | | [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) | Docker Hub | 
+
+ *[Docker supports a specific list](https://github.com/docker-library/official-images#architectures-other-than-amd64)
+
+ **Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
 
 ### What containers can do
 🟢 Use the underlying host kernel to run many apps
