@@ -2,6 +2,12 @@
 
 Container engines (or runtimes) run atop of the host architecture (infrastructure/hardware) AND operating system. They make possible OS-level virtualization. Usually selection is limited to whichever operating systems the engine supports. Note that Docker Engine runs on Linux only. Docker Desktop supports the Microsoft Linux subsystem as a convenience feature. The Mac version ships with an underlying Linux VM. I'm unsure how Docker Windows containers run in production.
 
+| OS | Docker Desktop runs on | Docker Engine runs on
+| - | - | -
+| Windows | 🟢 Windows containers — native? 🟢 Linux containers — Microsoft WSL2 Linux distro | 🟡 Need to install/manage own Linux VM
+| Linux | 🟢 Native? | 🟢 Native?
+| Mac | 🟡 Included/packaged Linux VM | 🟡 Need to install/manage own Linux VM
+
 ## Things to know when choosing an official image
 
 The biggest surprise to me was how much the host machine influences image selection and needs. Containers abstract/port much, but are still very host-dependent (the host OS and container share the kernel). There are basics the container engine (typically Docker) can't account for. They are even more host-dependent than VM images, which only need to know underlying architecture. Containers use the host machine's OS resources in addition to architecture.
