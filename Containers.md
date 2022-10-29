@@ -25,7 +25,7 @@ The biggest surprise to me was how much the host machine influences image select
 * Docker Hub is a popular vetted registry for open source operating systems and languages, and the [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) is the official Microsoft registry — this is new
 
 ### What containers can do
-🟢 Use the underlying host kernel to run many separated apps
+🟢 Use the underlying host kernel to run many apps
 
 🟢 In case of Linux OS, use different distributions
 
