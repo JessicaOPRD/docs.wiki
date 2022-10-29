@@ -4,7 +4,7 @@ Container engines (or runtimes) run atop the host architecture (infrastructure/h
 
 | OS | Docker Desktop runs on | Docker Engine runs on
 | - | - | -
-| Windows | 🟢 Windows containers — native? 🟢 Linux containers — Microsoft WSL2 Linux distro | 🟡 Need to install/manage own Linux VM
+| Windows | 🟢 Windows containers — native? 🟢 Linux containers — Microsoft WSL2 Linux distro | 🟡 Need to install/manage own Linux VM — can you configure to point to Linux subsystem?
 | Linux | 🟢 Native? | 🟢 Native?
 | Mac | 🟡 Included/packaged Linux VM | 🟡 Need to install/manage own Linux VM
 
