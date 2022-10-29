@@ -26,5 +26,5 @@ The biggest surprise to me was how much the host machine influences image select
 
 | What containers can do | What containers can't do
 | - | -
-| 🟢 Use the underlying host kernel to run many separated apps 🟢 In case of Linux, run across different distros | 🔴 Use an OS different from the host OS (unless VM installed) 🔴 Completely standardize a dev and production environment where key host differences exist
+| 🟢 Use the underlying host kernel to run many separated apps 🟢 In case of Linux OS, use different distributions | 🔴 Use an OS different from the host OS (unless VM installed) 🔴 Completely standardize a dev and production environment where key host differences exist
 
