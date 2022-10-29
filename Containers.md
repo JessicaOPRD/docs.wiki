@@ -24,3 +24,7 @@ The biggest surprise to me was how much the host machine influences image select
 * Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
 * Docker Hub is a popular vetted registry for open source operating systems and languages, and the [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) is the official Microsoft registry — this is new
 
+| What containers can do | What containers can't do
+| - | -
+| 🟢 Use the underlying host kernel to run many separated apps 🟢 In case of Linux, run across different distros | 🔴 Use an OS different from the host OS (unless VM installed) 🔴 Completely standardize a dev and production environment where key host differences exist
+
