@@ -36,6 +36,50 @@ this.internalValue.push(...incomingValues)
 ```
 
 🟢 Use of set/map lookup is performant
+
 🟢 Decently concise
-🟡 Duplicates might need removal?
+
+🟡 Duplicates might need removal prior to set creation?
+
 🟡 Provides merged output, but could be changed to provide adds and deletes
+
+### Option 2 — Loop over each array
+
+```js
+public struct function arrayDiff(
+  required array original,
+  required array changed
+) {
+
+  // Does not verify same order or duplicates
+  var removed = [];
+  var added = [];
+
+  // For each item in the original, does it still exist in the changed array?
+  for (var value in arguments.original) {
+    if (!ArrayContains(arguments.changed, value)) {
+      ArrayAppend(removed, value);
+    }
+  }
+
+  // For each item in the changed, does it still exist in the original?
+  for (var value in arguments.changed) {
+    if (!ArrayContains(arguments.original, value)) {
+      ArrayAppend(added, value);
+    }
+  }
+
+  return {
+    added = added,
+    removed = removed
+  };
+}
+```
+
+🟢 Decently concise
+
+🟢 Outcome of diff separated for insert/update operations
+
+🟡 Use of loop is less performant — remember `ArrayContains` and `includes` functions are looping functions too, thus there are 4 search operations here
+
+🟡 Could end up with duplicates
