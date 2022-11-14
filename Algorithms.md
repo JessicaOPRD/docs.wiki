@@ -2,7 +2,7 @@
 
 ## Equality
 
-
+This question often must be answered to prevent unnecessary state change. Many use popular library functions such as lodash's `isEqual`. However if you are trying to avoid importing lodash or similar, you will likely need to write your own function.
 
 ## Retrieving diff — adds(+) and deletes(-)
 
