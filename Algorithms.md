@@ -15,7 +15,7 @@ List updates will often persist immediately in the case of additions and removal
 * Whether the interface still indicates an edit state (text input adds vs. string adds)
 * Whether performance/waste occurs as a result of one-at-a-time operations (user can't see the results of a search until they select "Apply")
 
-### Option 1: Use a set
+### Option 1 — Use a set
 
 Adapted from [Stack Overflow](https://stackoverflow.com/a/65883102).
 
