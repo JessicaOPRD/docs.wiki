@@ -1,5 +1,9 @@
 # Comparing two arrays — primitive element values
 
+## Equality
+
+
+
 ## Retrieving diff — adds(+) and deletes(-)
 
 This comes up a lot, especially in the case of bulk state changes where we need to know which IDs have been removed and/or added. Some fundamentals to consider:
@@ -12,6 +16,8 @@ List updates will often persist immediately in the case of additions and removal
 * Whether performance/waste occurs as a result of one-at-a-time operations (user can't see the results of a search until they select "Apply")
 
 ### Option 1: Use a set
+
+Adapted from [Stack Overflow](https://stackoverflow.com/a/65883102).
 
 ```js
 const incomingValues = new Set(v)
@@ -37,7 +43,7 @@ this.internalValue.push(...incomingValues)
 
 🟢 Use of set/map lookup is performant
 
-🟢 Decently concise
+🟢 Decently concise — naming can be improved possible to be more readable
 
 🟡 Duplicates might need removal prior to set creation?
 
@@ -76,7 +82,7 @@ public struct function arrayDiff(
 }
 ```
 
-🟢 Decently concise
+🟢 Decently concise and readable
 
 🟢 Outcome of diff separated for insert/update operations
 
