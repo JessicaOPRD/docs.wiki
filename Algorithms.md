@@ -6,7 +6,7 @@ This question often must be answered to prevent unnecessary state change. Many u
 
 ### Option 1 — Convert to string
 
-This is probably the laziest solution I've found, and it is likely impacted by sort order. But it generally works in a lot of cases, and does not require nested loops.
+This is probably the laziest solution I've found, but it generally works in a lot of cases, and does not require nested loops.
 
 ```js
 const originalSorted = [...original].sort()
