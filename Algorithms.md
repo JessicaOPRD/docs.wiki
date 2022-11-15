@@ -4,6 +4,12 @@
 
 This question often must be answered to prevent unnecessary state change (and possibly infinite loops in a template). Many use popular library functions such as lodash's `isEqual`. However if you are trying to avoid importing lodash or similar, you will likely need to write your own function.
 
+### Check some basics
+
+You can reduce the work in the following kinds of cases:
+* If the arrays are different lengths, they are not equal
+* If one array is `null` or `undefined`, it is not equal to a non-null array
+
 ### Option 1 — Convert to string
 
 This is probably the laziest solution I've found, but it generally works in a lot of cases, and does not require nested loops.
