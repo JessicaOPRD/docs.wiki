@@ -9,11 +9,11 @@ This question often must be answered to prevent unnecessary state change. Many u
 This is probably the laziest solution I've found, and it is likely impacted by sort order. But it generally works in a lot of cases, and does not require nested loops.
 
 ```js
-const originalCopy = [...original].sort()
-const changedCopy = [...changed].sort()
+const originalSorted = [...original].sort()
+const changedSorted = [...changed].sort()
 
-if (originalCopy.toString() !== changedCopy.toString()) {
-  this.$emit('input', changed)
+if (originalSorted.toString() !== changedSorted.toString()) {
+  this.$emit('input', changedSorted)
 }
 ```
 
