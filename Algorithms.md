@@ -4,6 +4,21 @@
 
 This question often must be answered to prevent unnecessary state change. Many use popular library functions such as lodash's `isEqual`. However if you are trying to avoid importing lodash or similar, you will likely need to write your own function.
 
+### Option 1 — Convert to string
+
+This is probably the laziest solution I've found, and it is likely impacted by sort order. But it generally works in a lot of cases, and does not require nested loops.
+
+```js
+const originalCopy = [...original].sort()
+const changedCopy = [...changed].sort()
+
+if (originalCopy.toString() !== changedCopy.toString()) {
+  this.$emit('input', changed)
+}
+```
+
+Another option for primitive typed arrays is to serialize to JSON.
+
 ## Retrieving diff — adds(+) and deletes(-)
 
 This comes up a lot, especially in the case of bulk state changes where we need to know which IDs have been removed and/or added. Some fundamentals to consider:
