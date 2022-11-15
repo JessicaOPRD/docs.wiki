@@ -2,7 +2,7 @@
 
 ## Equality
 
-This question often must be answered to prevent unnecessary state change. Many use popular library functions such as lodash's `isEqual`. However if you are trying to avoid importing lodash or similar, you will likely need to write your own function.
+This question often must be answered to prevent unnecessary state change (and possibly infinite loops in a template). Many use popular library functions such as lodash's `isEqual`. However if you are trying to avoid importing lodash or similar, you will likely need to write your own function.
 
 ### Option 1 — Convert to string
 
