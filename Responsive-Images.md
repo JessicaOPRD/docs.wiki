@@ -1,3 +1,27 @@
+## Device pixels
+
+Device (physical) pixels are determined by the physical screen. You cannot change or manipulate this without acquiring a new device. This is not to be confused with logical pixels, which are more of a relative coordinate system.
+
+🔗 [Use density descriptors](https://web.dev/codelab-density-descriptors/) — Excellent write-up/lab explaining device, physical, and CSS pixels
+
+🔗 [Mydevice.io](https://www.mydevice.io/) — a "what is my" resource for checking a screen, also includes list of common devices
+
+### Common densities
+
+| Density | ppi (minimum) | Devices | Notes
+| - | - | - | -
+| 1x | 96ppi | Many laptops and external monitors, CRT monitors | Historically introduced in 1980s as Windows default
+| 2x | 192ppi | Older iPhones, iPad, Macbook | Popularized by Apple with "retina" display in 2010
+| 3x | 288ppi | Newer smartphones |
+
+There will be ratios in between as well.
+
+### To prevent upscaling on devices with higher pixel density
+
+A 1x image displayed on a 2x device will appear upscaled. To prevent this, you must serve an image that is at least 2x the original size.
+
+## Using HTML attributes to pull appropriate source files
+
 This seemingly simple topic confuses every time. A good and recent primer is [A Guide to Responsive Images Syntax in HTML](https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/). Another older breakdown is [Responsive Images 101](https://cloudfour.com/thinks/responsive-images-101-definitions/).
 
 This is tricky enough that many popular CDNs bake responsive imagery into their service. It is also not difficult to create a basic image transformation API yourself (width, height, crop, quality). However the issue of determining which images to request at all remains. Despite good intentions browsers have not determined a great way to handle this problem, as the necessary (and oft omitted) `sizes` attribute is tricky for humans to figure out.
