@@ -1,4 +1,4 @@
-## Device pixels
+## All about the pixels
 
 Device (physical) pixels are determined by the physical screen. You cannot change or manipulate this without acquiring a new device. This is not to be confused with logical pixels, which are more of a relative coordinate system.
 
