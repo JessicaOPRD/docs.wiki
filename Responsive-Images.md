@@ -21,6 +21,7 @@ There will be ratios in between as well.
 A 1x image displayed on a 2x device will appear upscaled. To prevent this, you must serve an image that is at least 2x the original size. Where this gets weird:
 
 1 < dppx < 1.5
+
 2 < dppx < 2.5
 
 I believe this is because a ratio of, say, 1.25 will round down and serve the 1x image. This results in upscaling! I have a 1.25 device and it notoriously upscales and experiences sub-pixel rendering issues more than any of my other devices. I suspect this will often be a low- to mid-range laptop.
