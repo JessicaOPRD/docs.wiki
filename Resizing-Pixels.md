@@ -8,12 +8,12 @@ When a bitmap/raster image needs to be resized, a lot of things can go wrong. I 
 
 ## Does it matter anymore?
 
-This need comes up less in an age of high-density pixel displays and contexts where images are automatically scaled proportionally and cleanly if served from a large source file. Generally the downscaling is decent. However, there are cases where it's not perfect, or the latest browser release downscales in a poor way ([several times](https://bugs.chromium.org/p/chromium/issues/detail?id=1335440&q=downscaling&can=2), Chrome).
+This need comes up less in an age of high-density pixel displays and contexts where images are automatically scaled proportionally and cleanly if served from a large source file. Generally the downscaling is decent. However, there are cases where it's not perfect, or the latest browser release downscales in a poor way ([several times](https://bugs.chromium.org/p/chromium/issues/detail?id=1335440&q=downscaling&can=2), Chrome). It may also be necessary to salvage every pixel for performance reasons, and serve exact sizes.
 
 ## Photoshop downscaling
 
 1. Create a large __square__ transparent canvas, something like 1000px x 1000px.
-2. Create a second canvas that matches the target outcome size exactly (in pixels).
+2. Create a second canvas that matches the target size exactly (in pixels) — this should be the same ratio as the target artwork to be resized.
 3. Fill the target canvas with black pixels.
 4. Copy the target canvas black pixels over to the first canvas. Leave the second canvas for later.
 5. Center the target canvas black pixels with the background.
