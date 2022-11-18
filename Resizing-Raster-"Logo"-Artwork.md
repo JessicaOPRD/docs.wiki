@@ -13,6 +13,8 @@ When a bitmap/raster image needs to be resized, a lot of things can go wrong. I 
 | Bilinear | Uses values of only the 4 nearest pixels. Takes a weighted average of these 4 pixels to arrive at its final, interpolated value. [Source](https://en.wikipedia.org/wiki/Bilinear_interpolation#Application_in_image_processing) | Fewer artifacts, no overshoot (haloing) — Good for solid shapes | Lost detail
 | Bicubic | Uses values of 16 pixels to determine final, interpolated value. | Increases [acutance](https://en.wikipedia.org/wiki/Acutance) (apparent sharpness) — Good for small text, photographs, gradients | Causes [overshoot](https://en.wikipedia.org/wiki/Overshoot_(signal)) (haloing) and [clipping](https://en.wikipedia.org/wiki/Clipping_(signal_processing)) (see also [ringing artifacts](https://en.wikipedia.org/wiki/Ringing_artifacts)) [Source](https://en.wikipedia.org/wiki/Bicubic_interpolation#Use_in_computer_graphics)
 
+Note there are [many other image scaling algorithms](https://en.wikipedia.org/wiki/Image_scaling), but these are the most commonly available.
+
 ## Does it matter anymore?
 
 This need comes up less in an age of high-density pixel displays and contexts where images are automatically scaled proportionally and cleanly if served from a large source file. Generally the downscaling is decent. However, there are cases where it's not perfect, or the latest browser release downscales in a poor way ([several times](https://bugs.chromium.org/p/chromium/issues/detail?id=1335440&q=downscaling&can=2), Chrome). It may also be necessary to salvage every pixel for performance reasons, and serve exact sizes.
