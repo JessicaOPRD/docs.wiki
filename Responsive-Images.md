@@ -15,6 +15,7 @@ Device (physical) pixels are determined by the physical screen. You cannot chang
 | CSS pixel | | Physical measurement — 1/96th of an inch, as defined by CSS specification.
 | Pixel density | Screen density, display density, pixel resolution, measured in __ppi__ (pixels per inch) | Physical measurement/area — Density of __device pixels__ in a given physical area (inch). Historically 96 ppi on external monitors, CRTs, etc. Apple popularized 192 ppi in 2010.
 | Device pixel ratio (DPR) | __dppx__ | Ratio — Relationship between __device pixels__ and __logical pixels__ (1:1 or 1x, 2:1, or 2x). This is a mapping system and may be difficult to know precisely [without asking the manufacturer](https://stackoverflow.com/a/25768822). JavaScript supports `window.devicePixelRatio` — "Read-only property that returns the ratio of the (vertical) size of one __physical pixel__ on the current display device to the size of one __CSS pixel__." [Source](https://caniuse.com/?search=devicepixel)
+| [Pixel aspect ratio](https://en.wikipedia.org/wiki/Pixel_aspect_ratio) | | Ratio — Relationship between pixel width and pixel height — essentially the pixel shape.
 
 ### Common densities
 
