@@ -6,13 +6,22 @@ Device (physical) pixels are determined by the physical screen. You cannot chang
 
 🔗 [Mydevice.io](https://www.mydevice.io/) — a "what is my" resource for checking a screen, also includes list of common devices
 
+### Some definitions — because this is confusing
+
+| Term | Also called | Description
+| - | - | -
+| Device pixel | "Physical" pixel, hardware-based pixel | The smallest dot of color that can be displayed on a device.
+| Logical pixel | [Device-independent pixel](https://en.wikipedia.org/wiki/Device-independent_pixel) | Abstracted, relative pixel coordinate — it has no physical measurement until combined with a device.
+| Pixel density | Screen density, display density, measured in __ppi__ (pixels per inch) | Density of __device pixels__ in a given physical area (inch) — a physical measurement. Historically 96 ppi on external monitors, CRTs, etc. Apple popularized 192 ppi in 2010.
+| Device pixel ratio (DPR) | | Relationship between __device pixels__ and __logical pixels__ (1:1 or 1x, 2:1, or 2x). This is a mapping system and may be difficult to know precisely [without asking the manufacturer](https://stackoverflow.com/a/25768822). JavaScript supports `window.devicePixelRatio` — "Read-only property that returns the ratio of the (vertical) size of one __physical pixel__ on the current display device to the size of one __CSS pixel__." (Source)[https://caniuse.com/?search=devicepixel]
+
 ### Common densities
 
 | Density | ppi (minimum) | Devices | Notes
 | - | - | - | -
-| 1x | 96ppi | Many laptops and external monitors, CRT monitors | Historically introduced in 1980s as Windows default
-| 2x | 192ppi | Older iPhones, iPad, Macbook | Popularized by Apple with "retina" display in 2010
-| 3x | 288ppi | Newer smartphones |
+| 1x | 96 ppi | Many laptops and external monitors, CRT monitors | Historically introduced in 1980s as Windows default
+| 2x | 192 ppi | Older iPhones, iPad, Macbook | Popularized by Apple with "retina" display in 2010
+| 3x | 288 ppi | Newer smartphones |
 
 There will be ratios in between as well.
 
