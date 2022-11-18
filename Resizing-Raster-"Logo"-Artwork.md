@@ -29,16 +29,16 @@ This need comes up less in an age of high-density pixel displays and contexts wh
 5. Center the target canvas black pixels with the background.
 6. Paste from a vector file "as pixels" into the large canvas and overscale it to something like 500px (will depend on target size).
 7. Center the pasted artwork.
-8. Select the brush tool and place a dot on each edge of the canvas on the artwork layer (there should be enough transparent pixels to not touch the artwork). You want the dots to overlap with each edge. The dots reinforce the square ratio while scaling.
+8. Select the brush tool and place a dot on each edge of the canvas on the artwork layer (there should be enough transparent pixels to not touch the artwork). You want the dots to overlap with each edge. The dots reinforce the square ratio while scaling, and will take the brunt of edge artifacts/clipping from scaling.
 9. Make a copy of the artwork with edge dots so there are two layers. Hide one.
-10. Transform the artwork layer while holding the `alt` key to maintain centering. Downsize and align within the target black pixels canvas (or change colors if necessary). This is a bit of an art. You want the artwork to fit inside the canvas enough that no hard edges will exist. Choose the "__bilinear__" algorithm for this layer, and take note of the final size in pixels before finalizing the transform.
-Unhide the artwork copy and move it above the transformed/downscaled layer. Repeat the step above, except this time use the "__bicubic automatic__" algorithm, and instead of manually resizing, resize to the same size as the previous layer.
-11. Mask out the entire bicubic layer.
-12. Paint details back into the artwork — the bicubic layer will likely have a bit of a halo effect that reinforces details and text — this is more art than science.
-13. Adjust the opacity of the bicubic layer if necessary — you are going for clean colors with subtle "sharpening."
-14. If necessary, erase text such as ™️ or R and create a new text layer at actual pixel scale for it. I'll often choose the "Strong" (not bold) setting because these are so small.
-15. If the artwork has an outer thin line that doesn't downscale well, post-resizing you may be able to add a stroke to smoothen the effect. Go to `Layer` > `Layer Style` > `Stroke`, and set the effect to 1-2px, center, and adjust opacity. This is more art that science, and you might have to break your artwork apart depending on the context. This will be more important for an image that will be viewed on 1x (96 ppi) devices. Higher resolution devices will serve larger artwork and render the thin lines more smoothly. Where this strategy doesn't work well, I have advocated for removing thin outer lines for screen display. They are often weak elements to begin with.
-16. Turn off the black target canvas layer so only transparent pixels exist behind the artwork layers.
-17. Select around the artwork, excluding the black reference dots.
-18. Copy all (`ctrl` + `shift` + `c`) into the secondary canvas.
-19. Delete or hide the black pixels and export as a transparent PNG.
+10. Transform the artwork layer while holding the `alt` key to maintain centering. Downsize and align within the target black pixels canvas (or change colors if necessary). This is a bit of an art. You want the artwork to fit inside the canvas enough that no hard edges will exist. If you have a think outline around the art, try to choose a little extra room. Choose the "__bilinear__" algorithm for this layer, and take note of the final size in pixels before finalizing the transform.
+11. Unhide the artwork copy and move it above the transformed/downscaled layer. Repeat the step above, except this time use the "__bicubic automatic__" algorithm, and instead of manually resizing, resize to the same size as the previous layer.
+12. Mask out the entire bicubic layer.
+13. Paint details back into the artwork — the bicubic layer will likely have a bit of a halo effect that reinforces details and text — this is more art than science.
+14. Adjust the opacity of the bicubic layer if necessary — you are going for clean colors with subtle "sharpening."
+15. If necessary, erase text such as ™️ or R and create a new text layer at actual pixel scale for it. I'll often choose the "Strong" (not bold) setting because these are so small.
+16. If the artwork has an outer thin line that doesn't downscale well, post-resizing you may be able to add a stroke to smoothen the effect. Go to `Layer` > `Layer Style` > `Stroke`, and set the effect to 1-2px, center, and adjust opacity. This is more art that science, and you might have to break your artwork apart depending on the context. This will be more important for an image that will be viewed on 1x (96 ppi) devices. Higher resolution devices will serve larger artwork and render the thin lines more smoothly. Where this strategy doesn't work well, I have advocated for removing thin outer lines for screen display. They are often weak elements to begin with.
+17. Turn off the black target canvas layer so only transparent pixels exist behind the artwork layers.
+18. Select around the artwork, excluding the black reference dots.
+19. Copy all (`ctrl` + `shift` + `c`) into the secondary canvas.
+20. Delete or hide the black pixels and export as a transparent PNG.
