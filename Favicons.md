@@ -57,6 +57,10 @@ To at least explore the contents of an existing `.ico` file, you can use Visual 
 
 To use, simply open the `.ico` file with Visual Studio. In 2022 you do not need a project.
 
+### Mac
+
+Ironically Apple provides better native tooling for inspecting `.ico` files than Microsoft does. Simply double-click the file to view all packaged sizes. The only issue I have encountered is some difficult viewing the images at "100%." Since Macbooks tend to be 2x devices, it can be hard to tell what will happen on a 1x device.
+
 ## Creation
 
 I have tried more than once to research and create an `.ico` file using native Microsoft tooling, but it's always underwhelming to the point of falling back on a free generator. While this generally works, I feel a more professional solution should exist for such a base file type.
