@@ -59,7 +59,7 @@ To use, simply open the `.ico` file with Visual Studio. In 2022 you do not need 
 
 ### Mac
 
-Ironically Apple provides better native tooling for inspecting `.ico` files than Microsoft does. Simply double-click the file to view all packaged sizes. The only issue I have encountered is some difficult viewing the images at "100%." Since Macbooks tend to be 2x devices, it can be hard to tell what will happen on a 1x device.
+Ironically Apple provides better native tooling for inspecting `.ico` files than Microsoft does. Simply double-click the file to view all packaged sizes. The only issue I have encountered is some difficulty viewing the images at "100%." Since Macbooks tend to be 2x devices, it can be hard to tell what will happen on a 1x device.
 
 ## Creation
 
