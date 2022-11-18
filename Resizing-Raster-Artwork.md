@@ -4,7 +4,14 @@ When a bitmap/raster image needs to be resized, a lot of things can go wrong. I 
 
 * Blurry pixels, especially around details and letters
 * Artifacts related to the scaling algorithm (usually a halo)
-* Hard-edge pixels — pixels along the edge that downsampled into hard edges instead of smooth curves
+* Clipping/hard-edge pixels — pixels along the edge that downsampled into hard edges instead of smooth curves
+
+## Resizing algorithms
+
+| Algorithm | Summary | Pros | Cons
+| - | - | - | -
+| Bilinear | Uses values of only the 4 nearest pixels. Takes a weighted average of these 4 pixels to arrive at its final, interpolated value. [Source](https://en.wikipedia.org/wiki/Bilinear_interpolation#Application_in_image_processing) | Fewer artifacts, no overshoot (haloing) — Good for solid shapes | Lost detail
+| Bicubic | Uses values of 16 pixels to determine final, interpolated value. | Increases [acutance](https://en.wikipedia.org/wiki/Acutance) (apparent sharpness) — Good for small text, photographs, gradients | Causes [overshoot](https://en.wikipedia.org/wiki/Overshoot_(signal)) (haloing) and [clipping](https://en.wikipedia.org/wiki/Clipping_(signal_processing)) (see also [ringing artifacts](https://en.wikipedia.org/wiki/Ringing_artifacts)) [Source](https://en.wikipedia.org/wiki/Bicubic_interpolation#Use_in_computer_graphics)
 
 ## Does it matter anymore?
 
