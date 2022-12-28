@@ -2,7 +2,7 @@
 
 * **Suggestion/autocomplete searches** — Last search term ('Rockaway Beach') is preferred over the earlier search term ('Ro'), but the less descriptive search often finishes after the more specific one and leads to inaccurate results. It's an accurate timing issue.
 
-* **Pagination** — Many similar requests are rapidly made, where the only difference is the pagination parameters. This can quickly overwhelm the stack. There can be bugs/problems across the implementation, but canceling the previous request is a good place to start on the client. Note in this scenario request cancellation will only relieve the work building up on the client/help insure page selection accuracy.
+* **Pagination** — Many similar requests are rapidly made, where the only difference is the pagination parameters. This can quickly overwhelm the stack. There can be bugs/problems across the implementation, but canceling the previous request is a good place to start on the client. Note in this scenario request cancellation is only guaranteed to relieve the work building up on the client. The server technology may or may not gracefully handle the request cancelation. It's [a little unclear to me](https://fetch.spec.whatwg.org/#connections).
 
 * **Long-running requests** — This will happen for reasons that are sometimes beyond our control (slow or interrupted network). A spinner and/or skeleton loaders help indicate something is in progress or has gone wrong.
 
