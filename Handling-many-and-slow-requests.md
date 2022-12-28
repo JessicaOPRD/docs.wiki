@@ -1,11 +1,14 @@
+## Common scenarios
+
+* **Suggestion/autocomplete searches** — Last search term ('Rockaway Beach') is preferred over the earlier search term ('Ro') — the less descriptive search often finishes after the more specific one and leads to inaccurate results. It's a timing/sync issue.
+
+* **Pagination** — Many similar requests are rapidly made, where the only difference is the pagination parameters. This can quickly overwhelm the stack. There can be bugs/problems across the implementation, but canceling the previous request is a good place to start on the client. 
+
+* **Long-running requests** — This will happen for reasons that are sometimes beyond our control (slow or interrupted network). A spinner and/or skeleton loaders help indicate something is in progress or has gone wrong.
+
 ## Client
 
 One way I like to do this is to create a dedicated closure for the request at hand.
-
-Problems solved:
-1. Suggestion searches where the last search term ('Rockaway Beach') is preferred over the earlier search term ('Ro') — the less descriptive search often finishes after the more specific one and leads to inaccurate results.
-
-2. Scenarios where a request for whatever reason runs long, and it's unclear to the user what's happened.
 
 Note `isLoading` is a template variable used to globally display a search spinner.
 
