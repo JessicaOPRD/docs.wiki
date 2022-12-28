@@ -1,6 +1,16 @@
-## Defining a new style from an existing default basemap
+I had a really hard time re-discovering how to do this in July 2022. It turns out there are 3 very similar, but slightly different, cloud portals for editing layer and basemap styles. As a non-GIS team mate, it's easier if I can use the cloud features of ArcGIS Online to contribute to style/interface decisions.
 
-I had a really hard time re-discovering how to do this in July 2022. I would not be surprised if this changes in the future.
+## Cloud style editors
+
+| Option | Notes
+| - | -
+| [Map Viewer](https://geo.maps.arcgis.com/apps/mapviewer/index.html) | ⚪ Most findable via the cloud portal ("Map" top-nav item from Oregon portal) ⚪  "Content" wants to open in this viewer by default 🔴 Can't edit layer shapes, lines, and/or text colors 🟢 Can apply global effects such as layer transparency, __blending mode__, and __filter effects__ (blur, hue rotate, etc) 🟢 Sketch tools feel pretty advanced (have not used)
+| [Map Viewer Classic](https://geo.maps.arcgis.com/home/webmap/viewer.html) | 🔴 Harder to find 🔴 Likely to become legacy/deprecated 🟢 Can edit layer and basemap shapes, lines, and/or text colors, but a bit unintuitive to get started especially for basemaps (see below). 🟢 "Change Style" interface offers access to layer styles, text, visibility, patterns, icons, etc. on granular level 🔴  Font choice is determined by means that is unobvious from web editor perspective (it is definitely limited/chosen somehow from the original file) 🔴 Icons are bitmaps and must be uploaded 🟢 "Edit by color" option is excellent and allows simplifying palette/number of colors in use, as well as quick global edits
+| 
+
+## Map Viewer Classic
+
+### Defining a new style from an existing default basemap
 
 1. Go to [arcgis.com](https://www.arcgis.com/) and sign in
 2. Click "Map" in the top nav to create a new map
