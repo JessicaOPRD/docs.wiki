@@ -1,6 +1,6 @@
-I had a really hard time re-discovering how to do this in July 2022. It turns out there are 3 very similar, but slightly different, cloud portals for editing layer and basemap styles. As a non-GIS team mate, it's easier if I can use the cloud features of ArcGIS Online to contribute to style/interface decisions.
-
 ## Cloud style editors
+
+I had a really hard time re-discovering how to do this in July 2022. It turns out there are 3 very similar, but slightly different, cloud portals for editing layer and basemap styles. As a non-GIS team mate, it's easier if I can use the cloud features of ArcGIS Online to contribute to style/interface decisions.
 
 | Option | Notes
 | - | -
