@@ -2,9 +2,9 @@
 
 | Definition | Example | Description
 | - | - | -
-| Method invocation operator | `object.method**(**arguments**)**;` | Parenthesis in method invocation.
-| Member access operator | `object**.**method(arguments);` | Dot that navigates to class method.
-| End of statement operator | `object.method(arguments)**;**` | Tells compiler the command is finished.
+| Method invocation operator | `object.method(arguments);`| Parenthesis in method invocation.
+| Member access operator | `object.method(arguments);` | Dot that navigates to class method.
+| End of statement operator | `object.method(arguments);` | Tells compiler the command is finished.
 | Literal value | `"Hello Galaxy"` | Hard-coded value that never changes. About presentation, not calculation.
 | Implicit type conversion | `int numberOfPets = '3'` | C# will output `51`. However `int` cannot be assigned to `string` type implicitly unless used appropriately in concatenation.
 | Implicitly typed variable | `var numberOfPets = 3` | The language attempts to interpret the type, often based on how it's set. For instance, `3` vs. `'3'`. In some languages (C#), an implicitly typed variable is typed and enforced base on the first declaration. But most languages allow various type declarations.
