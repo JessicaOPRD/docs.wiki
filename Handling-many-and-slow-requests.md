@@ -1,6 +1,6 @@
 ## Common scenarios
 
-* **Suggestion/autocomplete searches** — Last search term ('Rockaway Beach') is preferred over the earlier search term ('Ro') — the less descriptive search often finishes after the more specific one and leads to inaccurate results. It's a timing/sync issue.
+* **Suggestion/autocomplete searches** — Last search term ('Rockaway Beach') is preferred over the earlier search term ('Ro'), but the less descriptive search often finishes after the more specific one and leads to inaccurate results. It's a matter of "the search the user wants completed and got replaced by an earlier search," a timing problem.
 
 * **Pagination** — Many similar requests are rapidly made, where the only difference is the pagination parameters. This can quickly overwhelm the stack. There can be bugs/problems across the implementation, but canceling the previous request is a good place to start on the client. 
 
