@@ -10,6 +10,8 @@ When working in a JavaScript context, having a global keeper of the current scre
 
 I use this object a lot to fine-tune display needs. However, it does feel like a lot of overhead/processing for something that can also be achieved with CSS. With layouts that change significantly depending on particular conditions, however, this might not be true. Often the conditional is much more complicated than the one above. Knowing when/how best to use these features is something that gives me pause. In practice it ends up being a mix of JavaScript lookup (which does cause a delay as the window is resized, compared to CSS media queries which seem to switch more quickly), CSS classes, and specific breakpoint handling in the style sheet. It may be helpful to work through some of the commonalities and define a rough set of guidelines.
 
+Lately my strategy is often to give components particular state based on particular class names/flags (such as `op-card--transparent` or `op-card--condensed`), and define as much as possible on the class.
+
 ## Using "atomic CSS" classes
 
 I think most people have come to recognize the convention of frameworks the use classes like `text-small`, `text-normal`, `text-large`, `py-0`, `pa-0`, etc. These are utility classes to be used throughout mark-up to achieve necessary spacing, sizing, etc. I do use them a lot. Some general feelings from use:
