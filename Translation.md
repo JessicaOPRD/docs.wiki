@@ -19,7 +19,7 @@ With time browsers have started building translation into the browser itself. Ho
 | Firefox | [Advocates for unofficial Google Translate extension](https://www.mozilla.org/en-US/firefox/features/translate/), but plug-in uses Google Translate web service and creates partial (often partially broken) mirror of site
 | Safari | Supposedly partially built in but I could not invoke it?
 
-## Video and Social Media
+# Video and Social Media
 
 Not having a strategy here can make for a very confusing experience for users. I'm unsure what research says about users experiencing mixed language feeds. The topic is similar to mixed language print instructions (with languages side-by-side or repeated in language sections).
 
