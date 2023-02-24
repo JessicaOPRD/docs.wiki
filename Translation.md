@@ -18,3 +18,9 @@ With time browsers have started building translation into the browser itself. Ho
 | Edge | ✔️ Built-in feature (Microsoft)
 | Firefox | [Advocates for unofficial Google Translate extension](https://www.mozilla.org/en-US/firefox/features/translate/), but plug-in uses Google Translate web service and creates partial (often partially broken) mirror of site
 | Safari | Supposedly partially built in but I could not invoke it?
+
+## Video and Social Media
+
+Not having a strategy here can make for a very confusing experience for users. I'm unsure what research says about users experiencing mixed language feeds. The topic is similar to mixed language print instructions (with languages side-by-side or repeated in language sections).
+
+A popular strategy for dubbed or localized content is to create official language channels corresponding to the main brand. YouTube has recently rolled out a feature that allows brands and organizations to roll this content in the primary channel videos instead. The [dub tracks can be uploaded with a single video](https://blog.youtube/news-and-events/multi-language-audio-mrbeast-interview/). This does not address cases where a video was localized however, and is not dubbed. It seems necessary to support not just a dub track, but also an entirely alternate version of the video, in a target language. Does this exist on other video services?
