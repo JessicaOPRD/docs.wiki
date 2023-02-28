@@ -4,3 +4,13 @@ I have many notes and even a presentation about this. Some notes for comparison 
 
 * Reduces tight coupling
 * Reduces need to establish new objects per use, if singleton behavior makes sense
+
+## .NET
+
+* Often object instances to be passed in the constructor are referred to as "services."
+* Added through the web application builder
+
+```c#
+builder.Services.AddControllerWithView();
+builder.Services.AddScoped<ILoggerService, LoggerService>();
+```
