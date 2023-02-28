@@ -11,6 +11,9 @@ I have many notes and even a presentation about this. Some notes for comparison 
 * Added through the web application builder
 
 ```c#
+// Framework services (built into core or an add-on)
 builder.Services.AddControllerWithView();
+
+// Custom services
 builder.Services.AddScoped<ILoggerService, LoggerService>();
 ```
