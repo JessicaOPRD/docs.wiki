@@ -67,3 +67,17 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
 1. Open terminal via Docker Desktop
 2. Type `uname -a`
+
+## Node
+
+Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
+
+```ps
+docker run -i -t node bash
+
+node --version
+
+npm --version
+```
+
+You can also install and try out a package through this method.
