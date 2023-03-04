@@ -5,6 +5,7 @@
 * Do not need to worry about version conflicts — although applications generated with your desktop version of a tool may need to be coordinated with container choices/targets (Node.js version for example)
 * More consistent environment and portability between machines
 * Sandboxing (no knowledge of other applications) without one VM per application
+* Can use official images to help manage patching
 * Popular support
 
 # Things to know when choosing a container engine
