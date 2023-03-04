@@ -68,7 +68,7 @@ Containers are very host-dependent (the host OS and container share the kernel).
 1. Open terminal via Docker Desktop
 2. Type `uname -a`
 
-## Node
+## Using interactive/terminal mode to generate scaffolding, etc.
 
 Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
 
@@ -80,4 +80,4 @@ node --version
 npm --version
 ```
 
-You can also install and try out a package through this method.
+You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
