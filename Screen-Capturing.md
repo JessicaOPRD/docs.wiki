@@ -16,4 +16,4 @@ Sometimes a full size screenshot attempt will fail for a variety of reasons. Som
 | Case | Description |
 | - | -
 | Sticky elements | Elements that stay fixed in place often screen shot poorly in full-screen captures. I will sometimes try to fix them in place, but often the best solution is to delete them from the DOM.
-| Frames | I struggle to capture CodePen full-screen captures due to what I think is a dynamic `iframe`, where content is captured via `srcdoc` attribute. So far I haven't found a fix for this. I suspect the problem is that many iframes are positioned absolutely with set width and height, and the screen capture calculates accordingly.
+| Frames | The core struggle with frames is that they are often rendered from an `absolute` position within a relative parent, with an explicit width and height. In the case of CodePen, the pen's code is written dynamically to an `iframe` using a `srcdoc` attribute (you need to go to the URL of the iframe first... it's an iframe IN an iframe). By turning off all flex and overflow behavior on the body, and explicitly setting the iframe height to something like 1000%, you can capture a full-screen shot.
