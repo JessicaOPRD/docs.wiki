@@ -7,7 +7,7 @@ For years I have relied on Google Chrome's dev tools to handle most of my screen
 3. Search "screen"
 4. Select "Capture full size screenshot"
 
-Beginning in 2023, Chrome has removed this feature! It can be re-enabled via `chrome://flags` (search for "screen"), but its future looks grim. [More in this video](https://www.youtube.com/watch?v=Vb7RWghyUG4). It appeared there was some attempt to pull this into the Chrome UI, and user feedback against it was overwhelming bad? Why would it be removed as a dev tool, where devs are more practiced in tweaking pages for a screen shot? Here is the [merge to delete the feature from 7 Feb 2023](https://chromium-review.googlesource.com/c/chromium/src/+/4198648).
+Beginning in 2023, Chrome has removed this feature! It can be re-enabled via `chrome://flags` (search for "screen"), but its future looks grim. [More in this video](https://www.youtube.com/watch?v=Vb7RWghyUG4). It appeared there was some attempt to pull this into the Chrome UI, and user feedback against it was bad? Would those users be happy it is removed entirely? Why would it be removed as a hidden dev tool, where devs are more practiced in tweaking pages? Here is the [merge to delete the feature from 7 Feb 2023](https://chromium-review.googlesource.com/c/chromium/src/+/4198648).
 
 ## Tricky cases
 
