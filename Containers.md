@@ -84,7 +84,7 @@ You can also install and try out a package through this method. To copy to the h
 
 # Docker CLI
 
-List of commands for running Docker imperatively.
+List of commands for running Docker imperatively. These commands will run relative to a Dockerfile.
 
 | Action | Syntax | Description
 | - | - | -
@@ -95,7 +95,7 @@ List of commands for running Docker imperatively.
 
 # Docker Compose
 
-List of commands for running multiple containers via Docker Compose.
+List of commands for running multiple containers via Docker Compose. These commands will run relative to `docker-compose.yml` and one or more Dockerfiles, depending on the configuration.
 
 | Action | Syntax | Description
 | - | - | -
