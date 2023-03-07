@@ -93,6 +93,16 @@ List of commands for running Docker imperatively. These commands will run relati
 | List images | `docker image ls` |
 | List running containers | `docker ps` |
 
+# Dockerfile Instructions
+
+| Command | Syntax | Description
+| - | - | -
+| FROM | `FROM node:18.14.2-alpine3.17` | Parent or base image to use for your application — usually you will target your application's server-side language version
+| RUN | `RUN npm install` | Execute arbitrary commands inside the container, such as install and/or a bash command
+| COPY | `COPY package*.json ./` | Copy local files and directories into the image
+| ADD | | Add can copy remote URLs into the image
+| CMD | `CMD [ "npm", "start" ]` | Similar to a constructor or `main` function — there can only be one and it serves as the default command when a container runs
+
 # Docker Compose
 
 List of commands for running multiple containers via Docker Compose. These commands will run relative to `docker-compose.yml` and one or more Dockerfiles, depending on the configuration.
