@@ -86,7 +86,21 @@ You can also install and try out a package through this method. To copy to the h
 
 List of commands for running Docker imperatively.
 
-| Command | Syntax | Description
+| Action | Syntax | Description
 | - | - | -
-| build | `docker build -t <tag-name> .` | Build image from current app state — notice the dot!
-| run | `docker run -dp <host-port>:<container-port> <tag-name>` | Start an app container from an already built image ⚪ -d = detached (gives terminal access back) ⚪ -p = port (or publish?)
+| Build | `docker build -t <tag-name> .` | Build image from current app state — notice the dot!
+| Run | `docker run -dp <host-port>:<container-port> <tag-name>` | Start an app container from an already built image ⚪ -d = detached (gives terminal access back) ⚪ -p = port (or publish?) ⚪ -i = interactive
+| List images | `docker image ls` |
+| List running containers | `docker ps` |
+
+# Docker Compose
+
+List of commands for running multiple containers via Docker Compose.
+
+| Action | Syntax | Description
+| - | - | -
+| Start | `docker-compose up -d` | Start up from root `docker-compose.yml`
+| Stop | `docker-compose down` | Tear down running containers (will not include volumes)
+| Stop including volumes | `docker-compose down --volumes` | Tear down running containers and associated(?) volumes
+| Build from Dockerfile | `docker-compose build` | Build any targeted Dockerfile images specified in the `docker-compose.yml` file
+
