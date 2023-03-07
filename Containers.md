@@ -81,3 +81,12 @@ npm --version
 ```
 
 You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
+
+# Docker CLI
+
+List of commands for running Docker imperatively.
+
+| Command | Syntax | Description
+| - | - | -
+| build | `docker build -t <tag-name> .` | Build image from current app state — notice the dot!
+| run | `docker run -dp <host-port>:<container-port> <tag-name>` | Start an app container from an already built image ⚪ -d = detached (gives terminal access back) ⚪ -p = port (or publish?)
