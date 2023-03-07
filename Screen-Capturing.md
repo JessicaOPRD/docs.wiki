@@ -2,8 +2,8 @@
 
 For years I have relied on Google Chrome's dev tools to handle most of my screen shot needs. This tool has been invaluable. I do not trust extensions to perform this task and suspect a popular screen shot extension I used around 2014 became malignant/adware. This experience prompted me to inspect extension source code more carefully and alerted me to how little vetting happens in most plug-in/extension ecosystems. Thus, this feature being natively provided is part of what makes it invaluable.
 
-1. Open develop tools (<kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>i</kbd>)
-2. Open command menu (<kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>)
+1. Open develop tools (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>i</kbd>)
+2. Open command menu (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>p</kbd>)
 3. Search "screen"
 4. Select "Capture full size screenshot"
 
