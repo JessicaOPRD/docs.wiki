@@ -14,7 +14,9 @@ Many people download packages/programs directly via webpages. However there are 
 
 | Windows | Linux | Mac
 | - | - | -
-| Non-native: [Choclatey](https://en.wikipedia.org/wiki/Chocolatey) | Debian: [APT](https://en.wikipedia.org/wiki/APT_(software)) | Non-native: [Homebrew](https://en.wikipedia.org/wiki/Homebrew_(package_manager))
+| Native: [winget](https://en.wikipedia.org/wiki/Windows_Package_Manager) ([package repo](https://winget.run/)), Non-native: [Choclatey](https://en.wikipedia.org/wiki/Chocolatey) | Debian: [APT](https://en.wikipedia.org/wiki/APT_(software)) | Non-native: [Homebrew](https://en.wikipedia.org/wiki/Homebrew_(package_manager))
+
+Windows finally has a native package installer as of 2020. 😭 However my attempts to use it for managing .NET SDKs has been, ahem, patchy.
 
 ## Common commands
 
