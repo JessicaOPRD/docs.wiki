@@ -16,7 +16,21 @@ For instance, I once scaffolded a Vue app on an older version of Node. When I at
 
 What this ultimately means is that while it is possible for receiving developers to spin up an already containerized app without installing separate tools, as Developer Zero scaffolding falls to you. This is a unique responsibility.
 
-There is a way around this — you can scaffold the application inside a container and copy it to the host machine. By doing so, you never need to install a specific version of the target stack on your machine. However, I have felt this may be "going against the grain." It would also make continued use of CLI generators (say to create a new component) more cumbersome than the design of such generators intend.
+There is a way around this — you can scaffold the application inside a container and copy it to the host machine. By doing so, you never need to install a specific version of the target stack on your machine, and become a regular developer just like everyone else. However, I have felt this may be "going against the grain." It would also make continued use of CLI generators (say to create a new component) more cumbersome than the design of such generators intend, although all devs who work with the container and don't install CLI scaffolding tools will experience the same problem.
+
+### Using interactive/terminal mode to generate scaffolding, etc.
+
+Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
+
+```ps
+docker run -i -t node bash
+
+node --version
+
+npm --version
+```
+
+You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
 
 # Things to know when choosing a container engine
 
@@ -77,20 +91,6 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
 1. Open terminal via Docker Desktop
 2. Type `uname -a`
-
-# Using interactive/terminal mode to generate scaffolding, etc.
-
-Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
-
-```ps
-docker run -i -t node bash
-
-node --version
-
-npm --version
-```
-
-You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
 
 # Layer Caching
 
