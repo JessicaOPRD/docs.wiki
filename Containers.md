@@ -80,8 +80,8 @@ The following flavors of Windows Server are available:
 | Name | Approximate Size | Description
 | - | - | -
 | Windows Server | ? | ⚪ Full-featured ⚪ Includes GUI ⚪ Supports virtualization
-| Windows Server Core | ? | ⚪ Designed for use by command line or PowerShell ⚪ Often used for running containerized apps ⚪ Lighter weight than Windows Server ⚪ No GUI
-| Windows Nano Server | ? | ⚪ Design for containerization ⚪ Lighter weight than Windows Server Core ⚪ Optimized for microservices ⚪ No GUI or 32-bit support ⚪ Supports runtimes and development frameworks for .NET Core, Java, and Node.js
+| Windows Server Core | 7.0-windowsservercore-ltsc2022 = 46.8 MB | ⚪ Designed for use by command line or PowerShell ⚪ Often used for running containerized apps ⚪ Lighter weight than Windows Server ⚪ No GUI
+| Windows Nano Server | aspnet:7.0-nanoserver-ltsc2022 = 45.2 MB | ⚪ Design for containerization ⚪ Lighter weight than Windows Server Core ⚪ Optimized for microservices ⚪ No GUI or 32-bit support ⚪ Supports runtimes and development frameworks for .NET Core, Java, and Node.js
 
 ### What containers can do
 🟢 Use the underlying host kernel to run many apps
