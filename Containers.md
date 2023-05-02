@@ -69,9 +69,19 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
  **Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
 
+Note that for Windows you will need Hyper-V to run Docker. Hyper-V is not included with the Home Edition.
+
+### Windows Server
+
 ❓ How to account for Windows Server, Windows Server Core, Windows Nano?
 
-Note that for Windows you will need Hyper-V to run Docker. Hyper-V is not included with the Home Edition.
+The following flavors of Windows Server are available:
+
+| Name | Approximate Size | Description
+| - | - | -
+| Windows Server | ? | ⚪ Full-featured ⚪ Includes GUI ⚪ Supports virtualization
+| Windows Server Core | ? | ⚪ Designed for use by command line or PowerShell ⚪ Often used for running containerized apps ⚪ Lighter weight than Windows Server ⚪ No GUI
+| Windows Nano Server | ? | ⚪ Design for containerization ⚪ Lighter weight than Windows Server Core ⚪ Optimized for microservices ⚪ No GUI or 32-bit support ⚪ Supports runtimes and development frameworks for .NET Core, Java, and Node.js
 
 ### What containers can do
 🟢 Use the underlying host kernel to run many apps
