@@ -8,6 +8,16 @@
 * Can use official images to help manage patching
 * Popular support
 
+# Important note about app generation/scaffolding
+
+This topic took me awhile to wrap my head around. While a container image ultimately instructs an application for deployment to any environment that supports a container infrastructure, it is often NOT used to generate the original app in the first place! This step typically happens on the original developer's local machine, using their installed scaffolding tools (language, CLI, etc). I believe it is easy to overlook this when someone is learning from public repository sample images. It is therefore important that a developer think carefully about their own language and CLI versions when generating an app that they intended to containerize. They will want to audit their machine's stack, or defer to a dedicated VM if one exists.
+
+For instance, I once scaffolded a Vue app on an older version of Node. When I attempted to containerize it, I pulled in the latest Node image. The app would not build in these conditions and I needed to check my system version of Node.
+
+What this ultimately means is that while it is possible for receiving developers to spin up an already containerized app without installing separate tools, as Developer Zero scaffolding falls to you. This is a unique responsibility.
+
+There is a way around this — you can scaffold the application inside a container and copy it to the host machine. By doing so, you never need to install a specific version of the target stack on your machine. However, I have felt this may be "going against the grain." It would also make continued use of CLI generators (say to create a new component) more cumbersome than the design of such generators intend.
+
 # Things to know when choosing a container engine
 
 Container engines (or runtimes) run atop the host architecture (infrastructure/hardware) **and** operating system. They make possible OS-level virtualization. Note that Docker Engine runs on Linux only. I'm unsure how Docker Windows containers run in production.
