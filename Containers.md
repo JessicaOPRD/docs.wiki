@@ -71,6 +71,8 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
 ❓ How to account for Windows Server, Windows Server Core, Windows Nano?
 
+Note that for Windows you will need Hyper-V to run Docker. Hyper-V is not included with the Home Edition.
+
 ### What containers can do
 🟢 Use the underlying host kernel to run many apps
 
@@ -149,3 +151,6 @@ List of commands for running multiple containers via Docker Compose. These comma
 | Stop including volumes | `docker-compose down --volumes` | Tear down running containers and associated(?) volumes
 | Build from Dockerfile | `docker-compose build` | Build any targeted Dockerfile images specified in the `docker-compose.yml` file
 
+# Tutorials
+
+* [Docker images for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-7.0)
