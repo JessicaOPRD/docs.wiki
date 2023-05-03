@@ -2,13 +2,19 @@
 
 * Bundle together application, configuration, possibly data
 * Do not need to install application tooling manually
-* Do not need to worry about version conflicts — although applications generated with your desktop version of a tool may need to be coordinated with container choices/targets (Node.js version for example)
+* Do not need to worry about version conflicts between application stacks (which version of a language is installed locally, whether there's a native way to manage language version, etc) — although applications generated with your desktop version of a tool may need to be coordinated with container choices/targets (Node.js version for example)
 * More consistent environment and portability between machines
 * Sandboxing (no knowledge of other applications) without one VM per application
 * Can use official images to help manage patching
-* Popular support
+* Popular support — although Windows is still catching up on a good developer experience ([see Windows 11 notes](https://learn.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/version-compatibility))
 
-# Important note about app generation/scaffolding
+# Gotchas
+
+* Steep learning curve — the primary image repositories can be difficult to search as a beginner, it's not always clear how images should be mixed ("Do I need the language image or ...?"), and there are some big differences between the Linux and Windows container ecosystems, with Windows having less widespread support overall
+* Connection to host machine persists — containers are not as clean as VMs in this way, and this can be confusing in setup, particularly on Windows where the host version needs to be coordinated with image selection, and Windows versioning/tag names are not intuitive unless you are already very familiar with Windows versioning
+* Any CLI code generators are likely tied to the host machine's tool versions, unless built inside a container and copied to the host — this means it is possible to generate code on a version different from the container, which can lead to compatibility problems and unexpected issues if the developer's version does not match
+
+## Important note about app generation/scaffolding
 
 This topic took me awhile to wrap my head around. While a container image ultimately instructs an application for deployment to any environment that supports a container infrastructure, it is often NOT used to generate the original app in the first place! This step typically happens on the original developer's local machine, using their installed scaffolding tools (language, CLI, etc). I believe it is easy to overlook this when someone is learning from public repository sample images. It is therefore important that a developer think carefully about their own language and CLI versions when generating an app that they intended to containerize. They will want to audit their machine's stack, or defer to a dedicated VM if one exists.
 
@@ -18,7 +24,7 @@ What this ultimately means is that while it is possible for receiving developers
 
 There is a way around this — you can scaffold the application inside a container and copy it to the host machine. By doing so, you never need to install a specific version of the target stack on your machine, and become a regular developer just like everyone else. However, I have felt this may be "going against the grain." It would also make continued use of CLI generators (say to create a new component) more cumbersome than the design of such generators intend, although all devs who work with the container and don't install CLI scaffolding tools will experience the same problem.
 
-### Using interactive/terminal mode to generate scaffolding, etc.
+## Using interactive/terminal mode to generate scaffolding, etc.
 
 Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
 
