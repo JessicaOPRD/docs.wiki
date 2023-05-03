@@ -66,7 +66,7 @@ Containers are very host-dependent (the host OS and container share the kernel).
 | - | - | - | -
 | **Architecture** of host machine | 32- vs. 64-bit variants* | 🔴 Host dependent | 🔴 Host dependent
 | **Operating System** of host machine | | 🔴 Host dependent | 🔴 Host dependent
-| **Operating System Version** of host machine | | 🔴 Host dependent — 20H2, 21H2, etc. | ✖️ Does not matter if virtualized? Kernel version?
+| **Operating System Version** of host machine | 20H2, 21H2 | 🔴 Host dependent — with Hyper-V (not Home Edition) | ✖️ Does not matter if virtualized? Kernel version?
 | **Distro Version** | | ✖️ No distributions | 🟢 Image dependent — Alpine, Debian versions (Stretch, Buster, Bullseye, etc)
 | **Software Version** | Node.js, Python, etc** | 🟢 Image dependent — Many versions | 🟢 Image dependent — Many versions 
 | **Registry** | | [Microsoft Artifact Registry](https://mcr.microsoft.com/en-us/) | [Docker Hub](https://hub.docker.com/) | 
