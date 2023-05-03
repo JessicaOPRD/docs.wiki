@@ -69,7 +69,23 @@ Containers are very host-dependent (the host OS and container share the kernel).
 
  **Note that some languages run best on Linux — even [Microsoft discourages running Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) and encourages users to use the Linux subsystem for development and actual Linux for production
 
+### Windows Host
+
 Note that for Windows you will need Hyper-V to run Docker. Hyper-V is not included with the Home Edition.
+
+You will be limited by your host version of Windows in a way that I do not typically experience when working off the Linux Subsystem. For example, if you attempt to use a base image that does not match:
+
+```
+7.0-nanoserver-ltsc2022: Pulling from dotnet/sdk
+a Windows version 10.0.20348-based image is incompatible with a 10.0.xxxxx host
+```
+
+This was very confusing to me after playing with many Linux images. This is because the host and container share Windows resources. [More about this here](https://learn.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/version-compatibility). The user experience here will likely improve with Windows 11 based on that article.
+
+I have not discovered a crystal clear way to find matching images. Some tips from tinkering with the Microsoft Artifact Registry:
+* When searching tags, use a starting hyphen if no matches are found, such as `-nanoserver`.
+* If a mismatch is indicated, try the next oldest image.
+* If you find a matching "Manifest List" without a specific version, this indicates many variations for specific platforms and architectures. This is useful in cases where multi-architecture environments are expected for a single image. When the manifest is pulled, Docker will attempt to find the most appropriate image based on the host system and platform. Not all tags are guaranteed a manifest, but they are a "fluid" way to work.
 
 ### Windows Server
 
