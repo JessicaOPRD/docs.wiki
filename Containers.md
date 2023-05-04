@@ -38,6 +38,32 @@ npm --version
 
 You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
 
+## Searching artifact repositories
+
+I might have come in at a difficult time, but learning how to search for images in repositories has been rather unpleasant and confusing. Some general tips:
+
+#### Look for officially published images only
+
+These will be specially marked, unless you are are Microsoft on Docker Hub. In the case of Microsoft images, use Microsoft Artifact Registry instead of Docker Hub.
+
+#### Make use of manifest lists
+
+Searching container image tags for the image that matches your exact host architecture and OS version can be exhausting. When a manifest is pulled, Docker will attempt to find the most appropriate image based on the host system and platform. Many people probably use manifests without realizing it.
+
+```ps
+docker pull mcr.microsoft.com/windows/nanoserver:ltsc2022
+ltsc2022: Pulling from windows/nanoserver
+no matching manifest for windows/amd64 10.0.xxxxx in the manifest list entries
+```
+
+Microsoft Artifact Registry's browser version provides a "Type" of "Manifest List." Manifest lists are typically generically named and will not include details pertaining to the host OS architecture or version in the name.
+
+To inspect a manifest:
+
+```ps
+docker manifest inspect mcr.microsoft.com/windows/nanoserver:ltsc2022
+```
+
 # Things to know when choosing a container engine
 
 Container engines (or runtimes) run atop the host architecture (infrastructure/hardware) **and** operating system. They make possible OS-level virtualization. Note that Docker Engine runs on Linux only. I'm unsure how Docker Windows containers run in production.
