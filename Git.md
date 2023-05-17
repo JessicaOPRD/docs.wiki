@@ -1,3 +1,9 @@
+## Cherry-picked merge between branches
+
+This would not be a single cherry-picked commit, but rather cherry-picking between branch states. It's an unpleasant scenario, but it does happen in chaotic environments and projects.
+
+The easiest way to walk back is to merge the branch, undo the commit (if using a GUI or other tools that auto-committed on a clean merge), and manually revert files you don't want included. Stage any untracked adds. Then use a simple `git status` to determine which files actually changed.
+
 ## List changed files across range of commits (many, not two)
 
 For some reason I struggled to figure this out. Is this one reason people sometimes choose to rebase?
