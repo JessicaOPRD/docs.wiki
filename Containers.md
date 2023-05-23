@@ -36,6 +36,8 @@ node --version
 npm --version
 ```
 
+Press <kbd>ctrl</kbd> + <kbd>d</kbd> to exit.
+
 You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
 
 ## Searching artifact repositories
