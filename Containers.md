@@ -38,6 +38,8 @@ npm --version
 
 Press <kbd>ctrl</kbd> + <kbd>d</kbd> to exit.
 
+Note that in this case `node` refers to the latest pull of the official image via `docker pull node:latest`. I have greatly confused my system with multiple Node installs however. I believe problems can occur if you pull in administrator mode? To fix the problem, I removed the node image with `docker rmi node` from administrator mode. It did not appear in Docker Desktop and I believe this signaled a user ownership issue. 
+
 You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
 
 ## Searching artifact repositories
