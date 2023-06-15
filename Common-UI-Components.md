@@ -10,13 +10,14 @@ The components alone also do not create a beautiful app. A designer is still nee
 | - | - | - | - | -
 | [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | |
 | [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | ⚪ Mobile |
-| [Bottom Sheet](https://m3.material.io/components/bottom-sheets/overview) | 3 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mobile ⚪ Standard or modal form (overlay) ⚪ Top corners rounded |
+| [Bottom Sheet](https://m3.material.io/components/bottom-sheets/overview) | 1, 3 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mobile ⚪ Standard or modal form (overlay) ⚪ Top corners rounded |
 | [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
 | [Backdrop](https://material.io/components/backdrop) | 2 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mostly replaced bottom sheet in V2, but not V3 |
 | [Banner](https://material.io/components/banners) | 1 | Feedback, Alert | ⚪ Medium-priority feedback ⚪ Can be dismissed, hidden, or tied to another action that would remove the banner ⚪ Google warns not to stack them, however conditions-related alerts in parks are not the same as app or account-level alerts that might be queued ⚪ We currently stack 1-3 alerts based on Sharepoint conventions and it is amazing how much administrative pressure there is to have many "top-most" alerts |
 | [Button](https://material.io/components/buttons) | 1 | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case ⚪ Highest to lowest emphasis: Extended FAB, FAB (floating action button), filled, filled tonal, elevated, outlined, text, segmented (grouped), icon ⚪ Should it be a button or a link? |
 | [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | 1 | Button | |
 | [Card](https://material.io/components/cards) | 1 | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
+| [Carousel](https://m3.material.io/components/carousel/overview) | 3 | Listing | ⚪ Scroll horizontally ⚪ Primarily visual, with some text ⚪ Partially previewed or squished slide indicates more
 | [Checkbox](https://material.io/components/checkboxes) | 1 | Input | |
 | [Chip](https://material.io/components/chips) | 1 | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
 | [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar |
@@ -45,8 +46,9 @@ The components alone also do not create a beautiful app. A designer is still nee
 | - | - | - | - | -
 | Badge | Planned | ✔️ Badges and chips/labels are similar | ✔️ | ✔️
 | Bottom Nav Bar | ❌ | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
-| Bottom Sheet | ❌ | ✔️ Offcanvas | | ❌
+| Bottom Sheet | ❌ | ✔️ As Offcanvas | | ❌
 | Card | Planned | ✔️ | ✔️ | ✔️
+| Carousel | Planned | ❌ Only supports traditional carousel | 🟡 As slide group, many issues in V2 | ❌ Only supports traditional carousel
 
 ## Additional
 
@@ -54,7 +56,7 @@ Other popular UI trends and conventions:
 
 #### Slide groups / carousels
 
-Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. These are tricky to get right. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/). Another option is [Slick](https://kenwheeler.github.io/slick/). [Glide](https://glidejs.com/) is a slider/carousel that focuses on a center card/slide.
+Now included in Material Design as of V3. Popularly used to list cards horizontally. Essentially content carousels that ideally have touch/drag capability and straddle content along a fold that indicates more content exists. These are tricky to get right. A popular free option is [Swiper](https://swiperjs.com/). A popular standalone paid option is [Flickity](https://flickity.metafizzy.co/). As seen on the [MET Museum](https://www.metmuseum.org/). Another option is [Slick](https://kenwheeler.github.io/slick/). [Glide](https://glidejs.com/) is a slider/carousel that focuses on a center card/slide.
 
 Material Design tabs are technically a slide group.
 
