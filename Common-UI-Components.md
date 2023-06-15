@@ -30,7 +30,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Navigation Bar | 1 | Multi-item Navigation | ⚪ Replaced "Bottom Navigation" in previous versions ⚪ Web  |
 | [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Standard and fullscreen ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries — look for "Bottom Sheet" | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
 | [Navigation Rail](https://material.io/components/navigation-drawer) | 2 | Multi-item Navigation, Subnav | ⚪ More narrow and icon-driven that navigation drawer ⚪ Popular on tablet and desktop apps |
-| [Progress Indicator](https://material.io/components/progress-indicators) | 1 | Feedback | |
+| [Progress Indicator](https://material.io/components/progress-indicators) | 1 | Feedback | ⚪ Linear, circular ⚪ May be tied to actual progress or spin indefinitely until hidden |
 | [Radio Button](https://material.io/components/radio-buttons) | 1 | Input | ⚪ Not to be used alone |
 | [Sheet](https://material.io/components/sheets-bottom) | 1 | Grouping, Modal | ⚪ Filled containing elements similar to HTML `<div>` ⚪ Are sheets intended to be used as base components for cards, drawers, etc? Vuetify uses them this way with light/dark theme variants and it's probably smart to do this |
 | [Slider](https://material.io/components/sliders) | 1 | Input | |
@@ -59,6 +59,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Navigation Bar | Planned | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
 | Navigation Drawer | Planned | ✔️ As Offcanvas | ✔️ | ✔️ As Drawer
 | Navigation Rail | Planned | ❌ | ✔️ As Navigation Drawer variant | 🟡 As Navigation Drawer variant?
+| Progress Indicator | Planned | 🟡 Horizontal bar only, with spinners built into buttons | ✔️ | ✔️
 
 
 ## Additional
