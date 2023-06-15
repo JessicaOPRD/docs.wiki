@@ -1,41 +1,42 @@
 ## Material Design
 
-I feel this is a good foundational breakdown, based on what is probably a lot of resources and research. You can spend time with [Google's Material Design UI library](https://material.io/components?platform=web) and [implementation](https://github.com/material-components/material-components-web) ([browseable demos here](https://material-components.github.io/material-components-web-catalog/)).  There are many popular Material Design libraries implemented atop Angular, React, and Vue, of varying quality. It took me many years to discover Google did provide actual implementations, not just design guidelines.
+I feel this is a good foundational breakdown, based on Google's many resources and research. You can spend time with [Google's Material Design UI library](https://material.io/components?platform=web) and [implementation](https://github.com/material-components/material-components-web) ([browseable demos here](https://material-components.github.io/material-components-web-catalog/)). The [latest version is 3](https://m3.material.io/). There are many popular Material Design libraries implemented atop Angular, React, and Vue, of varying quality. It took me many years to discover Google did provide actual implementations, not just design guidelines.
 
 One risk in adopting Material Design is that many apps and websites begin to look alike. The [Material Design studies](https://material.io/design/material-studies/about-our-material-studies.html) show ways personality and marketing can still be applied to base components.
 
 The components alone also do not create a beautiful app. A designer is still needed to determine layout, composition, flow, colors, etc. But the components do serve as popular, familiar conventions to build on.
 
-| Component | Type | Notes | Examples
-| - | - | - | -
-| [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | Multi-item Navigation | |
-| [Top Nav Bar](https://material.io/components/app-bars-top) | Multi-item Navigation | |
-| [Backdrop](https://material.io/components/backdrop) | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Newer component |
-| [Banner](https://material.io/components/banners) | Feedback, Alert | ⚪ Medium-priority feedback ⚪ Can be dismissed, hidden, or tied to another action that would remove the banner ⚪ Google warns not to stack them, however conditions-related alerts in parks are not the same as app or account-level alerts that might be queued ⚪ We currently stack 1-3 alerts based on Sharepoint conventions and it is amazing how much administrative pressure there is to have many "top-most" alerts |
-| [Button](https://material.io/components/buttons) | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case ⚪ Should it be a button or a link? |
-| [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | Button | |
-| [Card](https://material.io/components/cards) | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
-| [Checkbox](https://material.io/components/checkboxes) | Input | |
-| [Chip](https://material.io/components/chips) | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
-| [Data Table](https://material.io/components/data-tables) | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar |
-| [Date Picker](https://material.io/components/date-pickers) | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
-| [Dialog](https://material.io/components/dialogs) | Modal, Alert | ⚪ For anything complicated consider full-screen variant ⚪ If for feedback, should be high-priority feedback only |
-| [Divider](https://material.io/components/divider) | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
-| [Image lists](https://material.io/components/image-lists) | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive |
-| [List](https://material.io/components/lists) | Listing | ⚪ Inevitable card vs. list debate -- cards tend to take up more space and work well for "discovery", listings are good when many list items are expected for "findability" ⚪ Horizontally compresses on mobile -- does not stack well and I often have to hide certain data in the list item |
-| [Menu](https://material.io/components/menus) | Multi-item Navigation, Collapsible Navigation, Input | ⚪ Can be drop-down select or context menu ⚪ Often used to create Bootstrap-style popovers, but I would argue a popover is a different component depending on what it does? |
-| [Navigation Drawer](https://material.io/components/navigation-drawer) | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
-| [Navigation Rail](https://material.io/components/navigation-drawer) | Multi-item Navigation, Subnav | |
-| [Progress Indicator](https://material.io/components/progress-indicators) | Feedback | |
-| [Radio Button](https://material.io/components/radio-buttons) | Input | ⚪ Not to be used alone |
-| [Sheet](https://material.io/components/sheets-bottom) | Grouping, Modal | ⚪ Filled containing elements similar to HTML `<div>` ⚪ Are sheets intended to be used as base components for cards, drawers, etc? Vuetify uses them this way with light/dark theme variants and it's probably smart to do this |
-| [Slider](https://material.io/components/sliders) | Input | |
-| [Snackbar](https://material.io/components/snackbars) | Feedback, Alert | ⚪ Low-priority feedback |
-| [Switch](https://material.io/components/navigation-drawer) | Input | ⚪ Boolean on/off indicator |
-| [Tabs](https://material.io/components/tabs) | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
-| [Text Fields](https://material.io/components/text-fields) | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
-| [Time Pickers](https://material.io/components/time-pickers) | Input | |
-| [Tooltip](https://material.io/components/tooltips) | Feedback | ⚪ I do kind of miss the little arrow ⚪ Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution |
+| Component | Version | Type | Notes | Examples
+| - | - | - | - | -
+| [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | |
+| [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | |
+| [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
+| [Backdrop](https://material.io/components/backdrop) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Newer component |
+| [Banner](https://material.io/components/banners) | 1 | Feedback, Alert | ⚪ Medium-priority feedback ⚪ Can be dismissed, hidden, or tied to another action that would remove the banner ⚪ Google warns not to stack them, however conditions-related alerts in parks are not the same as app or account-level alerts that might be queued ⚪ We currently stack 1-3 alerts based on Sharepoint conventions and it is amazing how much administrative pressure there is to have many "top-most" alerts |
+| [Button](https://material.io/components/buttons) | 1 | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case ⚪ Should it be a button or a link? |
+| [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | 1 | Button | |
+| [Card](https://material.io/components/cards) | 1 | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
+| [Checkbox](https://material.io/components/checkboxes) | 1 | Input | |
+| [Chip](https://material.io/components/chips) | 1 | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
+| [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar |
+| [Date Picker](https://material.io/components/date-pickers) | 1 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
+| [Dialog](https://material.io/components/dialogs) | 1 | Modal, Alert | ⚪ For anything complicated consider full-screen variant ⚪ If for feedback, should be high-priority feedback only |
+| [Divider](https://material.io/components/divider) | 1 | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
+| [Image lists](https://material.io/components/image-lists) | 1 | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive |
+| [List](https://material.io/components/lists) | 1 | Listing | ⚪ Inevitable card vs. list debate -- cards tend to take up more space and work well for "discovery", listings are good when many list items are expected for "findability" ⚪ Horizontally compresses on mobile -- does not stack well and I often have to hide certain data in the list item |
+| [Menu](https://material.io/components/menus) | 1 | Multi-item Navigation, Collapsible Navigation, Input | ⚪ Can be drop-down select or context menu ⚪ Often used to create Bootstrap-style popovers, but I would argue a popover is a different component depending on what it does? |
+| [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
+| [Navigation Rail](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Subnav | |
+| [Progress Indicator](https://material.io/components/progress-indicators) | 1 | Feedback | |
+| [Radio Button](https://material.io/components/radio-buttons) | 1 | Input | ⚪ Not to be used alone |
+| [Sheet](https://material.io/components/sheets-bottom) | 1 | Grouping, Modal | ⚪ Filled containing elements similar to HTML `<div>` ⚪ Are sheets intended to be used as base components for cards, drawers, etc? Vuetify uses them this way with light/dark theme variants and it's probably smart to do this |
+| [Slider](https://material.io/components/sliders) | 1 | Input | |
+| [Snackbar](https://material.io/components/snackbars) | 1 | Feedback, Alert | ⚪ Low-priority feedback |
+| [Switch](https://material.io/components/navigation-drawer) | 1 | Input | ⚪ Boolean on/off indicator |
+| [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
+| [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
+| [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | |
+| [Tooltip](https://material.io/components/tooltips) | 1 | Feedback | ⚪ I do kind of miss the little arrow ⚪ Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution |
 
 ## Additional
 
