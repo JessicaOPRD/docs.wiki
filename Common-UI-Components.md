@@ -44,7 +44,8 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Component | Google MD 3 | Bootstrap 5 | Vuetify | MudBlazor
 | - | - | - | - | -
 | Badge | Planned | ✔️ Badges and chips/labels are similar | ✔️ | ✔️
-| Bottom Nav Bar | ❌ | ✔️ As positioned Navbar | ✔️ | ✔️ As position AppBar
+| Bottom Nav Bar | ❌ | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
+| Bottom Sheet | ❌ | ✔️ Offcanvas | | ❌ 
 
 ## Additional
 
