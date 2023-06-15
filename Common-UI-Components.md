@@ -8,7 +8,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 
 | Component | Version | Type | Notes | Examples
 | - | - | - | - | -
-| [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | | ✔️ Bootstrap 5 — badges and chips/labels are similar ✔️ Vuetify ✔️ MudBlazor
+| [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | |
 | [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | |
 | [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
 | [Backdrop](https://material.io/components/backdrop) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Newer component |
@@ -37,6 +37,13 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
 | [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | |
 | [Tooltip](https://material.io/components/tooltips) | 1 | Feedback | ⚪ I do kind of miss the little arrow ⚪ Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution |
+
+### Implementations (Web)
+
+| Component | Google MD 3 | Bootstrap 5 | Vuetify | MudBlazor
+| - | - | - | - | -
+| Badge | Planned | ✔️ Badges and chips/labels are similar | ✔️ | ✔️
+| Bottom Nav Bar | ❌ | ✔️ As positioned Navbar | ✔️ | ✔️ As position AppBar
 
 ## Additional
 
