@@ -35,7 +35,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Search](https://m3.material.io/components/search/overview) | 3 | Navigation | ⚪ Alternative to other forms of navigation ⚪ Search bar and search view ⚪ Will likely be fulfilled through an autocomplete component
 | [Sheet](https://material.io/components/sheets-bottom) | 1 | Multi-item Navigation, Collapsible Navigation, Modal, Surface | ⚪ Filled containing elements similar to HTML `<div>` ⚪ Are sheets intended to be used as base components for cards, drawers, etc? Vuetify uses them this way with light/dark theme variants and it's probably smart to do this |
 | [Side Sheet](https://m3.material.io/components/side-sheets/overview) | 2 | Multi-item Navigation, Collapsible Navigation, Modal, Surface | ⚪ Introduced as "Sheet: Side" in V2 and "Side Sheet" in V3 ⚪ Appears separate from "Navigation Drawer" in that it supplements current view/state and is not top-level navigation ⚪ Standard or modal |
-| [Slider](https://material.io/components/sliders) | 1 | Input | |
+| [Slider](https://material.io/components/sliders) | 1 | Input | ⚪ Select from range of values ⚪ Continuous or discrete/stepped 🔴 Should update state immediately |
 | [Snackbar](https://material.io/components/snackbars) | 1 | Feedback, Alert | ⚪ Low-priority feedback |
 | [Switch](https://material.io/components/navigation-drawer) | 2 | Input | ⚪ Selection control in V1 ⚪ Boolean on/off indicator |
 | [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
@@ -66,6 +66,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Radio Button | Planned | 🟡 As styled radio button | ✔️ | ✔️ 
 | Search | Planned | ❌ | ✔️ As Autocomplete or Combobox | ✔️ As Autocomplete
 | Side Sheet | Planned | ✔️ As Offcanvas | ✔️ As Navigation Drawer | ✔️ As Drawer
+| Slider | Planned | ✔️ As Range | ✔️ As Slider | ✔️ As Slider
 
 
 ## Additional
