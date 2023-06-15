@@ -41,7 +41,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ Primary tabs (have icons above) and secondary tabs (only text) ⚪ Scrollable ⚪ I love tabs but find more than 3 problematic on mobile views — many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) ⚪ V2 says not for sequential content like "Chapter 1," "Chapter 2," etc |
 | [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore — and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user — better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
 | [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | ⚪ Under "Picker" in V1  ⚪ Time picker dial and time picker input (V2) |
-| [Tooltip](https://material.io/components/tooltips) | 1 | Feedback | ⚪ I do kind of miss the little arrow ⚪ Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution |
+| [Tooltip](https://material.io/components/tooltips) | 1 | Feedback | ⚪ I do kind of miss the little arrow ⚪ V1-V2: Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution ⚪ V3: Finally Google conceded tooltips do sometimes need to be more than 4-5 words on a single line: plain tooltip vs. rich tooltip |
 
 ### Implementations (Web)
 
@@ -71,6 +71,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Switch | Planned | ❌ | ✔️ | ✔️
 | Tabs | Planned | 🟡 Not scrollable | ✔️ | ✔️
 | Time Picker | Planned | ❌ | 🟡 Dial only? | 🟡 Dial only?
+| Tooltip | ❔ | ✔️ As Tooltip or Popover (must be clicked?) | ✔️ | ✔️ 
 
 ## Additional
 
