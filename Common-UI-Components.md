@@ -18,10 +18,10 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | 1 | Button | |
 | [Card](https://material.io/components/cards) | 1 | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
 | [Carousel](https://m3.material.io/components/carousel/overview) | 3 | Listing | ⚪ Scroll horizontally ⚪ Primarily visual, with some text ⚪ Partially previewed or squished slide indicates more
-| [Checkbox](https://material.io/components/checkboxes) | 1 | Input | |
+| [Checkbox](https://material.io/components/checkboxes) | 2 | Input | |
 | [Chip](https://material.io/components/chips) | 1 | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
-| [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar |
-| [Date Picker](https://material.io/components/date-pickers) | 1 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
+| [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar ⚪ Removed in V3 |
+| [Date Picker](https://material.io/components/date-pickers) | 2 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
 | [Dialog](https://material.io/components/dialogs) | 1 | Modal, Alert | ⚪ For anything complicated consider full-screen variant ⚪ If for feedback, should be high-priority feedback only |
 | [Divider](https://material.io/components/divider) | 1 | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
 | [Image lists](https://material.io/components/image-lists) | 1 | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive |
@@ -49,6 +49,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Bottom Sheet | ❌ | ✔️ As Offcanvas | | ❌
 | Card | Planned | ✔️ | ✔️ | ✔️
 | Carousel | Planned | ❌ Only supports traditional carousel | 🟡 As slide group, many issues in V2 | ❌ Only supports traditional carousel
+| Date Picker | Planned | ❌ | ✔️ | ✔️ Under Pickers
 
 ## Additional
 
