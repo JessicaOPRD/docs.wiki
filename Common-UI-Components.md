@@ -18,7 +18,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | 1 | Button | |
 | [Card](https://material.io/components/cards) | 1 | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
 | [Carousel](https://m3.material.io/components/carousel/overview) | 3 | Listing | ⚪ Scroll horizontally ⚪ Primarily visual, with some text ⚪ Partially previewed or squished slide indicates more
-| [Checkbox](https://material.io/components/checkboxes) | 2 | Input | |
+| [Checkbox](https://material.io/components/checkboxes) | 2 | Input, Selection Control | ⚪ Selection control in V1 |
 | [Chip](https://material.io/components/chips) | 1 | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
 | [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar ⚪ Removed in V3 |
 | [Date Picker](https://material.io/components/date-pickers) | 2 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
@@ -31,11 +31,12 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Standard and fullscreen ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries — look for "Bottom Sheet" | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
 | [Navigation Rail](https://material.io/components/navigation-drawer) | 2 | Multi-item Navigation, Subnav | ⚪ More narrow and icon-driven that navigation drawer ⚪ Popular on tablet and desktop apps |
 | [Progress Indicator](https://material.io/components/progress-indicators) | 1 | Feedback | ⚪ Linear, circular ⚪ May be tied to actual progress or spin indefinitely until hidden |
-| [Radio Button](https://material.io/components/radio-buttons) | 1 | Input | ⚪ Not to be used alone |
+| [Radio Button](https://material.io/components/radio-buttons) | 2 | Input | ⚪ Selection control in V1 ⚪ Not to be used alone |
+| [Search](https://m3.material.io/components/search/overview) | 3 | Navigation | ⚪ Alternative to other forms of navigation ⚪ Search bar and search view ⚪ Will likely be fulfilled through an autocomplete component
 | [Sheet](https://material.io/components/sheets-bottom) | 1 | Grouping, Modal | ⚪ Filled containing elements similar to HTML `<div>` ⚪ Are sheets intended to be used as base components for cards, drawers, etc? Vuetify uses them this way with light/dark theme variants and it's probably smart to do this |
 | [Slider](https://material.io/components/sliders) | 1 | Input | |
 | [Snackbar](https://material.io/components/snackbars) | 1 | Feedback, Alert | ⚪ Low-priority feedback |
-| [Switch](https://material.io/components/navigation-drawer) | 1 | Input | ⚪ Boolean on/off indicator |
+| [Switch](https://material.io/components/navigation-drawer) | 2 | Input | ⚪ Selection control in V1 ⚪ Boolean on/off indicator |
 | [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
 | [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
 | [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | |
@@ -49,6 +50,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Bottom Sheet | ❌ | ✔️ As Offcanvas | | ❌
 | Card | Planned | ✔️ | ✔️ | ✔️
 | Carousel | Planned | ❌ Only supports traditional carousel | 🟡 As slide group, many issues in V2 | ❌ Only supports traditional carousel
+| Checkbox | Planned | 🟡 As styled checkbox | ✔️ | ✔️ 
 | Data Table | ❌ | 🟡 Styled table only? | ✔️ As Data Grid? | ✔️ As Data Grid
 | Date Picker | Planned | ❌ | ✔️ | ✔️ Under Pickers
 | Dialog | ❌ | ✔️ As Modal | ✔️ | ✔️
@@ -60,6 +62,8 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Navigation Drawer | Planned | ✔️ As Offcanvas | ✔️ | ✔️ As Drawer
 | Navigation Rail | Planned | ❌ | ✔️ As Navigation Drawer variant | 🟡 As Navigation Drawer variant?
 | Progress Indicator | Planned | 🟡 Horizontal bar only, with spinners built into buttons | ✔️ | ✔️
+| Radio Button | Planned | 🟡 As styled radio button | ✔️ | ✔️ 
+| Search | Planned | ❌ | ✔️ As Autocomplete or Combobox | ✔️ As Autocomplete
 
 
 ## Additional
