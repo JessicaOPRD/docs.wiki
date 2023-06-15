@@ -1,5 +1,7 @@
 ## Cheatsheet
 
+[Razor Pages vs. Razor Components](https://stackoverflow.com/a/76407788)
+
 ### Templates
 
 | Description | Vue | Razor | Notes
