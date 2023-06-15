@@ -12,9 +12,9 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | ⚪ Mobile |
 | [Bottom Sheet](https://m3.material.io/components/bottom-sheets/overview) | 3 | Multi-item Navigation | ⚪ Mobile ⚪ Standard or modal form (overlay) ⚪ Top corners rounded |
 | [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
-| [Backdrop](https://material.io/components/backdrop) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Newer component |
+| [Backdrop](https://material.io/components/backdrop) | 2 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mostly replaced bottom sheet in V2, but not V3 |
 | [Banner](https://material.io/components/banners) | 1 | Feedback, Alert | ⚪ Medium-priority feedback ⚪ Can be dismissed, hidden, or tied to another action that would remove the banner ⚪ Google warns not to stack them, however conditions-related alerts in parks are not the same as app or account-level alerts that might be queued ⚪ We currently stack 1-3 alerts based on Sharepoint conventions and it is amazing how much administrative pressure there is to have many "top-most" alerts |
-| [Button](https://material.io/components/buttons) | 1 | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case ⚪ Should it be a button or a link? |
+| [Button](https://material.io/components/buttons) | 1 | Button | ⚪ Curiously uppercase text is default, but we have switched to normal case ⚪ Highest to lowest emphasis: Extended FAB, FAB (floating action button), filled, filled tonal, elevated, outlined, text, segmented (grouped), icon ⚪ Should it be a button or a link? |
 | [Floating Action Button: FAB](https://material.io/components/buttons-floating-action-button) | 1 | Button | |
 | [Card](https://material.io/components/cards) | 1 | Grouping, Listing | ⚪ Stacks nicely on smaller devices ⚪ Actions buttons can be easy to miss depending on card ⚪ Alignment of action buttons sometimes feels off to me  |
 | [Checkbox](https://material.io/components/checkboxes) | 1 | Input | |
