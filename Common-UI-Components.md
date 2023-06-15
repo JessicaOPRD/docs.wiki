@@ -24,7 +24,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Date Picker](https://material.io/components/date-pickers) | 2 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
 | [Dialog](https://material.io/components/dialogs) | 1 | Modal, Alert | ⚪ Basic and fullscreen ⚪ For anything complicated consider full-screen variant ⚪ If for feedback, should be high-priority feedback only |
 | [Divider](https://material.io/components/divider) | 1 | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
-| [Image lists](https://material.io/components/image-lists) | 1 | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive |
+| [Image lists](https://m2.material.io/components/image-lists) | 2 only | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive ⚪ To avoid getting nailed on low-level accessibility scans that disqualify `aria` labels, make sure responsive imagery components use images and not backgrounds |
 | [List](https://material.io/components/lists) | 1 | Listing | ⚪ Inevitable card vs. list debate -- cards tend to take up more space and work well for "discovery", listings are good when many list items are expected for "findability" ⚪ Horizontally compresses on mobile -- does not stack well and I often have to hide certain data in the list item |
 | [Menu](https://material.io/components/menus) | 1 | Multi-item Navigation, Collapsible Navigation, Input | ⚪ Can be drop-down select or context menu ⚪ Often used to create Bootstrap-style popovers, but I would argue a popover is a different component depending on what it does? |
 | [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
@@ -51,6 +51,8 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Carousel | Planned | ❌ Only supports traditional carousel | 🟡 As slide group, many issues in V2 | ❌ Only supports traditional carousel
 | Date Picker | Planned | ❌ | ✔️ | ✔️ Under Pickers
 | Dialog | ❌ | ✔️ As Modal | ✔️ | ✔️
+| Divider | Planned | 🟡 Likely styled HR | ✔️ | ✔️
+| Image and/or Image Gallery | ❌ | ❌ | ✔️ | ✔️ 
 
 ## Additional
 
