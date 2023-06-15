@@ -37,7 +37,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Side Sheet](https://m3.material.io/components/side-sheets/overview) | 2 | Multi-item Navigation, Collapsible Navigation, Modal, Surface | ⚪ Introduced as "Sheet: Side" in V2 and "Side Sheet" in V3 ⚪ Appears separate from "Navigation Drawer" in that it supplements current view/state and is not top-level navigation ⚪ Standard or modal |
 | [Slider](https://material.io/components/sliders) | 1 | Input | ⚪ Select from range of values ⚪ Continuous or discrete/stepped 🔴 Should update state immediately |
 | [Snackbar](https://material.io/components/snackbars) | 1 | Feedback, Alert | ⚪ Low-priority feedback ⚪ Toast if it appears from the bottom screen, although increasingly I don't see this terminology used — perhaps because it needs to be placed wherever makes the most sense per the design ⚪ Dismissive (disappear on timeout) and non-dismissive (disappear on user interaction) |
-| [Switch](https://material.io/components/navigation-drawer) | 2 | Input | ⚪ Selection control in V1 ⚪ Boolean on/off indicator |
+| [Switch](https://material.io/components/navigation-drawer) | 2 | Input | ⚪ Selection control in V1 ⚪ Boolean on/off indicator ⚪ Use when single item will be turned on/off |
 | [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
 | [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
 | [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | |
@@ -68,6 +68,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Side Sheet | Planned | ✔️ As Offcanvas | ✔️ As Navigation Drawer | ✔️ As Drawer
 | Slider | Planned | ✔️ As Range | ✔️ As Slider | ✔️ As Slider
 | Snackbar | Planned | ✔️ As Toast | ✔️ | ✔️ 
+| Switch | Planned | ❌ | ✔️ | ✔️ 
 
 
 ## Additional
