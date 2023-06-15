@@ -8,7 +8,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 
 | Component | Version | Type | Notes | Examples
 | - | - | - | - | -
-| [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | |
+| [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | | ✔️ Bootstrap 5 — badges and chips/labels are similar ✔️ Vuetify ✔️ MudBlazor
 | [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | |
 | [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
 | [Backdrop](https://material.io/components/backdrop) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Newer component |
