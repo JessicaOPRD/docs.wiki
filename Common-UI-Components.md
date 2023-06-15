@@ -21,7 +21,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Checkbox](https://material.io/components/checkboxes) | 2 | Input, Selection Control | ⚪ Selection control in V1 |
 | [Chip](https://material.io/components/chips) | 1 | Input? | ⚪ Is it an input, button, link, or Bootstrap-style label? Each have different states/accessibility needs, and I see a lot of confusion in implementation especially at the screen reader level ⚪ Google calls horizontally-aligned cards chips, as seen in the [Owl Material Design study](https://material.io/design/material-studies/owl.html#components) |
 | [Data Table](https://material.io/components/data-tables) | 1 | Listing | ⚪ Goto for lists that need comparison ⚪ Unnatural stacking issues on smaller devices ⚪ Consider lists first if you can ⚪ CMS devs gravitate toward because it's familiar ⚪ Removed in V3 |
-| [Date Picker](https://material.io/components/date-pickers) | 2 | Input | ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
+| [Date Picker](https://material.io/components/date-pickers) | 2 | Input | ⚪ Under "Picker" in V1 ⚪ Many implementations bypass native date picking UI which has historically been very poor, but on mobile I feel this is not true (at least for iPhone users) ⚪ Date range picker much trickier ⚪ I increasingly feel a mobile date picker if not native should be a full-screen dialog, especially if date range |
 | [Dialog](https://material.io/components/dialogs) | 1 | Modal, Alert | ⚪ Basic and fullscreen ⚪ For anything complicated consider full-screen variant ⚪ If for feedback, should be high-priority feedback only |
 | [Divider](https://material.io/components/divider) | 1 | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
 | [Image lists](https://m2.material.io/components/image-lists) | 2 only | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive ⚪ To avoid getting nailed on low-level accessibility scans that disqualify `aria` labels, make sure responsive imagery components use images and not backgrounds |
@@ -38,9 +38,9 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Slider](https://material.io/components/sliders) | 1 | Input | ⚪ Select from range of values ⚪ Continuous or discrete/stepped 🔴 Should update state immediately |
 | [Snackbar](https://material.io/components/snackbars) | 1 | Feedback, Alert | ⚪ Low-priority feedback ⚪ Toast if it appears from the bottom screen, although increasingly I don't see this terminology used — perhaps because it needs to be placed wherever makes the most sense per the design ⚪ Dismissive (disappear on timeout) and non-dismissive (disappear on user interaction) |
 | [Switch](https://material.io/components/navigation-drawer) | 2 | Input | ⚪ Selection control in V1 ⚪ Boolean on/off indicator ⚪ Use when single item will be turned on/off |
-| [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ I love tabs but find more than 3 problematic on mobile views -- many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) |
-| [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore -- and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user -- better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
-| [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | |
+| [Tabs](https://material.io/components/tabs) | 1 | Multi-item Navigation, Subnav | ⚪ Primary tabs (have icons above) and secondary tabs (only text) ⚪ Scrollable ⚪ I love tabs but find more than 3 problematic on mobile views — many users don't seem to understand scrollable tabs, and good implementation is very tricky (ideally a tab is straddled at the horizontal fold so it's clear there's more tabs) ⚪ I have resorted to replacing them with a menu on mobile (with peer navigation being maintained by prev/next buttons and a hamburger menu, which I think is a fair solution) ⚪ V2 says not for sequential content like "Chapter 1," "Chapter 2," etc |
+| [Text Fields](https://material.io/components/text-fields) | 1 | Input | ⚪ Remember when the default used to be a simple line? This doesn't appear to be recommended anymore — and we always had to use outline ⚪ Many complications: should user be able to type beyond character limit, should pattern be enforced on typing? My experience: stopping at character limit is good (or better highlight text beyond limit), pattern matching is difficult to implement and frustrating to the user — better to create more simple multiple inputs or allow free-form and indicate problem after timeout or blur |
+| [Time Pickers](https://material.io/components/time-pickers) | 1 | Input | ⚪ Under "Picker" in V1  ⚪ Time picker dial and time picker input (V2) |
 | [Tooltip](https://material.io/components/tooltips) | 1 | Feedback | ⚪ I do kind of miss the little arrow ⚪ Problematic when description must be longer than 4-5 words, and there does not seem to be a multi-line solution |
 
 ### Implementations (Web)
@@ -68,8 +68,9 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Side Sheet | Planned | ✔️ As Offcanvas | ✔️ As Navigation Drawer | ✔️ As Drawer
 | Slider | Planned | ✔️ As Range | ✔️ As Slider | ✔️ As Slider
 | Snackbar | Planned | ✔️ As Toast | ✔️ | ✔️ 
-| Switch | Planned | ❌ | ✔️ | ✔️ 
-
+| Switch | Planned | ❌ | ✔️ | ✔️
+| Tabs | Planned | 🟡 Not scrollable | ✔️ | ✔️
+| Time Picker | Planned | ❌ | 🟡 Dial only? | 🟡 Dial only?
 
 ## Additional
 
