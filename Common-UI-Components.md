@@ -9,7 +9,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Component | Version | Type | Notes | Examples
 | - | - | - | - | -
 | [Badge](https://m3.material.io/components/badges/overview) | 3 | Navigational Feedback, Alert | |
-| [Bottom Nav Bar](https://material.io/components/app-bars-bottom) | 1 | Multi-item Navigation | ⚪ Mobile |
+| [Bottom App Bar](https://material.io/components/app-bars-bottom) | 3 | Multi-item Navigation | ⚪ Mobile |
 | [Bottom Sheet](https://m3.material.io/components/bottom-sheets/overview) | 1, 3 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mobile ⚪ Standard or modal form (overlay) ⚪ Top corners rounded |
 | [Top Nav Bar](https://material.io/components/app-bars-top) | 1 | Multi-item Navigation | |
 | [Backdrop](https://material.io/components/backdrop) | 2 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Mostly replaced bottom sheet in V2, but not V3 |
@@ -26,8 +26,9 @@ The components alone also do not create a beautiful app. A designer is still nee
 | [Divider](https://material.io/components/divider) | 1 | Grouping | ⚪ An ancient web component ⚪ Can create airy groupings |
 | [Image lists](https://m2.material.io/components/image-lists) | 2 only | Media, Listing | ⚪ What most of us call "image gallery" ⚪ Same gutter types: standard, quilted, masonry (Pinterest-style) ⚪ Varying gutter type: weave ⚪ I find the type names very helpful and visually descriptive ⚪ To avoid getting nailed on low-level accessibility scans that disqualify `aria` labels, make sure responsive imagery components use images and not backgrounds |
 | [List](https://material.io/components/lists) | 1 | Listing | ⚪ Inevitable card vs. list debate -- cards tend to take up more space and work well for "discovery", listings are good when many list items are expected for "findability" ⚪ Horizontally compresses on mobile -- does not stack well and I often have to hide certain data in the list item |
-| [Menu](https://material.io/components/menus) | 1 | Multi-item Navigation, Collapsible Navigation, Input | ⚪ Can be drop-down select or context menu ⚪ Often used to create Bootstrap-style popovers, but I would argue a popover is a different component depending on what it does? |
-| [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
+| [Menu](https://material.io/components/menus) | 1 | Multi-item Navigation, Collapsible Navigation, Input | ⚪ Intended to play role similar to what's seen in desktop apps, with nested behavior ⚪ However nested behavior often missing in implementations ⚪ Can be drop-down select or context menu ⚪ Often used to create Bootstrap-style popovers, but I would argue a popover is a different component depending on what it does? |
+| Navigation Bar | 1 | Multi-item Navigation | ⚪ Replaced "Bottom Navigation" in previous versions ⚪ Web  |
+| [Navigation Drawer](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Collapsible Navigation, Modal | ⚪ Standard and fullscreen ⚪ I often want to fiddle with these to do something different on the web (full-screen, offset) ⚪ Popularly used for filtering options on small devices ⚪ Bottom variant very helpful but sometimes missing from existing libraries — look for "Bottom Sheet" | [Nordstrom filters, mobile only](https://www.nordstrom.com/browse/women/new)
 | [Navigation Rail](https://material.io/components/navigation-drawer) | 1 | Multi-item Navigation, Subnav | |
 | [Progress Indicator](https://material.io/components/progress-indicators) | 1 | Feedback | |
 | [Radio Button](https://material.io/components/radio-buttons) | 1 | Input | ⚪ Not to be used alone |
@@ -45,14 +46,19 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Component | Google MD 3 | Bootstrap 5 | Vuetify | MudBlazor
 | - | - | - | - | -
 | Badge | Planned | ✔️ Badges and chips/labels are similar | ✔️ | ✔️
-| Bottom Nav Bar | ❌ | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
 | Bottom Sheet | ❌ | ✔️ As Offcanvas | | ❌
 | Card | Planned | ✔️ | ✔️ | ✔️
 | Carousel | Planned | ❌ Only supports traditional carousel | 🟡 As slide group, many issues in V2 | ❌ Only supports traditional carousel
+| Data Table | ❌ | 🟡 Styled table only? | ✔️ As Data Grid? | ✔️ As Data Grid
 | Date Picker | Planned | ❌ | ✔️ | ✔️ Under Pickers
 | Dialog | ❌ | ✔️ As Modal | ✔️ | ✔️
 | Divider | Planned | 🟡 Likely styled HR | ✔️ | ✔️
-| Image and/or Image Gallery | ❌ | ❌ | ✔️ | ✔️ 
+| Image and/or Image List | ❌ | ❌ | ✔️ | ✔️ 
+| List | Planned | ✔️ As List Group | ✔️ | ✔️
+| Menu | Planned | ❌ | ✔️ | ✔️
+| Navigation Bar | Planned | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
+| Navigation Drawer | Planned | ✔️ As Offcanvas | ✔️ | ✔️ As Drawer
+
 
 ## Additional
 
