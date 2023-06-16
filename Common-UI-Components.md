@@ -61,7 +61,7 @@ The components alone also do not create a beautiful app. A designer is still nee
 | Menu | Planned | ❌ | ✔️ | ✔️
 | Navigation Bar | Planned | ✔️ As positioned Navbar | ✔️ | ✔️ As positioned AppBar
 | Navigation Drawer | Planned | ✔️ As Offcanvas | ✔️ | ✔️ As Drawer
-| Navigation Rail | Planned | ❌ | ✔️ As Navigation Drawer variant | 🟡 As Navigation Drawer variant?
+| Navigation Rail | Planned | ❌ | ✔️ As Navigation Drawer variant | 🟡 As Drawer variant?
 | Progress Indicator | Planned | 🟡 Horizontal bar only, with spinners built into buttons | ✔️ | ✔️
 | Radio Button | Planned | 🟡 As styled radio button | ✔️ | ✔️ 
 | Search | Planned | ❌ | ✔️ As Autocomplete or Combobox | ✔️ As Autocomplete
