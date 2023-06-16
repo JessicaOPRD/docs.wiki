@@ -2,6 +2,12 @@
 
 [Razor Pages vs. Razor Components](https://stackoverflow.com/a/76407788)
 
+### Packaging
+
+| Description | Vue | Razor | Notes
+| - | - | - | -
+| Manifest file | `package.json` | `ProjectName.cfproj` |
+
 ### Templates
 
 | Description | Vue | Razor | Notes
