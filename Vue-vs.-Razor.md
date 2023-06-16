@@ -8,6 +8,12 @@
 | - | - | - | -
 | Manifest file | `package.json` | `ProjectName.cfproj` |
 
+### Imports and Tree-shaking
+
+| Description | Vue | Razor | Notes
+| - | - | - | -
+| Global imports | `main.js` | `_Imports.razor` |
+
 ### Templates
 
 | Description | Vue | Razor | Notes
