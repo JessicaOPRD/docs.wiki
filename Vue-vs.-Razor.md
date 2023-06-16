@@ -14,6 +14,12 @@
 | - | - | - | -
 | Global imports | `main.js` | `_Imports.razor` |
 
+### Core Templates
+
+| Description | Vue | Razor | Notes
+| - | - | - | -
+| Main layout | `index.html` | `_Host.cshtml`
+
 ### Templates
 
 | Description | Vue | Razor | Notes
