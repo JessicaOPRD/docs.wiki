@@ -8,7 +8,7 @@
 | - | - | - | -
 | Text Interpolation | `{{ value }}` | `@Value` |
 | Expressions | `{{ message.split('').reverse().join('') }}` | `@( )` |
-| Template Literals (String Templates) in Template | <component :id="`modal-${computedId}`"></component> | `<Component id="modal-@computedId"></Component>`
+| Template Literals (String Templates) | <component :id="`modal-${computedId}`"></component> | `<Component id="modal-@computedId"></Component>`
 | Attribute Bindings | `<component :hidden="isHidden"></component>` | ? |
 | Calling Functions | `<component @click="onClick()"></component>` | `<Component @onclick="OnClick"></Component>` | I prefer the parens because it suggests invocation and not passing a function as an argument
 | Slots | `<slot name="title"></slot>` in component maps to `<template #title></template` in instance use  | `RenderFragment` property name in component maps to matching tag name in instance use (`<Body></Body>`) |
