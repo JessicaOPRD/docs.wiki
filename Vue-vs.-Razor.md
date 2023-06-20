@@ -20,6 +20,15 @@
 | - | - | - | -
 | Main layout | `index.html` | `_Host.cshtml`
 
+### Single File Components
+
+| Description | Vue | Razor | Notes
+| - | - | - | -
+| File type | `*.vue` | `*.razor`
+| Uses `<template>` tag | Yes | No
+| Uses `<style>` tag for styles | Yes | Yes, not scoped
+| Uses separate CSS file for scopes styles | ? | Yes (`*.razor.css`)
+
 ### Templates
 
 | Description | Vue | Razor | Notes
