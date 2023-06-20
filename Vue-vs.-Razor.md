@@ -28,6 +28,10 @@
 | Uses `<template>` tag | Yes | No
 | Uses `<style>` tag for styles | Yes | Yes
 | Supports scoped styles | [Yes](https://vue-loader.vuejs.org/guide/scoped-css.html#mixing-local-and-global-styles) `<style scoped>` | [Yes](https://learn.microsoft.com/en-us/aspnet/core/blazor/components/css-isolation?view=aspnetcore-7.0) (`*.razor.css`) | Note that scoped styles can be confusing to work with. Vue and Razor both support custom pseudo-selectors like `::deep`. Razor also allows a `[ScopedCss]` attribute at the component class definition?
+| Attribute Bindings | `<component :hidden="isHidden"></component>` | ? |
+| Set Event Handlers | `<component @click="onClick()"></component>` | `<Component @onclick="OnClick"></Component>` | I prefer the parens because it suggests invocation and not passing a function as an argument
+| Access Component API | `<component ref="myName"></component>` `this.$refs.myName.open()` |`<component @ref="myName"></component>` `myName?.Open()` | Note that the API is not necessarily available yet depending on where in the lifecycle the method is called.
+| Slots | `<slot name="title"></slot>` in component maps to `<template #title></template` in instance use  | `RenderFragment` property name in component maps to matching tag name in instance use (`<Body></Body>`) |
 
 ### Templates
 
@@ -36,7 +40,4 @@
 | Text Interpolation | `{{ value }}` | `@Value` |
 | Expressions | `{{ message.split('').reverse().join('') }}` | `@( )` |
 | Template Literals (String Templates) | `<component :id=[backtick]modal-${computedId}[backtick]"></component>` | `<Component id="modal-@computedId"></Component>`
-| Attribute Bindings | `<component :hidden="isHidden"></component>` | ? |
-| Calling Functions | `<component @click="onClick()"></component>` | `<Component @onclick="OnClick"></Component>` | I prefer the parens because it suggests invocation and not passing a function as an argument
-| Slots | `<slot name="title"></slot>` in component maps to `<template #title></template` in instance use  | `RenderFragment` property name in component maps to matching tag name in instance use (`<Body></Body>`) |
 
