@@ -26,8 +26,8 @@
 | - | - | - | -
 | File type | `*.vue` | `*.razor`
 | Uses `<template>` tag | Yes | No
-| Uses `<style>` tag for styles | Yes | Yes, not scoped
-| Uses separate CSS file for scopes styles | ? | Yes (`*.razor.css`) | Razor also allows a `[ScopedCss]` attribute at the component class definition?
+| Uses `<style>` tag for styles | Yes | Yes
+| Supports scoped styles | [Yes](https://vue-loader.vuejs.org/guide/scoped-css.html#mixing-local-and-global-styles) `<style scoped>` | [Yes](https://learn.microsoft.com/en-us/aspnet/core/blazor/components/css-isolation?view=aspnetcore-7.0) (`*.razor.css`) | Note that scoped styles can be confusing to work with. Vue and Razor both support custom pseudo-selectors like `::deep`. Razor also allows a `[ScopedCss]` attribute at the component class definition?
 
 ### Templates
 
