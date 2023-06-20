@@ -27,7 +27,7 @@
 | File type | `*.vue` | `*.razor`
 | Uses `<template>` tag | Yes | No
 | Uses `<style>` tag for styles | Yes | Yes, not scoped
-| Uses separate CSS file for scopes styles | ? | Yes (`*.razor.css`)
+| Uses separate CSS file for scopes styles | ? | Yes (`*.razor.css`) | Razor also allows a `[ScopedCss]` attribute at the component class definition?
 
 ### Templates
 
