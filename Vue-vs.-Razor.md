@@ -20,6 +20,13 @@
 | - | - | - | -
 | Main layout | `index.html` | `_Host.cshtml`
 
+### Sass/SCSS
+
+| Description | Vue | Razor | Notes
+| - | - | - | -
+| Automated build/bundling | Relatively easy to set up with Webpack using official tutorials |
+| Can use `<style lang="sass">` | Yes |
+
 ### Single File Components
 
 | Description | Vue | Razor | Notes
