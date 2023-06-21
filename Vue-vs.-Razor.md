@@ -14,11 +14,12 @@
 | - | - | - | -
 | Global imports | `main.js` | `_Imports.razor` |
 
-### Core Templates
+### Core Layouts
 
 | Description | Vue | Razor | Notes
 | - | - | - | -
-| Main layout | `index.html` | `_Host.cshtml`
+| Layout including `<head>` | `index.html` | `_Host.cshtml`
+| Default base layout | | `MainLayout.razor` | Wraps all `Pages`
 
 ### Sass/SCSS
 
