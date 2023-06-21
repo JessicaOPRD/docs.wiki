@@ -25,7 +25,7 @@
 
 | Description | Vue | Razor | Notes
 | - | - | - | -
-| Automated build/bundling | Relatively easy to set up with Webpack using official tutorials |
+| Automated build/bundling | Relatively easy to set up with Webpack using a generator or official tutorials |
 | Can use `<style lang="sass">` | Yes |
 
 ### Single File Components
