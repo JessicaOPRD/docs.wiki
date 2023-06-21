@@ -39,6 +39,7 @@
 | Set Event Handlers | `<component @click="onClick()"></component>` | `<Component @onclick="OnClick"></Component>` | I prefer the parens because it suggests invocation and not passing a function as an argument
 | Access Component API | `<component ref="myName"></component>` `this.$refs.myName.open()` |`<component @ref="myName"></component>` `myName?.Open()` | Note that the API is not necessarily available yet depending on where in the lifecycle the method is called.
 | Slots | `<slot name="title"></slot>` in component maps to `<template #title></template` in instance use  | `RenderFragment` property name in component maps to matching tag name in instance use (`<Body></Body>`) |
+| Attribute "Splatting" | `<button v-bind="$attrs"></button>` | [Yes](https://learn.microsoft.com/en-us/aspnet/core/blazor/components/splat-attributes-and-arbitrary-parameters?view=aspnetcore-7.0) `<button @attributes="DefaultAttributes></button>` | Splatting as defined by Microsoft. Allows attributes to be applied from a defined object instead of manually.
 
 ### Templates
 
