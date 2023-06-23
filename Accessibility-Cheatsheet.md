@@ -12,8 +12,9 @@ Documentation has improved greatly in the past few years especially on MDN. As I
 | Tag Name | Number | Common Uses | ARIA Role (implicit) | Role Type | Notes
 | - | - | - | - | - | -
 | `<body>` | 1️⃣ | | `generic` | |
+| `<nav>` | ♾️ | Menus, tables of content, indexes | `navigation` | Landmark | ⚪ Primary navigational elements only, a footer index does not need it ⚪  Parent to `ol`/`li` navigational menus ⚪ Can be used around paragraph navigation ("Welcome to my page, where you can see my art, my photos...")
 | `<article>` | ♾️ | Independent potentially distributable/syndicated unit — Forum post, blog entry, item card, widget — can have child `section`s  | `article` | Document structure | ⚪ If self-contained and could be used similarly in more than one place, it is an article ⚪ Should have a heading tag ⚪ Should have `time` tag ⚪ Can be nested where relationships exist: 1️⃣ Blog Post ♾️ Blog Post Comments
-| `<section>` | ♾️ | Generic sectioning typically with a header | `region` | Landmark | ⚪ [Many potential uses](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section), serves as a fallback sectioning element when a better one does not exist ⚪ Use `div` for style-only elements
+| `<section>` | ♾️ | Generic sectioning typically with a header | `region` if given name | Landmark | ⚪ [Many potential uses](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section), serves as a fallback sectioning element when a better one does not exist ⚪ Use `div` for style-only elements
 | `<aside>` | ♾️ | Sidebars, callouts | `complementary` | Landmark | ⚪ Nothing in documentation specifies this is a good use for sidebar navigation? ⚪  Also flow content
 
 ### Flow Content
