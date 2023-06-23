@@ -1,5 +1,7 @@
 Documentation has improved greatly in the past few years especially on MDN. As I review practices I will keep a list of shorthand notes.
 
+🔗 [MDN: HTML Content Categories](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories)
+
 ## General Tips
 
 * Use implicit roles over explicit ones whenever possible
