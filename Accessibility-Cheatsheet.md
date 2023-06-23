@@ -7,7 +7,7 @@ Documentation has improved greatly in the past few years especially on MDN. As I
 
 ## Content Tags
 
-### Sectioning
+### Sectional
 
 | Tag Name | Number | Common Uses | ARIA Role (implicit) | Role Type | Notes
 | - | - | - | - | - | -
@@ -17,6 +17,7 @@ Documentation has improved greatly in the past few years especially on MDN. As I
 | `<article>` | ♾️ | Independent potentially distributable/syndicated unit — Forum post, blog entry, item card, widget — can have child `section`s  | `article` | Document structure | ⚪ If self-contained and could be used similarly in more than one place, it is an article ⚪ Should have a heading tag ⚪ Should have `time` tag ⚪ Can be nested where relationships exist: 1️⃣ Blog Post ♾️ Blog Post Comments
 | `<section>` | ♾️ | Generic sectioning typically with a header | `region` if given name | Landmark | ⚪ [Many potential uses](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section), serves as a fallback sectioning element when a better one does not exist ⚪ Use `div` for style-only elements
 | `<aside>` | ♾️ | Sidebars, callouts | `complementary` | Landmark | ⚪ Nothing in documentation specifies this is a good use for sidebar navigation? ⚪  Also flow content
+| `<footer>` | ♾️ | Document footer, or nested in sectioning content (`article`) | `contentinfo` | Landmark | ⚪ Use `role="contentinfo"` as bugfix for Safari 13
 
 ### Flow
 
