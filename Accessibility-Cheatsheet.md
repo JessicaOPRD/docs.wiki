@@ -7,9 +7,15 @@ Documentation has improved greatly in the past few years especially on MDN. As I
 
 ## Tags
 
-### Core
+### Sectional
 
 | Tag Name | Number | Common Uses | ARIA Role (implicit) | Role Type | Notes
 | - | - | - | - | - | -
 | `<body>` | 1️⃣ | Root | `generic` | |
+| `<aside>` | ♾️ | Sidebars, callouts | `complementary` | Landmark | ⚪ Nothing in documentation specifies this is a good use for sidebar navigation? ⚪  Also flow content
+
+### Flow Content
+
+| Tag Name | Number | Common Uses | ARIA Role (implicit) | Role Type | Notes
+| - | - | - | - | - | -
 | `<main>` | 1️⃣ | Flow content such as `article`, `aside`, `h1`, `table` | `main` | Landmark | ⚪ Do not include child elements that will repeat across pages, such as navigation — page-level content only
