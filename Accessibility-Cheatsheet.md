@@ -11,7 +11,8 @@ Documentation has improved greatly in the past few years especially on MDN. As I
 
 | Tag Name | Number | Common Uses | ARIA Role (implicit) | Role Type | Notes
 | - | - | - | - | - | -
-| `<body>` | 1️⃣ | Root | `generic` | |
+| `<body>` | 1️⃣ | | `generic` | |
+| `<article>` | ♾️ | Independent unit — Forum post, blog entry, item card, widget  | `article` | Document structure | ⚪ If it is self-contained and could be used similarly in more than one place, it is an article ⚪ Should have a heading tag ⚪ Should have `time` tag ⚪ Can be nested where relationships exist: 1️⃣ Blog Post ♾️ Blog Post Comments
 | `<aside>` | ♾️ | Sidebars, callouts | `complementary` | Landmark | ⚪ Nothing in documentation specifies this is a good use for sidebar navigation? ⚪  Also flow content
 
 ### Flow Content
