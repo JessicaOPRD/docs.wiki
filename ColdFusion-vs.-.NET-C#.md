@@ -8,6 +8,12 @@
 
 ### CFScript vs. C#
 
+#### Strings
+
+| Description | ColdFusion | .NET/C# | Notes
+| - | - | - | -
+| String interpolation/template | `"Hello, #name"` | `$"Hello, {Name}"` |
+
 #### Arrays and Lists
 
 | Description | ColdFusion | .NET/C# | Notes
