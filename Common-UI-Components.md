@@ -87,6 +87,10 @@ Material Design tabs are technically a slide group.
 
 This non-native input has become popular when a start and end date must be selected as part of a search. Airbnb especially popularized beautiful date range pickers, and even released its [original React component on GitHub](https://github.com/react-dates/react-dates). It is used in many projects including Recreation.gov. In January 2022, [Airbnb released this component to its own repo for community development](https://medium.com/airbnb-engineering/the-past-present-and-future-of-react-dates-b351ab739d3f), as the Airbnb date range picker has changed considerably since its development.
 
+#### Accordion
+
+Not formally accounted for in Material Design, but Material Design libraries often support an "Expansion Panels."
+
 #### Natural language search
 
 An [example here](https://tympanus.net/Tutorials/NaturalLanguageForm/) (found by our dev friends over at Business Oregon)
