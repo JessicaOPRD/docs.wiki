@@ -14,6 +14,10 @@ It's helpful to find a popular community theme to use between apps, if theme sup
 
 ### Code Formatting
 
-| Task | Visual Studio Code | Visual Studio |
-| - | - | -
-| Code format on save | | Only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). Does not integrate with Editorconfig and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
+#### Visual Studio Options
+
+Format on save support was only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). Does not integrate with Editorconfig and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
+
+| Option | On save support? | Config file support? | Standardizes whitespace
+| - | - | - | -
+| Code Cleanup | ✔️ Yes (2022) | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block
