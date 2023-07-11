@@ -28,5 +28,5 @@ About Code Cleanup: This applies to the whole codebase using the current config.
 
 | Option | Runs by | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
 | - | - | - | - | - | - | -
-| Code Cleanup | ⚪ Run Code Cleanup | ✔️ Yes (2022) — set under Tools > Options > Text Editor > Code Cleanup  | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | ❌ No | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
+| Code Cleanup | ⚪ Run Code Cleanup ⚪ Does this run on Editorconfig if one exists? Is it invoked via the "Format document" fixer? | ✔️ Yes (2022) — set under Tools > Options > Text Editor > Code Cleanup  | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | ❌ No | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
 | Editorconfig | ⚪ New code generation ⚪ Run Code Cleanup ⚪ Integrates with error level config | 🟡 Only with plug-in, but verified/maintained by Editorconfig community | ✔️ | ✔️ |  |
