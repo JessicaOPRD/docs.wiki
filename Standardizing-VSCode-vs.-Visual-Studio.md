@@ -30,3 +30,9 @@ About Code Cleanup: This applies to the whole codebase using the current config.
 | - | - | - | - | - | - | -
 | Code Cleanup | ⚪ Run Code Cleanup ⚪ Does this run on Editorconfig if one exists? Is it invoked via the "Format document" fixer? | ✔️ Yes (2022) — set under Tools > Options > Text Editor > Code Cleanup  | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | ❌ No | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
 | Editorconfig | ⚪ New code generation ⚪ Run Code Cleanup ⚪ Integrates with error level config | ✔️ Seems to work in latest 2022 version using "Run Code Cleanup profile on Save" config option 🟡 Only with plug-in on older versions, but verified/maintained by Editorconfig community | ✔️ | ✔️ | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
+
+#### VS Code Options
+
+| Option | Runs by | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
+| - | - | - | - | - | - | -
+| Editorconfig | ⚪ <kbd>ctrl</kbd> + <kbd>p</kbd> "Format Document" | 🟡 With not entirely clear configuration, but it is natively supported | ✔️ | ✔️ | ✔️ | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
