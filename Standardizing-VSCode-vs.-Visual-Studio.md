@@ -22,9 +22,11 @@ Editorconfig is a popular standardized code formatting config file intended to b
 
 Support for Editorconfig ships with Visual Studio. Kind of oddly the GUI takes over the `.editorconfig` file when you create and open the file via Visual Studio. I could not find a way to view the raw code, but the same config can be viewed raw in VS Code.
 
-Format on save support was only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). However Code Cleanup does not run from Editorconfig, and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
+Format on save support was only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). However Code Cleanup does not run from Editorconfig (er, really?), and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
 
-| Option | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
-| - | - | - | - | - | -
-| Code Cleanup | ✔️ Yes (2022) | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | ❌ No | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
-| Editorconfig | 🟡 Only with plug-in, but verified/maintained by Editorconfig community | ✔️ | ✔️ | |
+About Code Cleanup: This applies to the whole codebase using the current config.
+
+| Option | Runs by | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
+| - | - | - | - | - | - | -
+| Code Cleanup | ⚪ Run Code Cleanup | ✔️ Yes (2022) — set under Tools > Options > Text Editor > Code Cleanup  | ❌ May be able to export through IDE settings files on local machine (guessing), but not ideal, and requires GUI setup | ❌ No | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
+| Editorconfig | ⚪ New code generation ⚪ Run Code Cleanup ⚪ Integrates with error level config | 🟡 Only with plug-in, but verified/maintained by Editorconfig community | ✔️ | ✔️ |  |
