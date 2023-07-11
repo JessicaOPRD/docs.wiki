@@ -20,7 +20,9 @@ Editorconfig is a popular standardized code formatting config file intended to b
 
 #### Visual Studio Options
 
-Format on save support was only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). Does not integrate with Editorconfig and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
+Support for Editorconfig ships with Visual Studio. Kind of oddly the GUI takes over the `.editorconfig` file when you create and open the file via Visual Studio. I could not find a way to view the raw code, but the same config can be viewed raw in VS Code.
+
+Format on save support was only recently added without a plugin to 2022: [Bringing Code Cleanup on Save to Visual Studio](https://devblogs.microsoft.com/visualstudio/bringing-code-cleanup-on-save-to-visual-studio-2022-17-1-preview-2/). However Code Cleanup does not run from Editorconfig, and a [plan to resolve this has existed since 2019](https://github.com/dotnet/roslyn/issues/40163). Will likely need to use a plug-in to achieve this effect?
 
 | Option | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
 | - | - | - | - | - | -
