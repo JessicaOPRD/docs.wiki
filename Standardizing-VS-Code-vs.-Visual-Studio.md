@@ -40,6 +40,7 @@ About Code Cleanup: This applies to the whole codebase using the current config.
 ```json
 {
   "prettier.requireConfig": true,
+  "prettier.useEditorConfig": false
   "[javascript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true
