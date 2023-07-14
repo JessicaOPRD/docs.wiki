@@ -36,3 +36,17 @@ About Code Cleanup: This applies to the whole codebase using the current config.
 | Option | Runs by | On save support? | Config file support? | Designed for multiple IDEs? | C# whitespace? | HTML whitespace?
 | - | - | - | - | - | - | -
 | Editorconfig | ⚪ <kbd>ctrl</kbd> + <kbd>p</kbd> "Format Document" | 🟡 With not entirely clear configuration, but it is natively supported | ✔️ | ✔️ | ✔️ | 🟡 `.cs` files only ❌ Ignores `.razor` `@code` block | ❌ Ignores `.razor` and `.cshtml` HTML formatting
+
+```json
+{
+  "prettier.requireConfig": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+}
+```
