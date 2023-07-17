@@ -64,3 +64,22 @@ Opinionated code formatters adopt the philosophy that a larger development commu
 🔴 Can be hard to know which formatter to choose when a clear leader does not exist in the space — and sometimes there isn't a popular option at all
 
 A popular opinionated formatter is **Prettier**.
+
+### Prettier
+
+Prettier is an aggressive formatter aimed at front-end code that offers the following kinds of customizations, with some direct mappings to Editorconfig if Editorconfig support is flagged and an Editorconfig file exists:
+
+```json
+{
+  "trailingComma": "es5",
+  "tabWidth": 4,
+  "semi": false,
+  "singleQuote": true
+}
+```
+
+🔗 [Prettier Configuration with Editorconfig](https://prettier.io/docs/en/configuration.html#editorconfig)
+
+#### 3rd Party Prettier for C#
+
+There have been some community efforts to introduce Prettier to the Microsoft stack. A JavaScript-only Visual Studio plug-in does not appear supported anymore. A C# (not-Razor for now) Prettier inspired plug-in is [CSharpier](https://csharpier.com/).
