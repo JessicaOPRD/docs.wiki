@@ -18,6 +18,35 @@ Unopinionated code formatters adopt the philosophy that an individual team is re
 
 A popular opinionated code formatter that is controlled through a config file is **Editorconfig**.
 
+### Editorconfig
+
+Editorconfig universally supports a fairly simple set of code standardizations:
+
+```
+indent_style
+indent_size
+tab_width
+end_of_line
+charset
+trim_trailing_whitespace
+insert_final_newline
+```
+
+Additionally, each IDE implementation of Editorconfig might offer more or less support. If the IDE targets a particular stack, such as Visual Studio, you may see domain-specific properties added to the formatter as well. However as of my exploration in 2023, this support may be soft. For example, Microsoft offers good Editorconfig support for C# .cs files, but not C# .razor/.cshtml files. This is in by VS Code and Visual Studio.
+
+Domain-specific properties might look like:
+
+```
+dotnet_style_qualification_for_field = false:silent
+dotnet_style_qualification_for_property = false:silent
+dotnet_style_qualification_for_method = false:silent
+dotnet_style_qualification_for_event = false:silent
+```
+
+🔗 [Editorconfig Properties](https://github.com/editorconfig/editorconfig/wiki/EditorConfig-Properties)
+
+🔗 [Dotnet Code-style rule options](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/code-style-rule-options)
+
 ## Opinionated Options
 
 Opinionated code formatters adopt the philosophy that a larger development community for a language should make decisions surrounding code style. This offloads decision-making (and indecision/arguments) from a resource-strained team and standardizes practices across many development teams. While some options might exist, they are usually limited by design.
