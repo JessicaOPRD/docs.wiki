@@ -10,6 +10,8 @@ Unopinionated code formatters adopt the philosophy that an individual team is re
 
 🟢 Widely supported across languages and IDEs via Editorconfig, a popular configuration file format
 
+🟡 Formatting tends to be only as aggressive as the team takes time to make it, which can lead to loosely standardized code enforcement
+
 🔴 Need to spend time debating with team about code style, ideally upfront, and this can be an emotional exercise from some developers who have strong opinions
 
 🔴 Time-consuming and detailed configuration that may need to be tweaked over time — changes in development might require many file changes (although a "code cleanup" tool or command line can help do this in a single commit)
@@ -22,7 +24,9 @@ Opinionated code formatters adopt the philosophy that a larger development commu
 
 🟢 Almost fully offloads coding style from the team's plate
 
-🟢 Often sync limited options with Editorconfig format
+🟢 Tend to sync matching options (limited set) with Editorconfig format
+
+🟢 Aggressive formatting leadings to very standardized code where it is hard to deviate from expectations
 
 🟡 "Flavors" tend to emerge in specific domains, and depending on your stack it may be difficult to implement across the whole codebase (Prettier does not have a C# formatter, for example)
 
