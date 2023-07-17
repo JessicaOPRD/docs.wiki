@@ -32,7 +32,7 @@ trim_trailing_whitespace
 insert_final_newline
 ```
 
-Additionally, each IDE implementation of Editorconfig might offer more or less support. If the IDE targets a particular stack, such as Visual Studio, you may see domain-specific properties added to the formatter as well. However as of my exploration in 2023, this support may be soft. For example, Microsoft offers good Editorconfig support for C# .cs files, but not C# .razor/.cshtml files. This is in by VS Code and Visual Studio.
+Additionally, each IDE implementation of Editorconfig might offer more or less support. If the IDE targets a particular stack, such as Visual Studio, you may see domain-specific properties added to the formatter as well. However as of my exploration in 2023, this support may be soft. For example, Microsoft offers good Editorconfig support for C# .cs files, but not C# .razor/.cshtml files. This is an issue in both VS Code and Visual Studio.
 
 Domain-specific properties might look like:
 
