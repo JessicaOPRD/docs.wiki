@@ -2,9 +2,11 @@ A code formatter is a program that adjusts written code to match a particular co
 
 Much has been written about issues surrounding lack of coding style for teams.
 
-## Ideally Use Code Formatter + Linter
+## Code Formatter + Linter
 
 It's important to note that a code formatter is only one piece of the puzzle is helping to standardize a codebase's style. Many IDEs offer built-in or 3rd party support for code formatters that support a manual format or "format on save." This is very convenient for the developer, as it spares them the process of understanding a linter that is synced with the same formatter. However, without a linter at all, it would be easy for some files to be formatted while others are not. For example, the IDE formatter could be turned off, or might not have existed when a project was created. A "code cleanup" should resolve this universally for a project, but a linter will make sure checked in code matches an expected format.
+
+At least, in theory, that's what should happen. In practice, it can be more messy. Prettier officially recommends [only linting for code quality, not for code format](https://prettier.io/docs/en/integrating-with-linters.html).
 
 ## Unopinionated Options
 
