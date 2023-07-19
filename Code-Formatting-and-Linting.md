@@ -2,9 +2,27 @@ A code formatter is a program that adjusts written code to match a particular co
 
 Much has been written about issues surrounding lack of coding style for teams.
 
-## Code Formatter 🎨 + Linter 🐛 
+## Code Formatting 🎨 vs. Code Linting (Static Analysis) 🐛 
 
-It's important to note that a code formatter is only one piece of the puzzle is helping to standardize a codebase's style. Many IDEs offer built-in or 3rd party support for code formatters that support a manual format or "format on save." This is very convenient for the developer, as it spares them the process of understanding a linter that is synced with the same formatter. However, without a linter at all, it would be easy for some files to be formatted while others are not. For example, the IDE formatter could be turned off, or might not have existed when a project was created. A "code cleanup" should resolve this universally for a project, but a linter will make sure checked in code matches an expected format.
+This topic can be confusing — I think because formatting and linting were once more intermixed in tooling. The separation between the two has become a bit more clear, although not entirely.
+
+The goal of **formatting** is to enhance code readability by creating a consistent visual presentation.
+
+The goal of **code linting** is to statically analyze code for potential errors, bugs, and style violations. Formally semicolons and naming conventions are part of linting, but formatters may make decisions as well.
+
+| Behavior | Formatting | Linting | Ambiguous
+| - | - | - | -
+| Indentation styles (spaces vs. tabs) | ✔️ | ❌ |
+| Spacing (around operators, commas, extra space) | ✔️ | ❌ |
+| Line length | ✔️ | ❌ |
+| Braces and parenthesis | ✔️ | ❌ |
+| Quotation mark style | ✔️ | ❌ |
+| Semicolons | | | 🟡 Overlaps both a style convention and possibly errors depending on language/version
+| Variable, class, etc. naming conventions (PascalCase, camelCase) | | | 🟡 Is a style convention, but often requires a linter or static analyzer per the language
+| Unused variables | ❌ | ✔️ |
+| Incorrect function parameters | ❌ | ✔️ |
+
+Many IDEs offer built-in or 3rd party support for code formatters that support a manual format or "format on save." This is very convenient for the developer, as it spares them the process of understanding a linter that is synced with the same formatter. However, without a linter at all, it would be easy for some files to be formatted while others are not. For example, the IDE formatter could be turned off, or might not have existed when a project was created. A "code cleanup" should resolve this universally for a project, but a linter will make sure checked in code matches an expected format.
 
 At least, in theory, that's what should happen. In practice, it can be more messy. Prettier officially recommends [only linting for code quality, not for code format](https://prettier.io/docs/en/integrating-with-linters.html). Formatters exist to handle code style; Linters exist to detect unused code, bugs, etc.
 
