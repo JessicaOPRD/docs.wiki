@@ -84,6 +84,18 @@ Prettier is an aggressive formatter aimed at front-end code that offers the foll
 }
 ```
 
+🟢 Popular flavor
+
+🟢 Very good front-end support, including the many JavaScript frameworks
+
+🟢 Light
+
+🟢 Easy to control per project
+
+🔴 No C# support
+
+🔴 No Visual Studio support, but great VS Code support
+
 🔗 [Prettier Configuration with Editorconfig](https://prettier.io/docs/en/configuration.html#editorconfig)
 
 #### 3rd Party Prettier for C#
