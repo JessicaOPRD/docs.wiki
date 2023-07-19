@@ -98,7 +98,7 @@ I don't know much about this suite, but it appears to be a full package and not 
 
 🟢 Supports whole stack (everything but Razor?) including JavaScript, Typescript, CSS, HTML
 
-🟡 A flavor unique to the .NET world? JetBeans flavor but not large community.
+🟡 Niche flavor (JetBeans) — not a large community beyond this scope
 
 🔴 Paid product
 
