@@ -10,6 +10,8 @@ The goal of **formatting** is to enhance code readability by creating a consiste
 
 The goal of **code linting** is to statically analyze code for potential errors, bugs, and style violations. Formally semicolons and naming conventions are part of linting, but formatters may make decisions as well.
 
+Prettier officially recommends [only linting for code quality, not for code format](https://prettier.io/docs/en/integrating-with-linters.html). Formatters exist to handle code style; Linters exist to detect unused code, bugs, etc.
+
 | Behavior | Formatting | Linting | Ambiguous
 | - | - | - | -
 | Indentation styles (spaces vs. tabs) | ✔️ | ❌ |
@@ -22,9 +24,16 @@ The goal of **code linting** is to statically analyze code for potential errors,
 | Unused variables | ❌ | ✔️ |
 | Incorrect function parameters | ❌ | ✔️ |
 
-Many IDEs offer built-in or 3rd party support for code formatters that support a manual format or "format on save." This is very convenient for the developer, as it spares them the process of understanding a linter that is synced with the same formatter. However, without a linter at all, it would be easy for some files to be formatted while others are not. For example, the IDE formatter could be turned off, or might not have existed when a project was created. A "code cleanup" should resolve this universally for a project, but a linter will make sure checked in code matches an expected format.
+### Where Formatters and Linters Run
 
-At least, in theory, that's what should happen. In practice, it can be more messy. Prettier officially recommends [only linting for code quality, not for code format](https://prettier.io/docs/en/integrating-with-linters.html). Formatters exist to handle code style; Linters exist to detect unused code, bugs, etc.
+This topic confused me for a long time. A formatter and/or linter may run at various phases in the development cycle:
+
+| Where | Description
+| - | -
+| Developer IDE | Plug-ins and/or built-in features are configured with a team configuration file. 🟢 Easiest way to for humans to manage 🟡 Need to configure 🔴 Only applies to files as they are touched or created, not a whole codebase (unless such tooling exists) — however often formatters/linters will have command line options to format an entire codebase
+| Build | Can be told to fail if there are formatting and/or linting errors. 🟢 Helps to enforce or inform the developer that a formatter/linter failed 🔴 Error messages can be confusing to parse, especially in formatting — this is usually a disaster if the IDE has not also been configured
+| Commit | Similar to build
+| Deploy | Similar to build
 
 ## Unopinionated Options
 
