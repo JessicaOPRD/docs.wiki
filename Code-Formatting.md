@@ -89,3 +89,19 @@ Prettier is an aggressive formatter aimed at front-end code that offers the foll
 #### 3rd Party Prettier for C#
 
 There have been some community efforts to introduce Prettier to the Microsoft stack. A JavaScript-only Visual Studio plug-in does not appear supported anymore. A C# (not-Razor for now) Prettier inspired plug-in is [CSharpier](https://csharpier.com/).
+
+### ReSharpier
+
+I don't know much about this suite, but it appears to be a full package and not just a formatter. It is paid. A downside is that your team has to use an IDE that is compatible, and be on Windows. I do not believe you could work this tool/formatting choice into a pipeline.
+
+🟢 Among most downloaded plug-ins for Visual Studio 2022
+
+🟢 Supports whole stack (everything but Razor?) including JavaScript, Typescript, CSS, HTML
+
+🟡 A flavor unique to the .NET world? JetBeans flavor but not large community.
+
+🔴 Paid product
+
+🔴 Windows and Visual Studio only (plus their own IDE, Rider)
+
+🔴 Possibly a heavy tool?
