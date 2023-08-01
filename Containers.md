@@ -26,6 +26,10 @@ There is a way around this — you can scaffold the application inside a contain
 
 ## Using interactive/terminal mode to generate scaffolding, etc.
 
+### Run from base image directly
+
+This works well for testing what installs might look like and verifying behavior in "clean" environments. The basic idea is to run your latest pull of Node, do installs via the command line, and copy files to the host. This works, but I find copying the files a little messy. I think it is easier to do minimal pre-scaffolding (see next header).
+
 Run latest Node image in interactive mode, with terminal, and in this mode check the tooling versions:
 
 ```ps
@@ -41,6 +45,36 @@ Press <kbd>ctrl</kbd> + <kbd>d</kbd> to exit.
 Note that in this case `node` refers to the latest pull of the official image via `docker pull node:latest`. I have greatly confused my system with multiple Node installs however. I believe problems can occur if you pull in administrator mode? To fix the problem, I removed the node image with `docker rmi node` from administrator mode. It did not appear in Docker Desktop and I believe this signaled a user ownership issue. 
 
 You can also install and try out a package through this method. To copy to the host machine, use the `docker cp` command from the host in administrator mode.
+
+### Light pre-scaffolding with mount volume
+
+A good example of a "light" scaffold is setting up the [basic structure outlined by Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/webpack/#project-structure). But you could also simply start with an empty folder — it will all depend on the project.
+
+Then created a simple `Dockerfile` with a pinned version of Node:
+
+```
+FROM node:20.5.0
+RUN mkdir -p /app
+WORKDIR /app
+
+COPY . .
+```
+
+Next build the image:
+
+```
+docker build -t storybook-test .
+```
+
+Next run the image with an imperatively declared mount volume (`${PWD}` is a placeholder for the current terminal location on the host):
+
+```
+docker run -v ${PWD}:/app -it storybook-test bash
+```
+
+Now when you run `npm install --save-dev`, `package.json` will be created and updated on the host as well. Note this will also created `node_modules`, even with a `.dockerignore` file.
+
+You can probably do all commands in this step in a single command line, but eventually you'll probably want a Dockerfile anyway.
 
 ## Searching artifact repositories
 
